@@ -262,10 +262,10 @@ const CourseViewPage = () => {
   }, [authRequiredModalOpen]);
 
   const profileQuery = useQueryApi<StudentSelfProfile | null>({
-    queryKey: ["me", "student-profile"],
+    queryKey: ["me", "student-profile", user?.id ?? null],
     url: "/me/student-profile",
     method: RequestMethod.GET,
-    options: { enabled: Boolean(isAuthenticated) },
+    options: { enabled: Boolean(isAuthenticated && user?.id) },
   });
   const studentProfile = profileQuery.data?.data ?? null;
 
@@ -307,7 +307,7 @@ const CourseViewPage = () => {
     method: RequestMethod.PUT,
     hasFiles: true,
     shouldPopSuccess: false,
-    shouldPopError: false,
+    shouldPopError: true,
     invalidateKeys: [["me", "student-profile"]],
   });
 
@@ -1076,18 +1076,22 @@ const CourseViewPage = () => {
                           }
 
                           try {
-                            if (!profileReady && studentProfile?.id) {
-                              await updateProfileMutation.mutateAsync({
-                                ...enrollmentForm.getValues(),
-                                profile_image_file: profileImageFile,
-                                national_id_attachment_file: nationalIdFile,
-                              });
+                            // Persist the full Student Information form into `students`
+                            // before the subscription (creates the row when missing).
+                            const studentProfileInput = {
+                              ...enrollmentForm.getValues(),
+                              profile_image_file: profileImageFile,
+                              national_id_attachment_file: nationalIdFile,
+                            };
+                            if (!profileReady) {
+                              await updateProfileMutation.mutateAsync(studentProfileInput);
                             }
                             await createSubscriptionMutation.mutateAsync({
                               plan_id: String(selectedPlanId),
                               course_id: String(validId),
                               user_id: String(user.id),
                               voucher_file: voucherFile,
+                              ...(profileReady ? {} : studentProfileInput),
                             });
                             setShowSuccess(true);
                           } catch {

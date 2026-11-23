@@ -2,7 +2,7 @@ import { useCallback, useMemo, useState } from "react";
 import type { UseMutateFunction } from "@tanstack/react-query";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Eye, Star } from "lucide-react";
-import { Drawer, DrawerContent, DrawerOverlay, PageBreadcrumb } from "@/components/ui";
+import { Badge, Drawer, DrawerContent, DrawerOverlay, PageBreadcrumb } from "@/components/ui";
 import { PermissionDeniedCard, useAuth } from "@/features/auth";
 import { useTranslation } from "@/i18n/useTranslation";
 import {
@@ -68,6 +68,7 @@ interface StudentRow {
   success_stories_count?: number;
   classes_taken?: ClassTaken[] | null;
   created_at: string | null;
+  updated_at: string | null;
 }
 
 interface EditorState {
@@ -92,6 +93,36 @@ function classesLabel(row: StudentRow): string {
     .filter((part) => part !== "")
     .join(", ");
   return text === "" ? "—" : text;
+}
+
+type ChannelKind = "online" | "offline" | "both";
+
+function channelKind(row: StudentRow): ChannelKind | null {
+  if (row.channel === "both") return "both";
+  const parts = Array.isArray(row.channels) && row.channels.length > 0
+    ? row.channels
+    : row.channel
+      ? [row.channel]
+      : [];
+  if (parts.includes("online") && parts.includes("offline")) return "both";
+  if (parts.includes("online")) return "online";
+  if (parts.includes("offline")) return "offline";
+  return null;
+}
+
+function TypeBadge({ kind, label }: { kind: ChannelKind; label: string }) {
+  const tone = kind === "both"
+    ? "border-auxiliary/30 bg-auxiliary/10 text-auxiliary"
+    : kind === "online"
+      ? "border-info/30 bg-info/10 text-info"
+      : "border-warning/35 bg-warning/10 text-warning";
+
+  return (
+    <Badge variant="outline" className={`rounded-full px-2.5 font-medium ${tone}`}>
+      <span className="size-1.5 rounded-full bg-current" aria-hidden="true" />
+      {label}
+    </Badge>
+  );
 }
 
 function Ltr({ value }: { value: string }) {
@@ -172,22 +203,11 @@ function StudentsList({ filters }: { filters: StudentFilters }) {
       return shown(value);
     };
     const channelText = (row: StudentRow): string => {
-      if (row.channel === "both") return t("studentDirectory.both");
-      const parts = Array.isArray(row.channels) && row.channels.length > 0
-        ? row.channels
-        : row.channel
-          ? [row.channel]
-          : [];
-      if (parts.includes("online") && parts.includes("offline")) {
-        return t("studentDirectory.both");
-      }
-      const labels = parts.map((part) => {
-        if (part === "online") return t("studentDirectory.online");
-        if (part === "offline") return t("studentDirectory.offline");
-        return part;
-      });
-      if (labels.length === 0) return "—";
-      return labels.join(" · ");
+      const kind = channelKind(row);
+      if (kind === "both") return t("studentDirectory.both");
+      if (kind === "online") return t("studentDirectory.online");
+      if (kind === "offline") return t("studentDirectory.offline");
+      return "—";
     };
     const statusText = (value: string): string =>
       value === "active" || value === "inactive" ? gridT(`common:status.${value}`) : shown(value);
@@ -244,7 +264,21 @@ function StudentsList({ filters }: { filters: StudentFilters }) {
         width: 180,
       }),
       funnel(
-        text("channel", t("studentDirectory.type"), 1, (row) => channelText(row), { width: 140 }),
+        {
+          id: "channel",
+          header: t("studentDirectory.type"),
+          meta: {
+            priority: 1,
+            shortLabel: t("studentDirectory.type"),
+            plainText: (row) => channelText(row as StudentRow),
+            width: { default: 120, min: 96 },
+          },
+          cell: ({ row }) => {
+            const kind = channelKind(row.original);
+            if (kind === null) return "—";
+            return <TypeBadge kind={kind} label={channelText(row.original)} />;
+          },
+        },
         "channel",
         t("studentDirectory.type"),
         [
@@ -354,8 +388,8 @@ function StudentsList({ filters }: { filters: StudentFilters }) {
           { value: "inactive", label: gridT("common:status.inactive") },
         ],
       ),
-      text("created_at", t("course.columns.created_at"), 3, (row) => day(row.created_at), {
-        sortKey: "created_at",
+      text("updated_at", t("course.columns.updated_at"), 3, (row) => day(row.updated_at ?? row.created_at), {
+        sortKey: "updated_at",
         numeric: true,
         width: 120,
       }),
@@ -422,6 +456,19 @@ function StudentsList({ filters }: { filters: StudentFilters }) {
     updatePermission,
   ]);
 
+  if (typeof window !== "undefined") {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("sort_by") === "created_at") {
+      params.set("sort_by", "updated_at");
+      const search = params.toString();
+      window.history.replaceState(
+        window.history.state,
+        "",
+        `${window.location.pathname}${search === "" ? "" : `?${search}`}`,
+      );
+    }
+  }
+
   const table = useDataTable<StudentRow>({
     key: "course.students",
     queryKey: (query) => courseQueryKeys.entity("lms-class-students", query),
@@ -435,7 +482,7 @@ function StudentsList({ filters }: { filters: StudentFilters }) {
     exportTitle: title,
     params: filters.params,
     syncUrl: true,
-    defaultSort: "-created_at",
+    defaultSort: "-updated_at",
     defaultPerPage: 25,
     perPageOptions: [25, 50, 100, 200],
     getRowId: (row) => String(row.id),

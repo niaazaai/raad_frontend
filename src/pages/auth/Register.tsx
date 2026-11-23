@@ -23,6 +23,7 @@ const RegisterPage = () => {
   const {
     register,
     handleSubmit,
+    setError,
     formState: { errors },
   } = useForm<RegisterFormData>({
     resolver: zodResolver(RegisterSchema),
@@ -51,6 +52,7 @@ const RegisterPage = () => {
         message?: string;
         email?: string;
         requires_email_verification?: boolean;
+        errors?: Partial<Record<keyof RegisterFormData, string[]>>;
       };
       if (response.ok) {
         if (body?.requires_email_verification) {
@@ -69,7 +71,17 @@ const RegisterPage = () => {
       } else if ((response.status ?? 0) >= 500) {
         setSubmitError(translate("common.unexpectedError"));
       } else {
-        setSubmitError(body?.message || "Registration failed. Please try again.");
+        const fieldErrors = body?.errors;
+        if (fieldErrors) {
+          (Object.keys(fieldErrors) as (keyof RegisterFormData)[]).forEach((field) => {
+            const message = fieldErrors[field]?.[0];
+            if (message) setError(field, { message });
+          });
+        }
+        const firstFieldMessage = fieldErrors
+          ? Object.values(fieldErrors).flat().find((message) => Boolean(message))
+          : undefined;
+        setSubmitError(firstFieldMessage || body?.message || "Registration failed. Please try again.");
       }
     } catch {
       setSubmitError("An error occurred. Please try again.");
