@@ -162,9 +162,10 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
     }
   },
 
-  // Logout user — clear local auth first so the shell can leave immediately.
+  // Logout: invalidate the Sanctum session first, then clear local state.
+  // Clearing before the POST races with hard navigations (NavUser / AuthWrapper)
+  // and leaves the cookie alive — SessionBootstrap then re-auths on /login.
   logout: async () => {
-    get().clearAuth();
     try {
       await callApi({
         url: API_ENDPOINTS.AUTH.LOGOUT,
@@ -172,7 +173,9 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
         shouldPopError: false,
       });
     } catch {
-      // Server session cleanup is best-effort; local state is already cleared.
+      // Still clear locally if the network call fails.
+    } finally {
+      get().clearAuth();
     }
   },
 

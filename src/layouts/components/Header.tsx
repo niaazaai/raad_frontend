@@ -118,7 +118,9 @@ const Header = () => {
 
         <button
           type="button"
-          onClick={logout}
+          onClick={() => {
+            void logout();
+          }}
           className={cn(headerActionClass, "size-9 px-0")}
           aria-label={t("header.signOut")}
         >

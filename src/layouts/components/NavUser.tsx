@@ -47,9 +47,10 @@ const NavUser = () => {
   const firstName = nameParts[0] ?? name;
   const lastName = nameParts.length > 1 ? nameParts[nameParts.length - 1] : null;
 
-  const handleLogout = () => {
-    // Clear session + navigate immediately; do not block on the API round-trip.
-    void logout();
+  const handleLogout = async () => {
+    // Await server session invalidate before navigating — otherwise the
+    // page unload aborts /auth/logout and SessionBootstrap re-auths on /login.
+    await logout();
     window.location.assign("/login");
   };
 
