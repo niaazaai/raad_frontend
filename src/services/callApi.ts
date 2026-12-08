@@ -1,4 +1,5 @@
 import { ApiResponse as ApisauceResponse, ApisauceConfig } from "apisauce";
+import { AxiosHeaders, type AxiosHeaderValue } from "axios";
 import apiClient, { CSRF_COOKIE_PATH } from "./apiClient";
 import { ApiResponse, ObjectAny } from "@/types";
 import { RequestMethod } from "@/data/constants/methods";
@@ -89,15 +90,7 @@ const callApi = async <R = ObjectAny>({
 
   // Handle file uploads - use FormData
   const processedData = hasFiles ? convertToFormData(data, method) : data;
-
-  // Make the request
-  const requestHeaders: Record<string, string | false | undefined> = { ...headers };
-  if (processedData instanceof FormData) {
-    // Leave the boundary to the client. A bare multipart type drops the file.
-    requestHeaders["Content-Type"] = false;
-  } else if (!requestHeaders["Content-Type"] && !requestHeaders["content-type"]) {
-    requestHeaders["Content-Type"] = "application/json";
-  }
+  const requestHeaders = buildRequestHeaders(headers, processedData instanceof FormData);
 
   const response = await apiClient.any<ApiResponse<R>>({
     method: getRequestMethod(method, hasFiles),
@@ -235,6 +228,34 @@ const handleResponse = <T>({ response, shouldPopError, shouldPopSuccess = true }
     }
   );
 };
+
+/**
+ * Merge caller headers with the JSON default.
+ * FormData must clear Content-Type (`false`) so the client sets the multipart boundary.
+ * A bare `multipart/form-data` value drops the uploaded file.
+ */
+function buildRequestHeaders(
+  headers: ApisauceConfig["headers"],
+  isFormData: boolean,
+): AxiosHeaders {
+  const built = new AxiosHeaders();
+  if (headers && typeof headers === "object") {
+    for (const [key, value] of Object.entries(headers)) {
+      if (value !== undefined) built.set(key, value as AxiosHeaderValue);
+    }
+  }
+
+  if (isFormData) {
+    built.set("Content-Type", false);
+    return built;
+  }
+
+  if (!built.has("Content-Type") && !built.has("content-type")) {
+    built.set("Content-Type", "application/json");
+  }
+
+  return built;
+}
 
 /**
  * Convert PUT to POST with _method override for file uploads
