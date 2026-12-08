@@ -127,6 +127,7 @@ const DatePicker = ({
   const dir = useCalendarDir();
   const intlLocale = useIntlLocale();
   const selected = parseIsoDate(value);
+  const minDate = min ? parseIsoDate(min) : undefined;
 
   return (
     <Popover open={open} onOpenChange={setOpen}>
@@ -149,7 +150,7 @@ const DatePicker = ({
           endMonth={new Date(new Date().getFullYear() + 5, 11)}
           defaultMonth={selected}
           selected={selected}
-          disabled={min ? { before: parseIsoDate(min) ?? undefined } : undefined}
+          disabled={minDate ? { before: minDate } : undefined}
           onSelect={(next) => {
             if (!next) return;
             onChange(localIsoDate(next));
