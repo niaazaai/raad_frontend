@@ -29,6 +29,10 @@ RUN apk add --no-cache curl \
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
 
+# Vite keeps host modes. Marketing files copied as 600/700 are unreadable by nginx (403).
+RUN find /usr/share/nginx/html -type d -exec chmod 755 {} \; \
+    && find /usr/share/nginx/html -type f -exec chmod 644 {} \;
+
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
     CMD curl -fsS http://localhost/ >/dev/null || exit 1
 
