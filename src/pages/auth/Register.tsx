@@ -3,16 +3,12 @@ import { useNavigate, Link } from "react-router-dom";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Eye, EyeOff as EyeClosed } from "lucide-react";
-import { Button, Input, Label } from "@/components/ui";
 import { RegisterSchema, type RegisterFormData } from "@/data/models/User";
 import { callApi, fetchCsrfCookie } from "@/services";
 import { API_ENDPOINTS } from "@/data/constants/endpoints";
 import { RequestMethod } from "@/data/constants/methods";
-import { cn } from "@/lib/utils";
 import { translate } from "@/i18n/translate";
-
-const authFormLightScope =
-  "[color-scheme:light] text-foreground [--background:#ffffff] [--foreground:#071437] [--muted-foreground:#64748b] [--border:#e5e7eb] [--input:#e5e7eb] [--ring:#0069B4] [--card:#ffffff] [--accent:#f1f5f9] [--accent-foreground:#071437] [--secondary-foreground:#071437]";
+import "@/marketing/register-account.css";
 
 const RegisterPage = () => {
   const navigate = useNavigate();
@@ -91,82 +87,92 @@ const RegisterPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-layout-body">
-      <main className="mx-auto flex min-h-screen w-full max-w-md items-center px-4 py-8 sm:px-6">
-        <div className={cn("w-full rounded-2xl border border-border bg-card p-6 shadow-sm md:p-7", authFormLightScope)}>
-          <div className="mb-5 flex justify-center">
-            <img src="/logo.svg" alt="Raad LMS" className="h-12 w-auto object-contain md:h-14" />
-          </div>
-
-          <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
-            {submitError ? (
-              <p className="rounded-lg bg-danger/10 px-4 py-2 text-sm text-danger">{submitError}</p>
-            ) : null}
-
-            <div className="space-y-2">
-              <Label htmlFor="name">Full name</Label>
-              <Input id="name" type="text" autoComplete="name" placeholder="John Doe" className="h-11" {...register("name")} />
-              {errors.name ? <p className="text-sm text-danger">{errors.name.message}</p> : null}
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="email">Email address</Label>
-              <Input id="email" type="email" autoComplete="email" placeholder="you@example.com" className="h-11" {...register("email")} />
-              {errors.email ? <p className="text-sm text-danger">{errors.email.message}</p> : null}
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="password">Password</Label>
-              <div className="relative">
-                <Input
-                  id="password"
-                  type={showPassword ? "text" : "password"}
-                  autoComplete="new-password"
-                  placeholder="At least 8 characters"
-                  className="h-11 pe-12"
-                  {...register("password")}
-                />
-                <button
-                  type="button"
-                  onClick={() => setShowPassword(!showPassword)}
-                  className="absolute end-3 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:bg-accent hover:text-foreground"
-                  aria-label={showPassword ? "Hide password" : "Show password"}
-                >
-                  {showPassword ? <EyeClosed className="h-5 w-5" /> : <Eye className="h-5 w-5" />}
-                </button>
-              </div>
-              {errors.password ? <p className="text-sm text-danger">{errors.password.message}</p> : null}
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="password_confirmation">Confirm password</Label>
-              <Input
-                id="password_confirmation"
-                type="password"
-                autoComplete="new-password"
-                placeholder="Confirm your password"
-                className="h-11"
-                {...register("password_confirmation")}
-              />
-              {errors.password_confirmation ? (
-                <p className="text-sm text-danger">{errors.password_confirmation.message}</p>
-              ) : null}
-            </div>
-
-            <Button type="submit" className="h-11 w-full font-semibold" disabled={isSubmitting} loading={isSubmitting}>
-              Create account
-            </Button>
-          </form>
-
-          <p className="mt-5 text-center text-sm text-muted-foreground">
-            Already have an account?{" "}
-            <Link to="/login" className="font-medium text-primary hover:text-primary-active">
-              Sign in
-            </Link>
-          </p>
+    <main id="main-content" className="register-account">
+      <section className="page-intro compact">
+        <div className="container">
+          <span className="eyebrow">Student account</span>
+          <h1>
+            Create your <em>Raad</em> account.
+          </h1>
+          <p>Sign up to explore courses and continue into the learning portal. You can complete your student profile when you enrol.</p>
         </div>
-      </main>
-    </div>
+      </section>
+      <section className="section section-tight">
+        <div className="container contact-grid">
+          <div className="contact-copy">
+            <h2>
+              One account
+              <br />
+              for your studies.
+            </h2>
+            <p>Use the same email you want on your student record. After sign-up you can sign in, browse courses, and open your learning when a class is available.</p>
+            <p className="account-switch">
+              Already have an account? <Link to="/login">Sign in</Link>
+            </p>
+          </div>
+          <form className="enquiry-form" onSubmit={handleSubmit(onSubmit)}>
+            <span className="eyebrow">Get started</span>
+            <h2>Create an account</h2>
+            <p>Name, email, and a password are enough to begin.</p>
+            <fieldset disabled={isSubmitting}>
+              <legend className="sr-only">Create your Raad account</legend>
+              {submitError ? (
+                <div className="form-error" role="alert">
+                  <p>{submitError}</p>
+                </div>
+              ) : null}
+              <label>
+                Full name
+                <input id="name" type="text" autoComplete="name" placeholder="Your full name" {...register("name")} />
+                {errors.name ? <span className="field-error">{errors.name.message}</span> : null}
+              </label>
+              <label>
+                Email address
+                <input id="email" type="email" autoComplete="email" placeholder="you@example.com" {...register("email")} />
+                {errors.email ? <span className="field-error">{errors.email.message}</span> : null}
+              </label>
+              <label>
+                Password
+                <span className="register-password">
+                  <input
+                    id="password"
+                    type={showPassword ? "text" : "password"}
+                    autoComplete="new-password"
+                    placeholder="At least 8 characters"
+                    {...register("password")}
+                  />
+                  <button
+                    type="button"
+                    className="register-password-toggle"
+                    onClick={() => setShowPassword((current) => !current)}
+                    aria-label={showPassword ? "Hide password" : "Show password"}
+                  >
+                    {showPassword ? <EyeClosed size={18} /> : <Eye size={18} />}
+                  </button>
+                </span>
+                {errors.password ? <span className="field-error">{errors.password.message}</span> : null}
+              </label>
+              <label>
+                Confirm password
+                <input
+                  id="password_confirmation"
+                  type="password"
+                  autoComplete="new-password"
+                  placeholder="Confirm your password"
+                  {...register("password_confirmation")}
+                />
+                {errors.password_confirmation ? (
+                  <span className="field-error">{errors.password_confirmation.message}</span>
+                ) : null}
+              </label>
+              <button className="button primary" type="submit" disabled={isSubmitting}>
+                {isSubmitting ? "Creating account…" : "Create account"}
+              </button>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+    </main>
   );
 };
 
