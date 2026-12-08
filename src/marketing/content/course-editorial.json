@@ -1,0 +1,765 @@
+{
+  "effective-communication": {
+    "overviewHeading": "Make your meaning clear and your next step understood",
+    "introduction": [
+      "Effective communication is the ability to make a message useful to the person receiving it. In a workplace, this may mean explaining a request, giving an update or checking that an instruction has been understood. The challenge is often deciding what the reader needs first, which details support the message and what action should follow. Clear communication also depends on listening: a carefully written answer can still miss the point if the underlying question has not been understood.",
+      "This subject is relevant to learners and professionals in Kabul who communicate across study groups, office teams and everyday working relationships. Its focus extends beyond public speaking to emails, conversations, clarification and feedback. The learning areas connect the purpose of a message with its structure, tone and practical next step."
+    ],
+    "learningAreas": [
+      "Message structure: organise the purpose, essential context and requested action so the recipient can follow your reasoning.",
+      "Audience awareness: consider what the reader already knows and explain unfamiliar terms when they matter.",
+      "Professional email: use a relevant subject, a focused opening and a clear request or conclusion.",
+      "Active listening: pay attention to the speaker's meaning, then summarise before assuming you agree.",
+      "Useful questions: distinguish an open question that explores an issue from a precise question that confirms a detail.",
+      "Tone and respect: choose language appropriate to the relationship, purpose and sensitivity of the situation.",
+      "Clarification and feedback: describe the specific point that needs attention and check the intended correction.",
+      "Communication review: remove ambiguity, unnecessary detail and unexplained assumptions before sharing an important message."
+    ],
+    "audience": "Students, administrators and early-career professionals may find this subject relevant when writing requests, explaining work or coordinating with others. Suggested preparation is a familiar communication situation to reflect on, such as an unclear email or a misunderstood instruction. This is broader than speech delivery and does not assume an official language level or a published admission requirement.",
+    "skills": [
+      "Rewrite an email so its purpose and requested action appear early.",
+      "Summarise another person's explanation and check whether your understanding is accurate.",
+      "Ask a focused question that resolves a missing detail without making assumptions.",
+      "Adapt an explanation for a colleague who has different background knowledge.",
+      "Give specific feedback about a task while keeping the discussion respectful."
+    ],
+    "application": "Consider an email asking a colleague to send a report. The original message contains several unrelated updates and never states the reporting period. A clearer version identifies the report, explains why it is needed, specifies the period and requests confirmation of a realistic delivery time. If the colleague cannot meet that time, a useful response explores the obstacle and agrees the next action. Reviewing this exchange shows how clarity depends on both the initial message and the conversation that follows, rather than simply making every email shorter.",
+    "whyRaad": "Raad's professional-education context makes explaining work a relevant learning goal. Accounting students and other professionals often need to communicate a finding to someone who has not completed the same analysis. You can discuss these needs with Raad and ask whether current learning arrangements suit the kinds of messages you prepare. Course-specific teaching arrangements and availability should be confirmed with the team.",
+    "outcome": "The intended outcome is a more deliberate approach to communication: identify the purpose, select the necessary information and check understanding. Progress can be considered through clearer requests and fewer unresolved ambiguities in your own examples. The aim is useful, respectful communication, with room to adapt your approach when the audience or circumstances change.",
+    "related": [
+      "presentation-skills",
+      "teamwork-and-collaboration",
+      "emotional-intelligence"
+    ]
+  },
+  "leadership-essentials": {
+    "overviewHeading": "Give a small team a clear direction",
+    "introduction": [
+      "Leadership begins with responsibility for a shared outcome, not simply a title. A person coordinating work needs to explain what matters, agree who will do what and notice when the plan is no longer realistic. Without those basics, a capable team can duplicate effort, leave important tasks unfinished or discover a problem too late. Clear expectations help people understand both their contribution and how it connects to the work of others.",
+      "Leadership Essentials explores these everyday responsibilities for emerging team leaders and professionals beginning supervisory work. The subject focuses on shared goals, delegation and constructive feedback, supported by practical priorities and progress reviews. It is an introduction to coordinating people and tasks, rather than an executive programme or a management qualification."
+    ],
+    "learningAreas": [
+      "Shared goals: describe the outcome a team is working towards and explain how success will be recognised.",
+      "Expectations: agree the scope, timing and quality of a task before work begins.",
+      "Delegation: assign responsibility with enough context, authority and information for someone to act.",
+      "Priorities: distinguish the work that directly supports the goal from activities that can wait.",
+      "Progress reviews: ask for relevant updates and address obstacles while there is time to respond.",
+      "Constructive feedback: refer to observable work, explain its effect and agree an improvement.",
+      "Participation: invite useful contributions while keeping decisions and accountability clear.",
+      "Responsibility: acknowledge errors, communicate changes and follow through on commitments made to the team."
+    ],
+    "audience": "This subject is relevant to emerging supervisors, project coordinators and professionals asked to lead a small assignment. Students taking responsibility for group work may also recognise the situations described. A useful starting point is experience of working with others and a willingness to reflect on how responsibilities are agreed. No formal leadership experience is stated as an admission requirement.",
+    "skills": [
+      "Write a short team objective with a clear deliverable and review point.",
+      "Delegate a task while explaining its purpose, boundaries and expected result.",
+      "Prepare a progress discussion that focuses on obstacles and useful decisions.",
+      "Give feedback using a specific example rather than a general judgement.",
+      "Record agreed actions so team members know who owns the next step."
+    ],
+    "application": "Imagine a small team preparing a monthly activity report. One person collects figures, another checks supporting notes and a third writes the summary. The coordinator first agrees the reporting period, the deadline and the required format. At a review point, the team discovers that one source is incomplete. The response is to clarify the gap, assign follow-up and explain any effect on delivery. After completion, feedback considers which handovers worked and which instructions need improvement. The example makes leadership visible through decisions and follow-through rather than authority alone.",
+    "whyRaad": "Professional education involves explaining goals and coordinating effort as well as developing technical knowledge. Within Raad's wider education setting, leadership is relevant to learners preparing for greater workplace responsibility. Discuss the size and nature of the team tasks you handle so the team can help you consider the subject's fit. Ask separately about current availability and learning arrangements.",
+    "outcome": "The intended capability is to organise a manageable team task with clearer expectations and more useful follow-up. You should be able to explain the difference between assigning work and providing enough direction for it to succeed. Leadership remains dependent on context, relationships and judgement; this introductory scope does not promise readiness for every management situation.",
+    "related": [
+      "teamwork-and-collaboration",
+      "effective-communication",
+      "problem-solving"
+    ]
+  },
+  "teamwork-and-collaboration": {
+    "overviewHeading": "Make shared work easier to coordinate",
+    "introduction": [
+      "A group becomes a working team when people understand the shared goal and how their responsibilities connect. Many coordination problems begin with an assumption: someone believes a task belongs to another person, a decision is not recorded or a handover leaves out important context. Collaboration makes those connections explicit so that effort contributes to a common result rather than a collection of separate activities.",
+      "Teamwork & Collaboration considers the practical habits behind group assignments and workplace projects. The learning areas include role clarity, progress communication, respectful disagreement and reviewing shared work. Unlike leadership, collaboration does not depend on supervisory authority. Every team member can help by making commitments clear, sharing relevant information and raising a problem early enough for others to respond."
+    ],
+    "learningAreas": [
+      "Shared purpose: agree what the group needs to deliver and why the result matters.",
+      "Task ownership: identify a responsible person for each action and recognise dependencies between tasks.",
+      "Role clarity: distinguish your contribution from a colleague's work without creating gaps between responsibilities.",
+      "Handovers: share the current position, supporting material and any unresolved issue when work changes hands.",
+      "Meeting actions: capture decisions, owners and next steps rather than only recording the discussion.",
+      "Collaborative decisions: compare contributions against a common objective instead of individual preference alone.",
+      "Respectful disagreement: explain the concern, listen to alternative views and keep attention on the task.",
+      "Reviewing work: compare the result with the agreed purpose and identify coordination habits worth improving."
+    ],
+    "audience": "Students preparing group assignments and professionals contributing to office or project teams may find this subject useful. It is relevant whether you coordinate the whole task or own one part of it. Familiarity with a shared assignment provides a useful example to discuss, but the catalogue does not set a formal experience requirement or promise a particular team-development method.",
+    "skills": [
+      "Agree a simple task plan with responsibilities and a shared completion point.",
+      "Provide a progress update that makes dependencies and obstacles visible.",
+      "Prepare a handover another person can follow without guessing what remains.",
+      "Express a disagreement with reasons and a workable alternative.",
+      "Review a team result while separating process problems from personal criticism."
+    ],
+    "application": "A group needs to produce a presentation based on several contributors' research. If everyone prepares slides independently, the result may repeat some points and omit others. A collaborative approach agrees the key questions first, divides research responsibilities and sets a review point before the final deadline. One member checks how the sections connect, while each contributor remains responsible for the accuracy of their material. When two findings conflict, the team compares the evidence and records its decision. This illustrates why coordination is an ongoing activity rather than a single planning meeting.",
+    "whyRaad": "Learning and professional work both involve explaining your contribution to other people. Raad's professional-education context offers a relevant place to enquire about skills for shared assignments, handovers and discussions. Tell the team which coordination difficulties you encounter and ask about suitability and current learning arrangements. The presence of a catalogue page does not confirm a scheduled class.",
+    "outcome": "The intended improvement is the ability to participate in shared work with clearer commitments and fewer unspoken assumptions. Useful progress includes knowing who owns an action, raising an issue respectfully and checking whether the final result meets the agreed goal. These habits support collaboration while recognising that the needs and working styles of different teams vary.",
+    "related": [
+      "effective-communication",
+      "leadership-essentials",
+      "emotional-intelligence"
+    ]
+  },
+  "presentation-skills": {
+    "overviewHeading": "Help an audience follow your reasoning",
+    "introduction": [
+      "A useful presentation gives an audience a clear route through an idea. The speaker needs to decide what listeners should understand, which evidence matters and what conclusion follows. Slides can support that route, but they cannot replace a coherent explanation. Too much detail can hide the main point, while an attractive chart can confuse people if its meaning is not explained.",
+      "Presentation Skills is relevant to students and professionals who present findings, updates or proposals. The subject connects a focused outline and readable material with preparation for delivery and questions. It considers confidence as something supported by planning and familiarity with the material, rather than a guaranteed personal transformation. The central aim is an explanation that suits the audience and the purpose."
+    ],
+    "learningAreas": [
+      "Audience and purpose: decide what listeners need to understand and what response the presentation should support.",
+      "Focused outlines: organise an opening, a small number of main points and a clear conclusion.",
+      "Narrative order: connect a question, supporting evidence and recommendation so the reasoning is visible.",
+      "Readable material: use concise text, clear labels and visuals that support the spoken explanation.",
+      "Evidence selection: choose examples and figures that directly support the point being made.",
+      "Rehearsal: check timing, transitions and difficult explanations before presenting to the intended audience.",
+      "Delivery: consider pace, emphasis and audience cues without relying on reading every word from a slide.",
+      "Questions: clarify what is being asked and distinguish a supported answer from something requiring follow-up."
+    ],
+    "audience": "Learners explaining assignments, administrators presenting updates and professionals discussing findings may find this subject relevant. You can begin with an idea or a short piece of work you need to explain. Suggested preparation is familiarity with the subject matter; the catalogue does not establish a required software package, a language threshold or an official presentation level.",
+    "skills": [
+      "Create an outline around one purpose and a limited set of main points.",
+      "Turn a dense paragraph into a slide with a clear supporting explanation.",
+      "Introduce a chart by identifying the question and the relevant result.",
+      "Rehearse a short presentation and revise sections that interrupt its flow.",
+      "Respond honestly to a question and identify when further checking is needed."
+    ],
+    "application": "Consider presenting the findings of a small survey to a team. Begin with the question the survey addressed, explain the most relevant results and identify a reasonable recommendation. A simple chart can show the pattern, while the spoken explanation describes what the data does not establish. During rehearsal, check whether someone unfamiliar with the survey could follow the argument. Prepare for questions about the sample and the interpretation. If a question cannot be answered from the evidence, note what would need to be checked instead of improvising a confident but unsupported response.",
+    "whyRaad": "Professional study produces knowledge that often needs to be explained to others. Raad is a relevant place to discuss presentation goals connected to accounting study, workplace findings and professional communication. Ask whether current learning arrangements match the kinds of presentations you prepare. Specific instruction, software use and class availability should be confirmed rather than inferred from other programmes on the website.",
+    "outcome": "The intended capability is to prepare and deliver a structured presentation with material the audience can read and reasoning it can follow. A useful outcome is being able to explain why each section is included and how it serves the purpose. Delivery remains a skill to develop through reflection; this subject does not promise flawless public speaking or software certification.",
+    "related": [
+      "effective-communication",
+      "personal-branding",
+      "professional-report-writing"
+    ]
+  },
+  "time-management": {
+    "overviewHeading": "Build a plan that can respond to real life",
+    "introduction": [
+      "Time management is the process of choosing what deserves attention and making a realistic plan for doing it. A full calendar is not necessarily a useful one: tasks may be underestimated, interruptions may be ignored and urgent requests may displace work that matters more. Planning becomes more reliable when it recognises available time, dependencies and the need to review what actually happened.",
+      "This subject addresses learners and professionals balancing study, work and deadlines. It explores meaningful priorities, focused work sessions and routine adjustment rather than a single method that everyone must follow. The practical question is how to create a workable plan, notice when it is failing and make an informed change without losing sight of the underlying goal."
+    ],
+    "learningAreas": [
+      "Meaningful priorities: connect tasks to important outcomes instead of treating every request as equally urgent.",
+      "Task breakdown: divide a broad assignment into actions that are clear enough to start and review.",
+      "Time estimates: consider the work involved, your experience and the uncertainty around unfamiliar tasks.",
+      "Realistic scheduling: place commitments within available time and allow space for preparation and follow-up.",
+      "Focused work: identify the conditions that help you concentrate on one demanding task.",
+      "Interruptions: recognise recurring distractions and decide which require an immediate response.",
+      "Buffer time: allow for delays and dependencies rather than assuming every activity will finish exactly as planned.",
+      "Routine review: compare planned and actual work, then revise priorities and estimates using what you learn."
+    ],
+    "audience": "Busy students, early-career professionals and people managing several recurring responsibilities may find this subject useful. A typical week or an upcoming deadline can provide a practical starting example. No particular planning app or productivity system is assumed. The aim is to consider your actual commitments and working conditions, not to prescribe an identical routine for every learner.",
+    "skills": [
+      "Translate a broad deadline into smaller actions with a sensible order.",
+      "Choose the tasks that most directly support an important outcome.",
+      "Prepare a weekly plan with realistic work periods and buffer time.",
+      "Identify a recurring interruption and choose a practical response to it.",
+      "Review unfinished work and adjust the next plan without hiding the reason."
+    ],
+    "application": "A learner has an assignment due alongside regular work commitments. Instead of placing 'finish assignment' into one evening, the plan separates reading, analysis, drafting and review. The most demanding step receives a protected period, and a buffer is left before submission. Midweek, an unexpected task reduces available time. The learner checks which activities are essential, revises the remaining schedule and avoids removing the final review automatically. Comparing the initial estimates with the actual effort provides information for the next assignment, making planning a learning process rather than a fixed promise.",
+    "whyRaad": "Balancing professional study with other responsibilities is relevant to Raad's education setting. You can discuss your planning goals with the team and ask whether the current subject coverage addresses the kinds of deadlines you manage. This connection does not imply individual coaching or a particular support service for this course; availability and learning arrangements need confirmation.",
+    "outcome": "The intended improvement is a more workable approach to priorities and review. You should be better placed to explain what you plan to do, why it matters and what must change when circumstances shift. The subject does not promise a fixed productivity gain or the elimination of interruptions; it focuses on making choices more visible and deliberate.",
+    "related": [
+      "digital-productivity",
+      "problem-solving",
+      "career-readiness"
+    ]
+  },
+  "problem-solving": {
+    "overviewHeading": "Turn an unclear issue into a reasoned next step",
+    "introduction": [
+      "Problem solving starts by explaining the issue clearly enough to investigate it. A delayed report, a repeated administrative error or an incomplete handover may have several possible causes. Acting on the first explanation can treat a symptom while leaving the underlying difficulty unchanged. A structured approach separates what is known from what is assumed and connects a recommended action to the evidence available.",
+      "This subject is relevant to students and professionals facing routine workplace problems. It introduces practical reasoning: define the problem, gather relevant information, compare realistic options and review the result. The scope is introductory decision-making rather than specialist statistical analysis or consulting methods. Its value lies in making the reasoning understandable to someone who needs to assess or act on it."
+    ],
+    "learningAreas": [
+      "Problem definition: describe the gap between the current situation and the result that is needed.",
+      "Evidence gathering: identify information that helps explain the issue and check where it came from.",
+      "Assumptions: distinguish a plausible explanation from a fact that has been established.",
+      "Causes and symptoms: ask whether an observed difficulty is the source of the problem or an effect.",
+      "Realistic options: develop actions that fit the resources, responsibilities and constraints involved.",
+      "Decision criteria: agree how alternatives will be compared, such as practicality, timing and likely impact.",
+      "Trade-offs: explain what may be gained or lost when one option is chosen over another.",
+      "Review: decide what evidence would show whether the action improved the situation or needs revision."
+    ],
+    "audience": "Students, administrators and working professionals can apply this subject to everyday issues that require a considered response. Suggested preparation is a manageable example with enough information to examine. You do not need to hold decision-making authority over the entire process. The course description does not establish advanced analytical prerequisites or promise a specialist problem-solving qualification.",
+    "skills": [
+      "Write a problem statement that identifies the issue without assuming its cause.",
+      "List the evidence available and the information still needed for a decision.",
+      "Compare a small number of options against explicit, relevant criteria.",
+      "Explain a recommendation together with its limitations and important trade-offs.",
+      "Define a review point and an observable sign of improvement."
+    ],
+    "application": "Suppose a monthly report is regularly late. One explanation is that staff work too slowly, but reviewing the process reveals that source data arrives at different times and in inconsistent formats. Options might include a common submission template, an earlier internal deadline or a clearer handover owner. Comparing these against effort and likely benefit leads to a limited change that can be reviewed the following month. The example shows why evidence should shape the response and why an explanation about people's motives is not a substitute for understanding the process.",
+    "whyRaad": "Accounting and professional education require learners to explain how they reached a conclusion. That makes practical reasoning a relevant subject to discuss with Raad. Bring a non-confidential outline of the kinds of problems you encounter and ask whether the current learning areas fit your needs. Specific delivery arrangements and course availability remain matters to confirm with the team.",
+    "outcome": "The intended capability is to make an everyday problem easier to understand and propose a defensible next step. A useful result includes a clear statement, relevant evidence and a recommendation whose reasoning can be reviewed. The approach also helps identify when the available information is insufficient, so a decision should be delayed or referred to someone with appropriate expertise.",
+    "related": [
+      "leadership-essentials",
+      "teamwork-and-collaboration",
+      "professional-report-writing"
+    ]
+  },
+  "emotional-intelligence": {
+    "overviewHeading": "Respond thoughtfully in working relationships",
+    "introduction": [
+      "Emotions influence how people interpret a message and respond to a difficult conversation. An unexpected correction may feel personal, while a rushed response can sound dismissive even when that was not intended. Emotional intelligence in a workplace context involves noticing these reactions, considering another person's perspective and choosing a response that serves the conversation rather than intensifying the tension.",
+      "This subject focuses on professional self-awareness, self-management and empathy. It is relevant to learners and team members who want to handle feedback, disagreement and everyday pressure more thoughtfully. The learning areas concern communication and behaviour, not psychological diagnosis or therapy. The aim is to recognise what you can manage in your own response while respecting that another person's feelings cannot be assumed or controlled."
+    ],
+    "learningAreas": [
+      "Emotional awareness: notice your response to a situation before deciding what it means or how to act.",
+      "Triggers: recognise situations that tend to prompt a strong reaction and consider the context around them.",
+      "Self-management: create a pause between a reaction and a reply when a conversation becomes tense.",
+      "Perspective-taking: consider an alternative explanation without claiming to know another person's internal experience.",
+      "Empathetic listening: hear the concern, ask useful questions and acknowledge what has actually been said.",
+      "Respectful feedback: describe a specific action or result rather than labelling someone's personality.",
+      "Disagreement: separate the working issue from personal criticism and identify a constructive next step.",
+      "Reflection: review an interaction and consider what you could communicate differently next time."
+    ],
+    "audience": "Students, team members and professionals who work with others may find this subject relevant. A routine interaction, such as receiving feedback or discussing an incomplete task, is a useful starting example. Participation in the subject should not be confused with seeking mental-health care. No personality type, diagnosis or official emotional-intelligence score is assumed by this catalogue.",
+    "skills": [
+      "Describe a reaction without treating the first interpretation as an established fact.",
+      "Pause and choose a response that addresses the working issue.",
+      "Ask a question that explores another perspective without assigning motives.",
+      "Give feedback about an observable action and its effect on the task.",
+      "Reflect on a difficult conversation and identify a specific communication adjustment."
+    ],
+    "application": "A colleague questions a figure during a team discussion. The immediate reaction may be to defend the work before understanding the concern. A more thoughtful response pauses, asks which part of the figure is unclear and checks the supporting information. The concern may reveal an error, a different assumption or simply missing context. Acknowledging the point does not require agreeing with every criticism. It allows the conversation to return to the evidence and the shared task. Afterwards, reflection can identify what made the exchange tense and what helped it become useful.",
+    "whyRaad": "Professional learning involves feedback, questions and collaboration. Raad's education context makes respectful responses and clearer working relationships relevant topics to explore. You can discuss the professional situations you want to handle better and ask about fit and current learning arrangements. The catalogue does not promise counselling, a therapeutic service or an individual behavioural assessment.",
+    "outcome": "The intended improvement is greater awareness of how your responses affect routine interactions. Useful progress may include listening before replying, describing concerns more specifically and separating evidence from assumptions about intent. The subject supports thoughtful professional communication while recognising that disagreement will still occur and that some situations need help from an appropriate manager or specialist.",
+    "related": [
+      "effective-communication",
+      "teamwork-and-collaboration",
+      "leadership-essentials"
+    ]
+  },
+  "personal-branding": {
+    "overviewHeading": "Explain your strengths with evidence",
+    "introduction": [
+      "Personal branding is the way you communicate what you do, what you can contribute and what evidence supports that description. For a student or an early-career professional, the most useful starting point is not an impressive slogan. It is an accurate understanding of relevant experience, transferable skills and the audience you are addressing. A concise introduction becomes stronger when its claims can be supported with real examples.",
+      "This subject explores professional introductions, short biographies and a consistent presence across a CV and relevant profiles. It considers how to select information without overstating qualifications or responsibility. The focus is professional clarity rather than influencer growth or promised recruitment success. A good summary helps someone understand your current position and direction while leaving space for a fuller conversation."
+    ],
+    "learningAreas": [
+      "Strength identification: recognise useful skills and distinguish evidence of ability from a general personal description.",
+      "Experience review: identify examples from work, study or other genuine responsibilities that support your claims.",
+      "Audience relevance: select the strengths that matter to the role, project or professional conversation involved.",
+      "Professional introductions: explain your present focus and relevant contribution without a long personal history.",
+      "Short biographies: organise a readable account of experience, current work and areas of interest.",
+      "Profile consistency: check that a CV, introduction and public profile describe the same facts accurately.",
+      "Claim boundaries: distinguish completed qualifications from current study and personal contribution from team achievement.",
+      "Ongoing review: update your description when your experience changes and remove statements you can no longer support."
+    ],
+    "audience": "Students, job seekers and early-career professionals may use this subject to explain relevant strengths more clearly. Suggested preparation includes a record of real tasks, achievements or learning experiences you can discuss. A large employment history is not assumed. The catalogue does not establish an official entry level or imply that a professional profile will produce interviews or employment.",
+    "skills": [
+      "Write a concise introduction that describes your current focus accurately.",
+      "Support a strength with a specific example of work or study.",
+      "Adapt a professional summary for a relevant audience without changing the facts.",
+      "Check a CV and profile for inconsistent dates, titles or qualification claims.",
+      "Distinguish your own contribution from a broader team result."
+    ],
+    "application": "A student wants to describe experience helping organise records for a small team. Instead of claiming to have managed the entire finance function, the summary states the actual tasks: arranging documents, updating a schedule and helping check missing information. A supporting example explains the situation and the contribution made. The same factual description can then inform a short biography and an interview introduction. This approach makes the experience understandable without inflating responsibility, and it leaves room to discuss what the student learned and wants to develop next.",
+    "whyRaad": "Professional education often involves communicating both current learning and developing workplace skills. Raad is a relevant place to enquire about presenting that progress clearly. Discuss the kind of introduction or profile you need and ask whether the current learning arrangements suit it. The course listing does not imply recruitment relationships, employer access or personal career-placement support.",
+    "outcome": "The intended outcome is an honest, coherent professional description supported by examples. You should be better able to identify what is relevant to an audience and explain it in proportion to your actual experience. The subject focuses on clarity and consistency; it does not promise an audience size, a stronger public reputation or a particular recruitment result.",
+    "related": [
+      "career-readiness",
+      "presentation-skills",
+      "content-planning"
+    ]
+  },
+  "excel-for-data-analysis": {
+    "overviewHeading": "Turn spreadsheet records into useful analysis",
+    "introduction": [
+      "A useful spreadsheet starts with information that is organised consistently. If dates, categories and amounts are entered in different ways, even a correct formula may produce an incomplete or misleading summary. Excel for Data Analysis considers the connection between preparing data, calculating results and presenting findings that another person can understand. These skills apply to office records and operational information as well as accounting and finance.",
+      "Raad offers Excel training. This course page outlines learning areas for finance learners, bookkeepers and office professionals who want to work more carefully with spreadsheets. It brings data cleaning, formulas, PivotTables and clear presentation together, with finance applications described below. Ask about current classes and confirm which Excel version and features are included in the current curriculum."
+    ],
+    "learningAreas": [
+      "Data organisation: arrange records in consistent rows and columns with clear headings and suitable data types.",
+      "Cleaning: identify duplicate records, missing values and inconsistent categories before relying on a summary.",
+      "Tables and references: understand structured data and the difference between relative and absolute cell references.",
+      "Common formulas: explore calculations, conditional logic and summary functions in a clear business context.",
+      "Lookups: connect matching records across datasets and check the consequences of unmatched or duplicate identifiers.",
+      "PivotTables: summarise records by meaningful categories and confirm the source range and filters used.",
+      "Charts and presentation: choose a readable view that answers a question rather than displaying every available value.",
+      "Error checks: compare totals, inspect unexpected results and document assumptions before sharing a workbook."
+    ],
+    "audience": "Finance learners, bookkeepers, administrators and office professionals may find this subject relevant when maintaining records or preparing summaries. Basic familiarity with entering data in a spreadsheet is a useful starting point, rather than a stated admission condition. Tell Raad which tasks you currently perform and which version of Excel you use so you can discuss fit and current coverage.",
+    "skills": [
+      "Prepare a consistent transaction table with meaningful headings and categories.",
+      "Build a calculation that uses cell references deliberately and can be checked.",
+      "Summarise a dataset with formulas or a PivotTable and reconcile its totals.",
+      "Identify unmatched records and explain why a lookup needs further investigation.",
+      "Present a finding with a labelled chart and a short, supported explanation."
+    ],
+    "application": "Imagine a worksheet containing receipts and payments from several departments. Before calculating totals, check dates, classifications and duplicate entries. A summary can then compare spending by department or period, while a separate check confirms that the summary agrees to the underlying records. If a category appears unusually large, inspect the source rows before drawing a conclusion. The same process can support non-financial records, such as attendance or activity logs: prepare the data, answer a defined question and make the result traceable.",
+    "financeHeading": "Excel for Finance and Accounting",
+    "financeText": "Finance applications include accounting schedules, reconciliations and budget-versus-actual summaries. A reconciliation compares two records and explains differences; it should not hide unexplained items simply to make totals agree. Introductory dashboards can bring selected financial measures together, provided their sources and reporting periods remain clear. These are applications of Excel for Data Analysis, not a separate finance-specific course or booking.",
+    "whyRaad": "Excel connects accounting study with the practical preparation and review of information. Raad's professional-education context makes this a relevant subject for learners who need to organise figures and explain results. Excel is one of the training subjects Raad offers; ask the team about current classes, the software used and whether the current learning arrangements address your needs.",
+    "outcome": "The intended capability is to move from an unorganised dataset to a checked, understandable summary. This includes recognising that the quality of a result depends on source data, references and assumptions, not only formula syntax. The scope supports practical analysis without promising mastery of every Excel feature, advanced automation or an official software certification.",
+    "related": [
+      "quickbooks-fundamentals",
+      "power-bi-foundations",
+      "budgeting-and-forecasting"
+    ]
+  },
+  "quickbooks-fundamentals": {
+    "overviewHeading": "Understand the bookkeeping workflow behind the software",
+    "introduction": [
+      "Bookkeeping software is useful when the person using it understands the transaction being recorded. Creating an invoice, receiving a payment and reviewing an outstanding balance are connected steps, but they are not interchangeable. QuickBooks Fundamentals explores those connections so that everyday records can be followed from supporting documents to account balances and basic reports. Careful setup and consistent classification make later review more meaningful.",
+      "Raad offers QuickBooks training for people interested in practical bookkeeping workflows. This page considers company-file setup, common transactions and report review without assuming QuickBooks Online or Desktop. The relevant edition and current course coverage should be confirmed before making learning arrangements. The focus is on understanding records and checks, rather than treating software output as automatically complete or correct."
+    ],
+    "learningAreas": [
+      "Company-file setup: consider the business information and opening records needed to establish a usable bookkeeping file.",
+      "Chart of accounts: understand how account categories organise transactions and affect the meaning of reports.",
+      "Customers and suppliers: connect contact records with amounts owed by customers and amounts payable to suppliers.",
+      "Sales invoices and receipts: distinguish the record of a sale from the later receipt of payment.",
+      "Bills, expenses and payments: identify what was purchased, how it is classified and whether it has been paid.",
+      "Bank transactions: relate entries to supporting records and check for omissions or duplicate recording.",
+      "Reconciliation: compare the bookkeeping bank record with the statement and investigate differences before completion.",
+      "Basic reports: review balances and transaction detail, checking dates, classifications and unexplained amounts."
+    ],
+    "audience": "Bookkeepers, accounting learners, finance assistants and business owners who maintain records may find this subject relevant. Familiarity with basic transaction types is a helpful starting point; learners wanting more foundation can explore Bookkeeping & Accounting Fundamentals. These are preparation suggestions, not verified admission requirements. Tell Raad which QuickBooks edition you use or expect to use before discussing suitability.",
+    "skills": [
+      "Explain how a chart of accounts connects transaction categories to reports.",
+      "Follow a customer invoice through payment and the review of outstanding balances.",
+      "Distinguish a supplier bill from the payment that settles it.",
+      "Compare a bank record with a statement and identify items needing investigation.",
+      "Review a report using its period, supporting transactions and account classifications."
+    ],
+    "application": "Consider a business that issues a customer invoice and later receives part of the amount due. The record should distinguish the sale from the receipt so that the remaining customer balance remains understandable. On the purchase side, a supplier bill and its settlement also need to be connected without recording the expense twice. A bank reconciliation then checks recorded movements against the statement, followed by a review of receivables, payables and other basic reports. This example illustrates the whole workflow rather than an edition-specific sequence of buttons.",
+    "whyRaad": "QuickBooks training connects bookkeeping concepts with the records used in everyday business. Raad offers training in this subject within its wider professional-education setting, making it relevant to accounting learners and people responsible for routine financial records. Ask about current classes, the edition used and whether the current curriculum matches your work. Software licences and particular teaching arrangements are not assumed to be included.",
+    "outcome": "The intended improvement is a clearer understanding of how common transactions move through a bookkeeping system and how to review the resulting balances. You should be able to explain why an invoice, a payment and a reconciliation perform different jobs. This introductory scope does not establish tax-compliance instruction, certification or authority to make organisation-specific accounting decisions without appropriate review.",
+    "related": [
+      "excel-for-data-analysis",
+      "bookkeeping-and-accounting-fundamentals",
+      "financial-statement-analysis"
+    ]
+  },
+  "financial-modelling-essentials": {
+    "overviewHeading": "Make financial assumptions and their effects visible",
+    "introduction": [
+      "A financial model is a structured way to connect assumptions with calculated results. It may help a business explore revenue, costs and cash needs under different conditions. The model is useful when a reviewer can see which values are inputs, how calculations connect and what changes when an assumption is revised. A complex spreadsheet with unclear logic can be less useful than a modest model whose reasoning is easy to follow.",
+      "Financial Modelling Essentials explores that introductory discipline for accounting and finance learners developing spreadsheet planning skills. The subject connects inputs, calculations, linked schedules and consistency checks. It treats forecasts as conditional estimates rather than predictions that will necessarily happen, and it emphasises documentation so another person can understand the purpose and limitations of the model."
+    ],
+    "learningAreas": [
+      "Model purpose: define the question being explored and choose an appropriate reporting period and level of detail.",
+      "Inputs and calculations: separate assumptions from formulas so changes can be made without obscuring the logic.",
+      "Revenue and expenses: connect forecast values to stated assumptions rather than unexplained increases or hard-coded totals.",
+      "Linked schedules: make supporting calculations feed consistently into summaries and avoid conflicting versions of a value.",
+      "Integrated models: explore how introductory profit, balance and cash schedules relate without assuming advanced modelling coverage.",
+      "Cash-flow forecasts: distinguish the timing of receipts and payments from the recognition of income and costs.",
+      "Scenarios and sensitivity: compare a coherent alternative case or examine the effect of changing a selected assumption.",
+      "Checks and documentation: identify inconsistent balances, explain sources and record the limits of the forecast."
+    ],
+    "audience": "Accounting students, finance learners and staff preparing spreadsheet plans may find this subject useful. Basic spreadsheet familiarity and an understanding of income, expenses and cash are sensible preparation points, not confirmed admission conditions. Discuss your existing experience with Raad. This catalogue description does not imply advanced investment banking training, specialist valuation coverage or a professional modelling credential.",
+    "skills": [
+      "Lay out a simple model with clearly separated assumptions and calculations.",
+      "Connect a supporting schedule to a summary without duplicating its logic.",
+      "Explain how a change in activity affects costs and cash needs.",
+      "Compare an alternative scenario while keeping the changed assumptions visible.",
+      "Write a short model note describing its purpose, sources and principal limitations."
+    ],
+    "application": "A small business wants to understand whether expected sales growth may create a cash shortage. The model starts with assumptions about activity, selling prices, costs and the timing of customer receipts. Linked schedules show how those assumptions affect profit and cash. A second case delays receipts while keeping sales unchanged, making the cash effect visible. Before using the result, a reviewer checks opening balances and the treatment of payment timing. The model does not tell the business what will happen; it helps identify which assumptions deserve attention and what questions to investigate.",
+    "whyRaad": "Financial modelling connects accounting understanding with practical planning and reviewable spreadsheet work. It is a relevant extension of the professional subjects presented by Raad, particularly for learners who want to explain how assumptions affect financial information. Ask the team about availability and whether current coverage matches your planning needs. The listed learning areas do not confirm a scheduled course or a final syllabus.",
+    "outcome": "The intended capability is to understand and prepare a simple, connected financial model whose main assumptions can be inspected. You should be able to explain why consistency checks and cash timing matter, and why a result changes under another scenario. Forecasts remain limited by available information and assumptions; modelling supports judgement rather than replacing it or guaranteeing accuracy.",
+    "related": [
+      "excel-for-data-analysis",
+      "budgeting-and-forecasting",
+      "financial-statement-analysis"
+    ]
+  },
+  "ngo-financial-reporting": {
+    "overviewHeading": "Connect project spending with budgets and supporting records",
+    "introduction": [
+      "NGO financial reporting connects expenditure records with the purpose and budget of a funded project. A useful report shows not only how much was spent, but how the figures relate to agreed headings and supporting documents. The same records also help a team monitor resources, understand differences from plan and prepare questions for further review. Consistent classification and a clear document trail make those conversations more reliable.",
+      "This subject is relevant to NGO finance staff, project administrators and accounting learners. It expands introductory reporting into the surrounding financial-management context without presenting a comprehensive grant-compliance qualification. Donor requirements differ: the applicable grant agreement and organisational policies determine the rules for a particular project. The learning areas help explain the records and controls that support a report, rather than inventing one universal donor standard."
+    ],
+    "learningAreas": [
+      "Project accounting: connect transactions with the relevant project, activity and reporting period using consistent identifiers.",
+      "Grant budgets: understand agreed headings and the assumptions behind planned expenditure before comparing actual spending.",
+      "Expenditure tracking: organise costs so classifications, totals and exceptions can be reviewed against supporting records.",
+      "Document trails: link report figures to invoices, approvals and other records required by the organisation.",
+      "Restricted funds: recognise that resources may have conditions and should not automatically be treated as interchangeable.",
+      "Budget comparisons: explain differences between planned and actual spending without assuming that every underspend is favourable.",
+      "Project reports: present financial information with a clear period, basis and explanation of significant movements.",
+      "Basic controls: consider review, authorisation and record consistency while referring specific compliance questions to the applicable rules."
+    ],
+    "audience": "NGO finance staff, project administrators and accounting learners may use this subject to understand how financial information supports project oversight. Basic knowledge of transactions and budgets is useful preparation, rather than a verified prerequisite. Describe your reporting responsibilities to Raad without sharing confidential donor or beneficiary records. The catalogue does not confirm training in a particular donor's forms or regulations.",
+    "skills": [
+      "Arrange project expenditure under consistent headings and reporting periods.",
+      "Trace a reported amount to the records that support its classification.",
+      "Prepare a budget-versus-actual summary and flag significant differences for review.",
+      "Explain why a spending restriction must be checked before reallocating funds.",
+      "Write a concise financial note that distinguishes facts from matters awaiting clarification."
+    ],
+    "application": "A project team needs an expenditure summary for a reporting period. Transactions are assigned to budget headings and checked against the supporting documents. One heading appears below budget because an activity was delayed, while another contains a cost whose classification is unclear. The report explains the timing difference and flags the unresolved item rather than moving it to a convenient heading. A reviewer can follow each figure back to the records. This example shows how reporting supports management while keeping approval and compliance decisions within the relevant organisational process.",
+    "whyRaad": "NGO reporting connects bookkeeping, budgets and professional communication, all relevant to Raad's accounting and professional-development context. Enquiring about this subject can help you discuss the relationship between your recording work and the reports your team needs. Ask about availability and current coverage, including whether the learning arrangements suit your project responsibilities. No donor affiliation or compliance accreditation is implied.",
+    "outcome": "The intended capability is to organise and explain an introductory project financial report with a more visible connection to budgets and supporting records. You should recognise why restrictions, reporting periods and review controls matter. The subject does not authorise expenditure or establish that a particular report meets a donor agreement; those conclusions require the applicable documents and appropriate organisational review.",
+    "related": [
+      "budgeting-and-forecasting",
+      "quickbooks-fundamentals",
+      "professional-report-writing"
+    ]
+  },
+  "power-bi-foundations": {
+    "overviewHeading": "Build reporting around a clear question",
+    "introduction": [
+      "Business intelligence connects organised data with questions that people need to answer. A dashboard may look polished while still using inconsistent categories, an incorrect relationship or a measure whose meaning is unclear. Power BI Foundations explores the preparation and modelling behind a readable report, so visual choices are connected to reliable information and a defined purpose. The focus is an introduction to reporting rather than displaying as many charts as possible.",
+      "Raad offers Power BI training. This subject is relevant to professionals beginning business intelligence, including staff who work with management and financial reports. It retains broad coverage of datasets, simple relationships and reports while also explaining finance applications. Confirm the current curriculum, product version and any access or licence requirements with Raad before arranging study."
+    ],
+    "learningAreas": [
+      "Data imports: identify the source and structure of a dataset before bringing it into a report.",
+      "Cleaning and transformation: address inconsistent types, missing values and naming differences that can affect interpretation.",
+      "Basic data models: organise related information so a report can connect records in a meaningful way.",
+      "Relationships: understand how tables connect and why duplicate or unmatched keys need attention.",
+      "Introductory measures: distinguish a defined calculation from the raw values used to produce it.",
+      "Charts: select a visual that answers a question and label the values and periods clearly.",
+      "Filters and interaction: consider how a user's selection changes the information being displayed.",
+      "Report review: check totals, context and interpretation before relying on a dashboard in a discussion."
+    ],
+    "audience": "Professionals beginning business intelligence, finance assistants and reporting staff may find the subject useful. Experience with organised spreadsheet data is a helpful starting point, not an official admission rule. Tell Raad what information you work with and how you currently report it. The catalogue does not promise free publishing, included software licences, advanced automation or a vendor certification.",
+    "skills": [
+      "Describe the question a report should answer before choosing its visuals.",
+      "Identify basic preparation issues in a sample dataset and explain their effect.",
+      "Explain how a simple relationship connects two sets of records.",
+      "Create or interpret a labelled report with understandable measures and filters.",
+      "Check whether a displayed total agrees with its source and reporting context."
+    ],
+    "application": "Consider a sample dataset of monthly expenditure and budget figures. The records first need consistent dates, department names and category identifiers. A report can then compare actuals with budgets and allow a reader to inspect one department or period. Before interpreting a difference, check that the same scope is being compared and that filters have not hidden part of the data. This example demonstrates why a useful dashboard depends on preparation, calculation and explanation as well as visual design.",
+    "financeHeading": "Power BI for Finance and Reporting",
+    "financeText": "Finance applications include management dashboards, relevant key performance indicators and budget-versus-actual views. A KPI is useful only when its definition and purpose are clear. Financial trends should be considered alongside accounting context and data limitations, rather than treated as explanations by themselves. These applications form part of Power BI Foundations; Finance discovery does not create an additional course or separate booking.",
+    "whyRaad": "Power BI connects data organisation with the explanation of business and financial information. Raad offers training in this subject within its professional-education context, making it relevant to learners who want to move from spreadsheet records towards clearer reports. Ask about current classes, learning arrangements and product requirements, including any requirements for sharing a report with others.",
+    "outcome": "The intended improvement is an understanding of how prepared data, simple models and readable visuals work together. You should be better able to question what a dashboard shows and check the conditions behind its figures. This introductory scope supports practical reporting while recognising that sound interpretation remains a responsibility of the person using the information.",
+    "related": [
+      "excel-for-data-analysis",
+      "financial-modelling-essentials",
+      "digital-productivity"
+    ]
+  },
+  "digital-productivity": {
+    "overviewHeading": "Make everyday digital work easier to find and follow",
+    "introduction": [
+      "Digital productivity concerns the way information and tasks are organised, not simply the number of applications in use. A document can be difficult to locate, a team can edit the wrong version and a routine process can depend on one person's memory. Clear naming, sensible structure and visible responsibilities help people understand what exists, which version matters and what should happen next.",
+      "This subject is relevant to students, administrators and office teams handling documents and shared work. It explores practical organisation and repeatable workflows without assuming a particular software suite. The starting point is a task people need to complete reliably. Choosing a tool comes after understanding that task, the people involved and the information they need to share."
+    ],
+    "learningAreas": [
+      "File naming: use consistent, meaningful names that help someone identify a document without opening every file.",
+      "Folder structure: organise related material around a clear purpose and avoid unnecessary layers or competing locations.",
+      "Version awareness: distinguish working drafts, reviewed material and the agreed version used for a task.",
+      "Shared work: make responsibilities and handover points clear when several people contribute to one document.",
+      "Task organisation: connect an action with its owner, supporting information and realistic completion point.",
+      "Repeatable processes: document routine steps so the work can be understood and followed by another person.",
+      "Permissions: recognise that access should reflect a person's role and the sensitivity of the information.",
+      "Protecting work: consider approved storage, recovery arrangements and information-handling rules without assuming a cybersecurity curriculum."
+    ],
+    "audience": "Students managing assignments, administrators maintaining records and office teams coordinating documents may find this subject useful. Familiarity with basic file and document tasks provides a sensible starting point. You can describe a recurring difficulty, such as locating the current file or tracking approvals, when enquiring. No particular application, subscription or official digital proficiency level is assumed.",
+    "skills": [
+      "Create a naming approach that identifies the purpose and status of a document.",
+      "Arrange a shared project folder so another person can navigate it.",
+      "Record the owner and next action for a piece of shared work.",
+      "Write a short process guide for a recurring document task.",
+      "Identify a version or access question that needs clarification before sharing."
+    ],
+    "application": "An office team prepares a recurring report using several source files. Copies are stored in personal folders, and the latest draft is unclear. A more organised workflow identifies one agreed working location, uses meaningful names and records when the document is ready for review. Responsibilities explain who updates the data and who checks the final version. Access follows the organisation's own rules. The improvement comes from making the process visible, rather than assuming a new application will automatically solve problems with ownership or inconsistent working habits.",
+    "whyRaad": "Professional study and office work both depend on organised information. Raad's education context makes everyday digital working a relevant subject to discuss, particularly when learners need to manage documents alongside accounting or reporting tasks. Ask about availability, the current curriculum and the tools used, if any. Course-specific software access and support arrangements should be confirmed directly.",
+    "outcome": "The intended capability is to organise and coordinate routine digital work more consistently. You should be able to explain where a document belongs, which version is in use and who is responsible for the next step. The subject does not promise a measured time saving or specialist security expertise; it focuses on clearer, more repeatable working practices.",
+    "related": [
+      "time-management",
+      "excel-for-data-analysis",
+      "power-bi-foundations"
+    ]
+  },
+  "ai-for-professionals": {
+    "overviewHeading": "Use AI assistance with a clear purpose and review process",
+    "introduction": [
+      "Generative AI can help produce a draft, organise ideas or summarise supplied material, but a fluent response is not evidence that the content is accurate. Useful professional use begins by defining the task and deciding how the result will be checked. The person using the output remains responsible for its meaning, suitability and factual basis. This makes review part of the workflow rather than an optional final glance.",
+      "AI for Professionals explores practical assistance for students, administrators and working professionals. It considers instructions, context, revision and source checking, using information that is appropriate to share. The subject is about supervised application, not building AI models. It also asks when assistance is unnecessary or unsuitable, particularly where confidentiality, specialist judgement or a lack of reliable sources makes an output difficult to validate."
+    ],
+    "learningAreas": [
+      "Task definition: explain what you need, who the output is for and what a useful result should contain.",
+      "Context: provide relevant background and source material without adding unnecessary or sensitive information.",
+      "Instructions: specify the scope, format and constraints so a draft can be assessed against a clear request.",
+      "Refining drafts: identify a particular weakness and request a revision rather than accepting the first response.",
+      "Summarising: compare a summary with its source to check for omissions, altered meaning and unsupported additions.",
+      "Research support: use suggestions as starting points and verify claims against reliable, directly relevant sources.",
+      "Confidentiality: consider organisational approval and information sensitivity before putting material into an external tool.",
+      "Human review: decide what needs checking and when a task requires a knowledgeable person rather than AI assistance."
+    ],
+    "audience": "Students, administrators and professionals exploring AI for everyday work may find this subject relevant. Familiarity with the task you want help with is more useful than assuming every task needs automation. You can begin with public or non-confidential material. The catalogue does not establish a technical prerequisite, include a vendor subscription or promise access to a particular model.",
+    "skills": [
+      "Write an instruction with a defined audience, purpose and expected format.",
+      "Provide only the source context needed for an appropriate assistance task.",
+      "Compare a generated communication with the facts and intent of its source.",
+      "Identify a claim or reference that needs independent verification.",
+      "Explain why a sensitive or specialised task should be handled differently."
+    ],
+    "application": "Imagine preparing a routine announcement from an approved, non-confidential set of notes. The instruction identifies the audience, the key facts and the required tone. After receiving a draft, the reviewer checks that no date, commitment or benefit has been invented and that no essential point has been lost. A revision can improve clarity while retaining the verified facts. Before sharing, the responsible person approves the wording. This example shows how AI can assist composition while the source material and human review remain the basis of the final message.",
+    "whyRaad": "Professional education requires learners to understand and explain information, not simply reproduce convincing text. That makes critical use of AI a relevant subject to discuss within Raad's wider learning context. Ask whether current availability and coverage fit the tasks you have in mind, and confirm any tools or access required. The course listing does not establish a vendor partnership or certification.",
+    "outcome": "The intended capability is to choose a suitable assistance task, write useful instructions and review the result against an explicit standard. You should be better able to recognise unsupported statements and decide when additional checking is needed. Generated information is not guaranteed to be correct, and the subject does not promise a fixed productivity improvement or replacement of professional judgement.",
+    "related": [
+      "ai-for-accounting-workflows",
+      "digital-productivity",
+      "professional-report-writing"
+    ]
+  },
+  "ai-for-accounting-workflows": {
+    "overviewHeading": "Keep accounting evidence and professional review at the centre",
+    "introduction": [
+      "Accounting-related AI assistance needs a clear boundary between drafting an explanation and establishing that the explanation is correct. A tool may produce a plausible account of a financial movement without understanding the actual transactions behind it. The responsible person must check calculations, source records and context before using the result. Assistance should make a reviewable task easier to organise, not remove the need to understand it.",
+      "This subject explores supervised uses for accounting learners and finance teams, including narrative drafting, process documentation and reviewing spreadsheet suggestions. Examples should use synthetic or appropriately anonymised information. The scope does not imply autonomous posting, audit opinions or compliance decisions. It also does not authorise placing confidential financial records in a tool that the organisation has not approved."
+    ],
+    "learningAreas": [
+      "Task selection: distinguish an explanatory or drafting task from a decision that requires authorised professional judgement.",
+      "Narrative drafting: organise an explanation of figures while keeping the supporting evidence available for review.",
+      "Process documentation: turn verified working steps into a draft description and check it against actual practice.",
+      "Interpreting outputs: identify assumptions, missing context and claims that go beyond the supplied financial information.",
+      "Spreadsheet suggestions: review suggested formulas or structures using known inputs, expected results and independent checks.",
+      "Calculation validation: verify amounts and relationships rather than trusting an explanation because it reads fluently.",
+      "Information handling: use synthetic or anonymised examples and follow the organisation's approval and confidentiality rules.",
+      "Review responsibilities: retain clear ownership of checking, approval and any action taken in the accounting system."
+    ],
+    "audience": "Accounting learners, finance assistants and teams considering AI support for routine documentation may find this subject relevant. Understanding the underlying accounting task is an important preparation point, not a published admission requirement. Someone unfamiliar with a report may struggle to detect a plausible error in a generated explanation. Discuss your experience and intended use with Raad before choosing the subject.",
+    "skills": [
+      "Identify an accounting assistance task whose output can be checked reliably.",
+      "Prepare a synthetic example without exposing confidential records or personal information.",
+      "Check a draft financial narrative against movements shown in the source data.",
+      "Test a suggested spreadsheet calculation against independently established results.",
+      "Document who reviews an output and which decisions remain outside the tool."
+    ],
+    "application": "Suppose a synthetic report shows an increase in an expense category between two periods. An AI draft may attribute the increase to higher prices, although the supplied figures do not establish the cause. A knowledgeable reviewer checks transaction volumes, timing and classification before accepting that explanation. The final narrative may simply describe the movement and identify questions to investigate. This is useful assistance only if the reviewer can distinguish an observed change from an unsupported causal claim. No entry should be posted or decision approved merely because the narrative sounds reasonable.",
+    "whyRaad": "Raad's accounting and professional-education context makes evidence-based review central to this subject. Learners can discuss how AI assistance relates to the bookkeeping, spreadsheet and reporting work they already understand. Ask about availability and current coverage, including the tools used and the treatment of example data. The catalogue does not promise access to confidential case records or automated accounting services.",
+    "outcome": "The intended improvement is the ability to use assistance within a controlled, reviewable accounting workflow. You should recognise when an output needs calculation checks, source verification or a more informed interpretation. This scope supports critical review and documentation; it does not grant authority to issue audit opinions, make compliance decisions or replace the person accountable for the financial work.",
+    "related": [
+      "ai-for-professionals",
+      "excel-for-data-analysis",
+      "quickbooks-fundamentals"
+    ]
+  },
+  "digital-marketing-foundations": {
+    "overviewHeading": "Connect your message with a defined audience and objective",
+    "introduction": [
+      "Digital marketing begins with understanding who a message is for and what it should help that audience do. Publishing frequently is not the same as communicating effectively. A useful plan connects customer needs, a clear offer, suitable channels and a way to evaluate the result. Without that connection, a team can spend time on activity that is easy to count but difficult to justify.",
+      "Digital Marketing Foundations introduces these decisions for early-career marketers, small teams and entrepreneurs. It considers audience definition, channel choice and meaningful measurement alongside basic content and search visibility. The subject focuses on a simple, reasoned campaign plan rather than advanced advertising operations. Results are something to assess against an objective, not a guaranteed increase in sales, reach or rankings."
+    ],
+    "learningAreas": [
+      "Audience definition: identify the people you want to reach and the needs or questions relevant to them.",
+      "Positioning: explain what an offer provides and why that matters without relying on unsupported claims.",
+      "Campaign objectives: choose a specific purpose so activity and results can be considered together.",
+      "Channel selection: compare suitable ways to reach the audience according to their habits and the message.",
+      "Social media: consider its role in a wider communication plan rather than assuming every platform is necessary.",
+      "Content purpose: connect each message with a useful audience question or an action that serves the objective.",
+      "Elementary search visibility: make information clear and relevant without treating keywords as a guarantee of ranking.",
+      "Measurement: distinguish activity counts from outcomes that help evaluate whether the campaign served its purpose."
+    ],
+    "audience": "Early-career marketers, communications staff, entrepreneurs and small-business teams may find this subject useful when planning a focused campaign. A clear description of an audience and offer is a helpful starting point. No advanced paid-advertising experience or platform qualification is assumed. Ask Raad whether the current coverage fits your goals and confirm course availability before making arrangements.",
+    "skills": [
+      "Describe a target audience using relevant needs rather than an overly broad label.",
+      "Write a campaign objective that can guide choices about content and channels.",
+      "Explain why a selected channel fits a particular message and audience.",
+      "Prepare a simple campaign outline with responsibilities and a review point.",
+      "Choose useful measures and interpret results without overstating what they prove."
+    ],
+    "application": "A small team wants people to understand how to enquire about a service. Its campaign begins with common customer questions and a clear explanation of the service. The team chooses a channel used by that audience and prepares content that directs interested readers to existing information. Review considers whether enquiries became more relevant and which questions remain unanswered, rather than celebrating views alone. The next plan can respond to those findings. This example shows how an objective makes measurement useful while recognising that many factors affect audience behaviour.",
+    "whyRaad": "Professional development includes explaining ideas and services clearly to the people who need them. Raad's wider education setting provides a relevant context for discussing introductory marketing skills alongside communication and content planning. Ask about current availability and the learning arrangements for this subject. The course description does not establish platform partnerships, advertising certification or access to promotional services.",
+    "outcome": "The intended capability is to organise a basic marketing plan with a clear audience, objective and review approach. You should be able to explain the reasoning behind a channel or content choice and identify what the available results can tell you. The subject does not guarantee commercial outcomes or imply advanced expertise in every digital marketing platform.",
+    "related": [
+      "content-planning",
+      "personal-branding",
+      "effective-communication"
+    ]
+  },
+  "content-planning": {
+    "overviewHeading": "Give each piece of content a purpose",
+    "introduction": [
+      "A content plan connects what an audience needs to know with what a team can produce, review and publish consistently. A calendar is useful, but dates alone do not explain why a message belongs in the plan. Effective planning identifies questions, chooses suitable themes and formats, and makes responsibilities visible. It also leaves room to respond when audience feedback shows that the original plan missed something important.",
+      "This subject is relevant to communications and marketing teams organising regular information. It develops the relationship between a clear message, a workable content calendar and review of performance. Planning is distinct from advanced production: the subject does not imply specialist design, video-editing or copy-production instruction. Its focus is organising purposeful communication before investing effort in creating individual assets."
+    ],
+    "learningAreas": [
+      "Audience questions: identify the information people seek and distinguish genuine needs from assumptions about their interests.",
+      "Content themes: group related ideas so the plan has a clear focus without repeating the same message.",
+      "Message clarity: define the point a reader should understand and the evidence or detail supporting it.",
+      "Formats: select a suitable way to explain an idea according to the audience and production resources.",
+      "Channel fit: adapt the presentation of a message to its context while keeping facts consistent.",
+      "Publication scheduling: organise a calendar with realistic timing, responsibilities and relevant dependencies.",
+      "Briefs and review: record the purpose, required information and approval steps before a piece is published.",
+      "Performance review: use relevant feedback and measures to decide what to repeat, revise or stop."
+    ],
+    "audience": "Communications staff, marketing teams and people responsible for a small organisation's regular updates may find this subject relevant. A list of real customer or student questions can provide a useful starting point. No advanced design software knowledge is stated as a requirement. Discuss the channels and kinds of content you manage with Raad when asking about course fit and availability.",
+    "skills": [
+      "Translate audience questions into purposeful content themes and individual ideas.",
+      "Build a calendar that identifies ownership, review stages and publication timing.",
+      "Write a simple content brief with one clear message and supporting facts.",
+      "Check consistency when the same information appears in different formats.",
+      "Use audience feedback to revise the next plan rather than repeat it unchanged."
+    ],
+    "application": "A team planning a month of information for prospective students begins with the questions it actually receives. These may concern choosing a subject, understanding entry routes or finding contact details. The plan groups related questions, assigns a format and identifies who will verify the facts before publication. After the content is shared, the team reviews which questions remain unresolved and whether readers reached the relevant information. The next calendar responds to that evidence. This makes the plan a communication tool rather than an obligation to fill a fixed number of empty slots.",
+    "whyRaad": "Clear information supports both professional education and the decisions learners make about their next step. Raad is a relevant place to discuss how content planning connects audience needs with organised communication. Explain your current responsibilities and ask whether the available learning arrangements address them. This subject's presence in the catalogue does not establish a content-production service or access to specialist software.",
+    "outcome": "The intended capability is to organise a purposeful content plan that another team member can understand and follow. You should be able to explain the role of each item, what needs to be checked and how feedback will inform the next plan. The subject does not promise audience growth, engagement levels or mastery of every production format.",
+    "related": [
+      "digital-marketing-foundations",
+      "personal-branding",
+      "professional-report-writing"
+    ]
+  },
+  "career-readiness": {
+    "overviewHeading": "Prepare to explain what you can contribute",
+    "introduction": [
+      "Career readiness involves understanding the work you want to pursue and presenting relevant evidence of what you can contribute. A CV is more useful when it selects information for a particular role, and an interview answer is stronger when it explains an actual situation rather than a memorised claim. Preparation also includes identifying what you still need to learn and choosing a realistic next step.",
+      "This subject is relevant to students, job seekers and early-career professionals in Afghanistan. It connects transferable skills, focused applications and interview preparation with professional-development goals. The emphasis is on honest presentation and informed preparation. It does not imply recruitment access, placement services or a guarantee of interviews or employment; hiring decisions remain with the organisations receiving applications."
+    ],
+    "learningAreas": [
+      "Role understanding: read the responsibilities and requirements of an opportunity before deciding what information is relevant.",
+      "Transferable skills: identify capabilities from study, work or genuine responsibilities that may apply in another setting.",
+      "Evidence selection: choose specific examples that support a claim about your contribution or ability.",
+      "Focused CVs: organise relevant experience and education clearly without inflating titles, duties or qualifications.",
+      "Applications: connect your actual experience with a role and explain interest in clear, professional language.",
+      "Interview preparation: develop structured examples that explain the situation, your action and the result or learning.",
+      "Questions and reflection: prepare useful questions and review what an experience reveals about your preparation.",
+      "Development goals: identify learning priorities that are realistic and relevant to the kind of work you seek."
+    ],
+    "audience": "Students preparing for work, job seekers reviewing applications and early-career professionals considering their next role may find this subject useful. A long employment record is not assumed: study projects and other genuine responsibilities can also provide relevant examples. Bring an accurate account of your experience and goals when discussing fit with Raad. Course availability and learning arrangements require confirmation.",
+    "skills": [
+      "Identify the parts of your experience that are relevant to a stated role.",
+      "Write a focused CV summary supported by truthful examples.",
+      "Explain your own contribution without claiming responsibility for an entire team's work.",
+      "Prepare an interview example that follows a clear sequence and answers the question.",
+      "Set a realistic development goal based on a specific gap in your preparation."
+    ],
+    "application": "A learner applying for an administrative role has helped maintain records during a study project. The CV can describe the actual work, such as organising files and checking missing information, without suggesting formal employment that did not occur. An interview example explains the task, the learner's contribution and what improved or was learned. Reviewing the role may reveal that a particular spreadsheet skill needs development. The next-step plan addresses that gap rather than relying on a more impressive description of the same experience.",
+    "whyRaad": "Professional education connects learning with the ability to explain its relevance to work. Raad's wider education setting makes career preparation a relevant topic to discuss alongside communication and personal branding. Ask the team whether current coverage suits the applications or transitions you are considering. The catalogue does not establish recruitment partnerships, employer referrals or a guaranteed career-support service.",
+    "outcome": "The intended improvement is a clearer, more realistic approach to presenting skills and preparing for opportunities. You should be better able to select evidence, explain experience honestly and identify a useful learning priority. These capabilities support preparation; they cannot determine an employer's decision or guarantee a particular career outcome.",
+    "related": [
+      "personal-branding",
+      "effective-communication",
+      "time-management"
+    ]
+  },
+  "professional-report-writing": {
+    "overviewHeading": "Make findings useful to the person reading them",
+    "introduction": [
+      "A professional report helps a reader understand a situation and decide what to do next. Its value depends on the quality of the evidence and the clarity of the explanation, not simply its length. A useful report distinguishes what was observed, how that information was interpreted and why a recommendation follows. Readers should be able to trace the reasoning without having to reconstruct the writer's entire working process.",
+      "Professional Report Writing is relevant to administrators, NGO staff and professionals who explain findings in documents. The subject connects purpose, structure and concise writing with evidence and practical recommendations. It considers readable tables, source acknowledgement and editing while keeping the scope general. It does not establish legal, audit or donor-reporting compliance expertise for a particular sector."
+    ],
+    "learningAreas": [
+      "Purpose and audience: identify the question the report should answer and the decisions its readers need to make.",
+      "Report structure: arrange background, method, findings and recommendations in a sequence suited to the task.",
+      "Executive summaries: present the essential issue, findings and next steps without introducing unsupported new information.",
+      "Evidence organisation: connect notes, records and sources with the findings they support.",
+      "Facts and interpretation: distinguish a documented observation from an explanation or judgement about its meaning.",
+      "Tables and figures: label information clearly and explain why it matters to the report's purpose.",
+      "Sources: acknowledge where information came from so a reader can assess and follow the evidence.",
+      "Editing: remove repetition, clarify ambiguous statements and check consistency between findings and recommendations."
+    ],
+    "audience": "Administrators, NGO staff, learners and other professionals who prepare written findings may find this subject useful. A short report or a set of non-confidential notes can provide a starting example. Familiarity with the subject being reported helps you judge whether an explanation is accurate. No particular reporting standard or official language level is stated as an admission requirement.",
+    "skills": [
+      "Create an outline that answers a defined question for a specific reader.",
+      "Write a finding that identifies the evidence and its relevant limitation.",
+      "Prepare a table with clear headings, units and reporting context.",
+      "Link a recommendation to a finding instead of presenting an unsupported preference.",
+      "Edit a draft so its summary, main text and conclusion remain consistent."
+    ],
+    "application": "An office reviews delays in processing routine requests. The report explains which records were examined, identifies the stages where delays occurred and distinguishes documented waiting times from possible causes. A recommendation proposes clarifying a handover because the evidence shows repeated gaps at that stage. Another possible cause lacks sufficient information and is marked for investigation. The summary communicates these main points without overstating certainty. This example shows how a readable report can support action while making the limits of its findings visible.",
+    "whyRaad": "Professional and accounting education both involve explaining evidence to others. Raad is a relevant place to enquire about report-writing skills that connect analysis with clear communication. Describe the kinds of reports you prepare and ask about suitability, availability and current learning arrangements. A general writing subject should not be assumed to provide specialised audit, legal or donor-compliance instruction.",
+    "outcome": "The intended capability is to prepare a readable, evidence-based workplace report whose recommendations can be followed back to its findings. You should understand how structure and editing help a reader assess the reasoning. The subject does not replace specialist review where a document has formal regulatory or contractual requirements; those requirements must be checked separately.",
+    "related": [
+      "effective-communication",
+      "presentation-skills",
+      "ngo-financial-reporting"
+    ]
+  },
+  "financial-statement-analysis": {
+    "overviewHeading": "Read financial performance in its proper context",
+    "introduction": [
+      "Financial statement analysis is the process of using reported figures to ask informed questions about performance, financial position and cash flows. A rise in profit does not by itself explain the condition of a business, and a single ratio rarely provides a complete answer. Useful analysis connects the main statements, compares appropriate periods and considers the accounting choices and business circumstances behind the numbers.",
+      "This subject is relevant to accounting learners, finance staff, managers and business owners who want to understand financial information more clearly. It introduces statements of financial position, profit or loss and cash flows alongside basic ratios and trend analysis. The focus is supported interpretation: explain what the available evidence suggests, recognise its limitations and identify what needs further investigation."
+    ],
+    "learningAreas": [
+      "Financial position: understand the relationship between assets, liabilities and equity at a reporting date.",
+      "Profit or loss: distinguish revenue, expenses and reported profit over a period from cash received and paid.",
+      "Cash flows: consider how operating, investing and financing movements help explain changes in cash.",
+      "Statement connections: follow relationships between results, balances and cash without treating each statement in isolation.",
+      "Profitability and efficiency: explore measures of returns and resource use while checking their definitions and inputs.",
+      "Liquidity and gearing: consider short-term resources and financing structure without assuming a ratio alone establishes financial health.",
+      "Trends and comparisons: compare periods or suitable businesses while allowing for differences in scale and circumstances.",
+      "Limitations: recognise the effects of accounting policies, estimates, incomplete information and unusual transactions on interpretation."
+    ],
+    "audience": "Accounting learners, finance staff, managers and business owners seeking to understand reports may find this subject useful. Familiarity with basic accounting terms is helpful preparation, rather than a confirmed admission condition. Learners wanting a recording foundation can explore Bookkeeping & Accounting Fundamentals. The catalogue does not present the subject as investment advice, a formal qualification or a certification in analysis.",
+    "skills": [
+      "Identify the main questions answered by the three principal financial statements.",
+      "Calculate or interpret a basic ratio using a clear definition and suitable figures.",
+      "Compare two periods and distinguish a movement from an explanation of its cause.",
+      "Write a supported observation that includes relevant context and limitations.",
+      "Identify additional information needed before making a stronger conclusion."
+    ],
+    "application": "Compare two reporting periods for a sample business. Revenue and profit have increased, but trade receivables have also grown and operating cash has weakened. The analysis describes these movements and asks whether customer collection has slowed or whether timing and activity levels explain the change. A ratio may help frame the question, but it does not establish the cause. Reviewing the notes and relevant transaction information may be necessary. The example shows why analysis should connect statements and lead to reasoned questions rather than immediate labels such as 'good' or 'bad'.",
+    "whyRaad": "Interpreting statements connects accounting study with the reports used in workplace discussions. Raad's professional-education context makes it a relevant place to enquire about this skill alongside bookkeeping, modelling and reporting tools. Discuss the kinds of statements you want to understand and ask about course availability and current coverage. No particular instructor, class schedule or accreditation is implied by the listing.",
+    "outcome": "The intended capability is to explain basic financial performance using connected statements, appropriate comparisons and clearly defined measures. You should recognise when a conclusion goes beyond the available information and be able to communicate questions for further review. The subject does not guarantee the ability to predict business outcomes or make financial decisions without wider context and appropriate expertise.",
+    "related": [
+      "bookkeeping-and-accounting-fundamentals",
+      "financial-modelling-essentials",
+      "power-bi-foundations"
+    ]
+  },
+  "budgeting-and-forecasting": {
+    "overviewHeading": "Plan resources and revise expectations with clear assumptions",
+    "introduction": [
+      "A budget sets out a financial plan, while a forecast reflects an estimate of what may happen based on the information currently available. They serve related but different purposes. Comparing actual results with a budget helps identify differences that deserve explanation; revising a forecast helps a team respond when activity, timing or costs change. Both depend on explicit assumptions and a consistent view of the period being considered.",
+      "Budgeting & Forecasting is relevant to finance staff, department managers, NGO project teams and small-business owners. The subject connects operational plans, cash needs and management reporting. It focuses on organising a simple plan and explaining changes, rather than suggesting that detailed spreadsheets make future outcomes certain. The usefulness of a forecast depends on how its assumptions are reviewed and updated."
+    ],
+    "learningAreas": [
+      "Operational budgets: connect planned activities with the resources and expenditure needed to carry them out.",
+      "Revenue and expense assumptions: explain the quantities, prices and timing behind planned figures.",
+      "Cash budgets: distinguish expected receipts and payments from income and expenses recognised in a period.",
+      "Flexible budgets: consider how an appropriate comparison changes when the actual activity level differs from the original plan.",
+      "Budget-versus-actual review: compare consistent periods and classifications before explaining a difference.",
+      "Variance explanations: investigate whether a movement relates to activity, price, timing or another supported factor.",
+      "Rolling forecasts: revise expectations as new information arrives while keeping the original plan available for comparison.",
+      "Management reporting: communicate assumptions, significant changes and questions requiring a decision or further review."
+    ],
+    "audience": "Finance staff, department managers, NGO project teams and small-business owners may find this subject relevant when planning resources or reviewing spending. Basic spreadsheet and accounting familiarity can help, but these are suggested preparation points rather than verified entry requirements. Explain to Raad whether your main need concerns expenditure planning, cash timing or reporting differences so you can assess fit.",
+    "skills": [
+      "Prepare a simple budget linked to stated activities and assumptions.",
+      "Separate cash timing from the recognition of revenue or expenses.",
+      "Compare actual figures with a consistent budget and flag significant differences.",
+      "Write a variance explanation that distinguishes evidence from an untested assumption.",
+      "Update a cash forecast and explain what changed from the previous version."
+    ],
+    "application": "A project expects an activity to take place in one month, but the timing changes and some costs rise. The original budget remains the reference for the approved plan. A revised cash forecast shows when payments are now expected and whether the change creates a temporary cash need. A budget-versus-actual note explains the timing difference separately from the cost increase. Keeping these explanations distinct helps readers understand what has changed and what decision may be required. The forecast remains an estimate, so later information may require another revision.",
+    "whyRaad": "Budgeting connects accounting information with practical planning and communication. It sits naturally alongside Raad's professional subjects in Excel, financial modelling and NGO reporting. You can discuss the kinds of budgets or forecasts you prepare and ask about availability and current learning arrangements. The catalogue does not establish a particular sector's budgeting rules or a confirmed course intake.",
+    "outcome": "The intended capability is to organise a straightforward budget, interpret actual-versus-plan differences and explain a revised forecast. You should understand why a budget and a forecast should not be used interchangeably and why assumptions need to remain visible. The subject supports informed planning without promising prediction accuracy, financial results or authority to approve an organisation's spending.",
+    "related": [
+      "excel-for-data-analysis",
+      "financial-modelling-essentials",
+      "ngo-financial-reporting"
+    ]
+  },
+  "bookkeeping-and-accounting-fundamentals": {
+    "overviewHeading": "Understand how a transaction becomes an accounting record",
+    "introduction": [
+      "Bookkeeping provides the recording structure behind financial information. A source document records an event, but it still needs to be interpreted, classified and entered consistently before it contributes to a useful account balance. Understanding that process helps explain why missing documents, duplicate entries or incorrect classifications can affect a report even when its totals appear to add up.",
+      "Bookkeeping & Accounting Fundamentals introduces the basic recording cycle for beginners, finance assistants, administrators and business owners. It connects the accounting equation and double entry with journals, ledgers, a trial balance and an introduction to financial statements. This is practical professional development, separate from the formal FIA and ACCA qualification pathways. The listing does not imply a qualification award, exam exemption or professional credit."
+    ],
+    "learningAreas": [
+      "Accounting equation: understand how assets, liabilities and capital or equity relate when a transaction is recorded.",
+      "Double entry: identify the two-sided effect of a transaction and distinguish debit and credit entries from everyday meanings.",
+      "Source documents and journals: connect evidence of a transaction with an organised record of the entry.",
+      "Ledgers and trial balance: collect entries into accounts and understand what a balance check can and cannot establish.",
+      "Receivables and payables: distinguish amounts owed by customers from amounts due to suppliers and follow settlement.",
+      "Cash and bank: record movements consistently and recognise why records should be compared with supporting information.",
+      "Accruals and prepayments: consider why the timing of income or expense recognition may differ from payment timing.",
+      "Financial statements: connect ledger information with an introductory view of performance and financial position."
+    ],
+    "audience": "Beginners, finance assistants, administrators and business owners who want to understand routine records may find this subject relevant. Comfort with basic arithmetic and a willingness to work through examples are useful starting points, not confirmed admission requirements. You do not need to assume prior experience with a specific accounting package. Discuss your background and learning goal with Raad before choosing the subject.",
+    "skills": [
+      "Explain the effect of a simple transaction on the accounting equation.",
+      "Identify entries for common transactions using the underlying event and documents.",
+      "Trace an entry through a journal and ledger to an account balance.",
+      "Prepare or interpret a simple trial balance and recognise its limitations.",
+      "Distinguish an unpaid invoice from its later settlement and explain the difference."
+    ],
+    "application": "Consider a small set of sample source documents: an owner's contribution, a purchase, a sale and a payment. Each document is used to identify the event and the accounts affected. The entries are collected in ledgers, balances are extracted and a trial balance is prepared. If a sale is on credit, the customer's balance remains visible until payment is recorded. A balanced trial balance is a useful check, but it does not prove that every transaction was classified correctly or that none were omitted. That is why supporting records and review remain important.",
+    "whyRaad": "Raad's wider accounting education makes the recording foundations a relevant subject to enquire about. Understanding them can help learners connect practical bookkeeping with later software use or financial statement analysis. Ask about course availability and current coverage, and explain whether your goal is workplace understanding or progression towards formal study. Those are different needs and should be discussed clearly.",
+    "outcome": "The intended capability is to understand the basic recording cycle and why complete, consistent records matter. You should be able to follow a simple transaction from its source to a balance and recognise when an item needs clarification. For a formal qualification pathway, explore FIA or ACCA separately; this short-course subject does not confer their awards, exemptions or certification.",
+    "related": [
+      "quickbooks-fundamentals",
+      "excel-for-data-analysis",
+      "financial-statement-analysis"
+    ]
+  }
+}
