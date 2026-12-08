@@ -1,0 +1,71 @@
+/* Text-only accommodations for the approved homepage wording. */
+.home-page .cinema-copy-inner[hidden] {display:none!important}
+.home-brand-text {text-transform:none!important}
+.home-page .cinema-hero .cinema-copy .home-hero-slogan {font-size:1rem;letter-spacing:.035em;text-transform:none;line-height:1.5}
+.home-page .home-hero-slogan strong {font-weight:750}
+.home-page :is(h1,h2,h3,.button,.text-link),.home-footer h3 {overflow-wrap:break-word}
+.home-page .home-about-bottom .home-learning-heading {font-size:1.4rem;font-weight:700;line-height:1.3;letter-spacing:normal;margin:0}
+.home-page .about-commitments h3 {max-width:none}
+.home-pathway-name {display:block;font-size:1rem;line-height:1.5;letter-spacing:normal;margin-top:8px}
+
+/* The supplied illustrations have a quiet upper field and a detailed lower edge. */
+.home-pathways .pathway-acca {--pathway-art:url('/assets/qualification-cards/acca.png');--pathway-ink:#491681}
+.home-pathways .pathway-fia {--pathway-art:url('/assets/qualification-cards/fia.png');--pathway-ink:#103e78}
+.home-pathways .pathway-cia {--pathway-art:url('/assets/qualification-cards/cia.png');--pathway-ink:#123c72}
+.home-pathways .pathway-card {
+  --card-inset:clamp(1.25rem,2.2vw,1.875rem);
+  display:flex; flex-direction:column; isolation:isolate; container-type:inline-size;
+  min-width:0; padding:var(--card-inset) 0 clamp(8rem,60%,25rem);
+  border:1px solid #cbd4e8; border-radius:12px; background:#eff0fb;
+  color:#192b46;
+}
+.home-pathways .pathway-card::before {background:var(--pathway-ink)}
+.home-pathways .pathway-card::after {
+  content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:var(--pathway-art) right bottom / cover no-repeat;
+}
+/* Keep every illustrated object at its original proportions. Only the empty
+   middle of each portrait image stretches when copy wraps or text is zoomed. */
+@supports (width:1cqi) {
+  .home-pathways .pathway-card::after {
+    background:none; border-image-source:var(--pathway-art);
+    border-image-slice:14% 0 57% fill; border-image-width:17.5cqi 0 71.25cqi;
+  }
+}
+.home-pathways .pathway-card > * {margin-inline:var(--card-inset)}
+.home-pathways .card-top {margin-bottom:.9rem;color:var(--pathway-ink)}
+.home-pathways .card-top > span {color:#43516b}
+.home-pathways .pathway-card h3 {color:var(--pathway-ink);line-height:1.12}
+.home-pathways .home-pathway-name {margin-top:.3rem;line-height:1.35}
+.home-pathways .pathway-subtitle {margin-block:.8rem .45rem;line-height:1.45;color:#192b46}
+.home-pathways .pathway-card p {flex:1;max-width:36ch;color:#293b55;line-height:1.55}
+.home-pathways .card-bottom {
+  align-self:flex-start; gap:.5rem; margin-top:1rem; padding:0; border:0;
+  color:var(--pathway-ink); font-weight:700;
+}
+.home-pathways .card-bottom span {font-size:.95rem}
+.home-pathways .card-bottom svg {width:1rem;height:1rem}
+.home-pathways .pathway-card:is(:hover,:focus-visible) .card-bottom span {text-decoration:underline;text-underline-offset:.22em}
+.home-pathways .pathway-card:focus-visible {outline:3px solid #48358e;outline-offset:3px}
+@media (max-width:760px) {
+  .home-pathways {max-width:32rem;margin-inline:auto}
+}
+@media (forced-colors:active) {
+  .home-pathways .pathway-card::after {display:none}
+  .home-pathways .pathway-card {padding-bottom:var(--card-inset);border-color:LinkText}
+}
+.home-page .showcase-category,.home-footer h3 {text-transform:none}
+.home-page .button {max-width:100%;white-space:normal}
+
+/* Factual support copy replaces the fictional reviews and portrait atlas.
+   The existing panels, colours, transitions, rotation and controls are reused. */
+.home-proof .testimonial-copy {left:30px;right:30px}
+.home-proof .testimonial-person {margin:0 0 18px}
+.home-proof .testimonial-person strong {font-size:1.35rem;line-height:1.3}
+.home-proof .testimonial-avatars button {color:var(--blue);font-weight:600}
+@media(max-width:760px){
+ .home-proof .testimonial-copy {left:21px;right:21px}
+}
+@media(max-width:390px){
+ .home-proof .testimonial-copy {left:17px;right:17px}
+}
