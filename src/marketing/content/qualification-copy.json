@@ -1,0 +1,1177 @@
+{
+  "cia": [
+    {
+      "id": "overview",
+      "title": "About the qualification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Build advanced expertise in internal auditing, governance, risk management, internal control, ethics, fraud risk, and assurance with specialised CIA preparation at Raad Institute."
+        },
+        {
+          "type": "heading",
+          "text": "About the CIA Certification"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Certified Internal Auditor (CIA) is the only globally recognized professional certification dedicated specifically to internal auditing. It is awarded by The Institute of Internal Auditors (The IIA) and demonstrates that a professional possesses the knowledge and competencies required to perform internal audit responsibilities in organisations around the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "The CIA qualification covers the complete internal audit process, from understanding the purpose and principles of internal auditing to planning and performing engagements, communicating results, evaluating governance and risk management, and managing an effective internal audit function."
+        },
+        {
+          "type": "paragraph",
+          "text": "The qualification is suitable for students and professionals seeking to build or advance careers in:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Internal auditing",
+            "External auditing",
+            "Risk management",
+            "Regulatory compliance",
+            "Corporate governance",
+            "Internal control",
+            "Fraud risk management",
+            "Quality assurance",
+            "Financial and operational assurance"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Earning the CIA designation demonstrates professional commitment, technical competence, ethical awareness, and the ability to apply the Global Internal Audit Standards in practical business environments."
+        }
+      ]
+    },
+    {
+      "id": "cia-exam-structure",
+      "title": "CIA Exam Structure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The standard CIA qualification consists of three computer-based, multiple-choice examinations. Each part focuses on a different stage of internal audit work."
+        },
+        {
+          "type": "heading",
+          "text": "Part 1 — Internal Audit Fundamentals"
+        },
+        {
+          "type": "paragraph",
+          "text": "Part 1 develops a strong understanding of the purpose, principles, and professional foundations of internal auditing."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Foundations and purpose of internal auditing",
+            "The internal audit mandate",
+            "Independence and objectivity",
+            "Ethics and professionalism",
+            "Due professional care",
+            "Governance, risk management, and control",
+            "Fraud risks and organisational misconduct",
+            "The role and responsibilities of internal auditors"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam format: 125 multiple-choice questions\nExam duration: 150 minutes"
+        },
+        {
+          "type": "heading",
+          "text": "Part 2 — Internal Audit Engagement"
+        },
+        {
+          "type": "paragraph",
+          "text": "Part 2 develops the practical skills required to plan, perform, supervise, document, and communicate internal audit engagements."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Engagement planning",
+            "Establishing engagement objectives and scope",
+            "Risk assessment",
+            "Information gathering and analysis",
+            "Analytical procedures",
+            "Evaluation of audit evidence",
+            "Engagement documentation",
+            "Developing findings and recommendations",
+            "Engagement supervision",
+            "Reporting and communication",
+            "Monitoring the implementation of agreed actions"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam format: 100 multiple-choice questions\nExam duration: 120 minutes"
+        },
+        {
+          "type": "heading",
+          "text": "Part 3 — Internal Audit Function"
+        },
+        {
+          "type": "paragraph",
+          "text": "Part 3 develops the knowledge required to manage, evaluate, and continuously improve an effective internal audit function."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Internal audit strategy and operations",
+            "Risk-based audit planning",
+            "Coordination and reliance on other assurance providers",
+            "Resource and performance management",
+            "Quality assurance and improvement",
+            "Communicating with senior management and the board",
+            "Managing internal audit personnel and resources",
+            "Evaluating the performance of the internal audit function",
+            "Promoting continuous improvement",
+            "Applying professional judgement in complex situations"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exam format: 100 multiple-choice questions\nExam duration: 120 minutes"
+        },
+        {
+          "type": "paragraph",
+          "text": "The current three-part structure is aligned with modern internal audit responsibilities and the Global Internal Audit Standards."
+        }
+      ]
+    },
+    {
+      "id": "why-study-cia",
+      "title": "Why Study CIA?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The CIA qualification provides specialised knowledge that is directly relevant to internal auditing and assurance. It helps professionals understand how organisations identify risks, establish controls, maintain accountability, and improve their operations."
+        },
+        {
+          "type": "heading",
+          "text": "CIA candidates develop the ability to"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Evaluate governance, risk management, and internal control systems",
+            "Plan and perform risk-based internal audit engagements",
+            "Identify weaknesses, inefficiencies, and potential fraud risks",
+            "Analyze financial and non-financial information",
+            "Communicate findings clearly to management and the board",
+            "Recommend practical improvements",
+            "Support regulatory compliance and organisational accountability",
+            "Manage and improve an internal audit function",
+            "Apply ethical and professional judgement",
+            "Work effectively across public- and private-sector organisations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-choose-raad-for-cia",
+      "title": "Why Choose Raad for CIA?",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CIA-Certified Instructors"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learn from CIA-certified professionals with practical experience in internal auditing, risk management, governance, compliance, and internal control."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our instructors connect technical concepts with practical workplace situations, helping students understand not only the correct answer but also the professional reasoning behind it."
+        },
+        {
+          "type": "heading",
+          "text": "Exam-Focused Preparation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Raad’s CIA programme is structured around the knowledge and skills assessed in the examinations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Students receive support through:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Structured tuition",
+            "Detailed syllabus coverage",
+            "Scenario-based explanations",
+            "Topic-by-topic question practice",
+            "Examination techniques",
+            "Progress assessments",
+            "Revision sessions",
+            "Mock examinations",
+            "Performance feedback"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Current Study Resources"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepare using comprehensive study materials aligned with the current CIA syllabus and Global Internal Audit Standards."
+        },
+        {
+          "type": "heading",
+          "text": "Resources may include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Study guides",
+            "Lecture notes",
+            "Practice questions",
+            "Topic assessments",
+            "Revision materials",
+            "Mock examinations",
+            "Instructor explanations",
+            "Exam-focused summaries"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Practical Understanding"
+        },
+        {
+          "type": "paragraph",
+          "text": "CIA questions frequently require candidates to analyze situations and select the most appropriate professional response."
+        },
+        {
+          "type": "heading",
+          "text": "At Raad, students learn how to"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Interpret scenario-based questions",
+            "Distinguish between similar answer options",
+            "Apply internal audit principles correctly",
+            "Manage examination time",
+            "Identify key information in a question",
+            "Avoid common examination mistakes"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Personalized Academic Support"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students receive guidance throughout their CIA studies, including:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Individual study planning",
+            "Exam preparation advice",
+            "Progress monitoring",
+            "Identification of weak areas",
+            "Revision planning",
+            "Examination strategy",
+            "Guidance on selecting an appropriate exam schedule"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Flexible Learning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Our programme is designed to support both full-time students and working professionals. Course schedules, revision support, and structured learning plans help candidates balance CIA preparation with their professional and personal responsibilities."
+        }
+      ]
+    },
+    {
+      "id": "career-opportunities",
+      "title": "Career Opportunities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The CIA certification can support career development in internal audit, assurance, risk, compliance, governance, and control-related roles."
+        },
+        {
+          "type": "heading",
+          "text": "Potential career opportunities include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Internal Auditor",
+            "Senior Internal Auditor",
+            "External Auditor",
+            "Risk and Compliance Officer",
+            "Internal Controls Specialist",
+            "Fraud Risk Specialist",
+            "Audit Supervisor",
+            "Compliance Manager",
+            "Risk Manager",
+            "Internal Audit Manager",
+            "Governance and Assurance Manager",
+            "Head of Internal Audit",
+            "Director of Internal Audit",
+            "Chief Audit Executive"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Career opportunities depend on the candidate’s education, professional experience, technical skills, industry, and level of responsibility."
+        }
+      ]
+    },
+    {
+      "id": "key-details",
+      "title": "Key Details",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Number of Exams"
+        },
+        {
+          "type": "paragraph",
+          "text": "The standard CIA pathway consists of three examination parts."
+        },
+        {
+          "type": "heading",
+          "text": "Exam Format"
+        },
+        {
+          "type": "paragraph",
+          "text": "All three parts are delivered as computer-based multiple-choice examinations."
+        },
+        {
+          "type": "heading",
+          "text": "Estimated Study Duration"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many students plan to complete the programme within approximately 12 to 18 months. However, the actual duration depends on the candidate’s prior knowledge, professional experience, study schedule, and examination pace."
+        },
+        {
+          "type": "heading",
+          "text": "Programme Completion Period"
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidates must normally complete all three examination parts and the applicable certification requirements within three years of being approved into the CIA programme."
+        },
+        {
+          "type": "heading",
+          "text": "Education and Experience Requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "The professional experience required depends on the candidate’s academic qualifications."
+        },
+        {
+          "type": "heading",
+          "text": "Candidates with a Master’s Degree"
+        },
+        {
+          "type": "heading",
+          "text": "Candidates with a master’s degree or equivalent normally require"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Proof of education",
+            "One year of relevant professional experience"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Candidates with a Bachelor’s Degree"
+        },
+        {
+          "type": "heading",
+          "text": "Candidates with a bachelor’s degree or equivalent normally require"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Proof of education",
+            "Two years of relevant professional experience"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Relevant experience may include work in internal audit, external audit, quality assurance, risk management, compliance, internal control, and related audit or assessment disciplines."
+        },
+        {
+          "type": "heading",
+          "text": "Internal Audit Practitioner Pathway"
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidates without a bachelor’s degree may first pursue the Internal Audit Practitioner (IAP) designation."
+        },
+        {
+          "type": "paragraph",
+          "text": "An active IAP holder may apply for the CIA programme and receive a waiver for CIA Part 1. The candidate must then pass Parts 2 and 3 and satisfy the applicable experience requirements before receiving the CIA designation."
+        },
+        {
+          "type": "heading",
+          "text": "Examination and Experience Sequence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Candidates who meet the application requirements may sit the CIA examinations before completing all required professional experience."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, passing the examinations alone does not result in certification. The required experience must be submitted and verified before the CIA designation is awarded."
+        },
+        {
+          "type": "heading",
+          "text": "Certification Requirements"
+        },
+        {
+          "type": "heading",
+          "text": "To earn the CIA designation through the standard three-part pathway, a candidate must"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Meet the applicable entry requirements",
+            "Receive approval into the CIA programme",
+            "Pass all required examination parts",
+            "Complete the required professional experience",
+            "Submit the required supporting documents",
+            "Satisfy The IIA’s ethics and certification requirements"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Maintaining the CIA Certification"
+        },
+        {
+          "type": "paragraph",
+          "text": "After earning the CIA designation, certified professionals must maintain their certification through annual renewal and continuing professional education requirements established by The IIA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Continuing professional development helps CIA-certified professionals remain informed about changes in internal audit standards, technology, regulations, risk management, governance, and professional practices."
+        }
+      ]
+    },
+    {
+      "id": "start-your-cia-journey-with-raad",
+      "title": "Start Your CIA Journey with Raad",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Develop globally relevant expertise in internal auditing, governance, risk management, internal control, and assurance through specialised, structured, and exam-focused preparation."
+        },
+        {
+          "type": "paragraph",
+          "text": "At Raad Institute, you receive professional instruction, current study resources, extensive question practice, mock examinations, and personalized academic support throughout your CIA journey."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepare with confidence. Develop professional expertise. Become a Certified Internal Auditor."
+        }
+      ]
+    }
+  ],
+  "acca": [
+    {
+      "id": "about-the-qualification",
+      "title": "About the Qualification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ACCA is a globally recognized professional accountancy qualification that develops expertise in accounting, audit, taxation, financial management, business strategy, ethics, and leadership."
+        },
+        {
+          "type": "paragraph",
+          "text": "The qualification prepares students for successful careers across industries and equips them to contribute to financial decision-making at the highest professional levels."
+        }
+      ]
+    },
+    {
+      "id": "acca-qualification-structure",
+      "title": "ACCA Qualification Structure",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Applied Knowledge — 3 Exams"
+        },
+        {
+          "type": "paragraph",
+          "text": "Build essential knowledge of business, management accounting, and financial accounting."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Business and Technology",
+            "Management Accounting",
+            "Financial Accounting"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Applied Skills — 6 Exams"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Applied Skills level develops the practical knowledge and technical abilities required to work confidently in accounting, finance, audit, taxation, and business. Students build on their earlier accounting knowledge and learn how to apply professional concepts to real workplace situations, financial decisions, reporting requirements, and organisational performance."
+        },
+        {
+          "type": "paragraph",
+          "text": "The level consists of six exams:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "LW — Corporate and Business Law",
+            "PM — Performance Management",
+            "TX — Taxation",
+            "FR — Financial Reporting",
+            "AA — Audit and Assurance",
+            "FM — Financial Management"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Strategic Professional — 4 Exams"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Strategic Professional level is the final stage of the ACCA Qualification. It develops the advanced technical knowledge, strategic thinking, ethical judgement, leadership abilities, and professional skills required for senior roles in accounting, finance, audit, taxation, and business management."
+        },
+        {
+          "type": "paragraph",
+          "text": "Students must complete both Essential exams and choose two Option exams based on their strengths, interests, and preferred career path."
+        },
+        {
+          "type": "heading",
+          "text": "Essential exams"
+        },
+        {
+          "type": "list",
+          "items": [
+            "SBL — Strategic Business Leader",
+            "SBR — Strategic Business Reporting"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Choose two Option exams"
+        },
+        {
+          "type": "list",
+          "items": [
+            "AFM — Advanced Financial Management",
+            "APM — Advanced Performance Management",
+            "ATX — Advanced Taxation",
+            "AAA — Advanced Audit and Assurance"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on the exemptions awarded for previous qualifications, students may complete up to 13 exams across the full ACCA Qualification."
+        }
+      ]
+    },
+    {
+      "id": "why-choose-raad-for-acca",
+      "title": "Why Choose Raad for ACCA?",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Expert-Led Teaching"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learn from ACCA members and experienced finance, accounting, and audit professionals."
+        },
+        {
+          "type": "heading",
+          "text": "Exam-Focused Preparation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Strengthen your exam technique through question practice, revision sessions, mock exams, and personalized feedback."
+        },
+        {
+          "type": "heading",
+          "text": "Comprehensive Resources"
+        },
+        {
+          "type": "paragraph",
+          "text": "Access study texts, exam kits, practice questions, physical-library resources, and an extensive digital library."
+        },
+        {
+          "type": "heading",
+          "text": "Dedicated Student Support"
+        },
+        {
+          "type": "paragraph",
+          "text": "Receive guidance with registration, study planning, exam progression, and academic or administrative concerns throughout your journey."
+        }
+      ]
+    },
+    {
+      "id": "career-opportunities",
+      "title": "Career Opportunities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ACCA qualification can support careers in:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Finance leadership and CFO roles",
+            "Audit and assurance",
+            "Financial reporting",
+            "Taxation",
+            "Financial analysis",
+            "Management accounting",
+            "Financial management",
+            "Risk and compliance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key-details",
+      "title": "Key Details",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ACCA Qualification is structured across three main levels: Applied Knowledge, Applied Skills, and Strategic Professional. Depending on the exemptions awarded for previous qualifications, students may be required to complete up to 13 examinations."
+        },
+        {
+          "type": "paragraph",
+          "text": "The qualification usually takes approximately three to four years to complete, although the exact duration depends on the student’s study pace, exam schedule, exemptions, and practical experience."
+        },
+        {
+          "type": "paragraph",
+          "text": "Direct entry normally requires two A Levels and three GCSEs, including English and mathematics, or equivalent qualifications. Students who do not meet these academic entry requirements may begin through Foundations in Accountancy and progress into the ACCA Qualification."
+        },
+        {
+          "type": "paragraph",
+          "text": "In addition to passing the required examinations, students must complete the Ethics and Professional Skills Module and ACCA’s Practical Experience Requirement."
+        },
+        {
+          "type": "heading",
+          "text": "To become an ACCA member, a student must complete"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The required ACCA examinations",
+            "The Ethics and Professional Skills Module",
+            "36 months of relevant supervised experience",
+            "Nine performance objectives",
+            "5 Essential Objectives",
+            "4 Technical Objectives"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once all examination, ethics, and practical experience requirements, and Performance Objectives have been completed and approved, the student may apply for ACCA membership."
+        }
+      ]
+    }
+  ],
+  "fia": [
+    {
+      "id": "overview",
+      "title": "About the qualification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Foundations in Accountancy, commonly known as FIA, is ACCA’s entry-level pathway for students who are new to accounting and finance. It develops essential skills progressively, from recording basic transactions to preparing financial statements, understanding costs, and supporting business decisions."
+        },
+        {
+          "type": "paragraph",
+          "text": "FIA has no formal academic entry requirement. Students with little or no accounting background are strongly encouraged to begin with the Level 2 and 3 papers before progressing through the higher levels."
+        }
+      ]
+    },
+    {
+      "id": "fia-qualification-pathway",
+      "title": "FIA Qualification Pathway",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Stage 1: Financial and Management Accounting — Level 2"
+        },
+        {
+          "type": "heading",
+          "text": "FA1 — Recording Financial Transactions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Develop the practical skills required to record everyday business transactions accurately."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Business transactions and source documents",
+            "Double-entry bookkeeping",
+            "Sales, purchases, receipts and payments",
+            "Cash, banking and petty cash",
+            "Payroll transactions",
+            "Receivables and payables",
+            "Bank and supplier reconciliations",
+            "Trial-balance preparation"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "MA1 — Management Information"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learn how accounting information and basic cost data are collected, recorded and used within an organisation."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The purpose of management information",
+            "Cost classification and cost behaviour",
+            "Materials, labour and overhead costs",
+            "Cost units and cost centres",
+            "Job, batch and process costing",
+            "Basic performance information",
+            "Spreadsheet applications"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Award"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students who pass FA1 and MA1 and complete Foundations in Professionalism become eligible for the:"
+        },
+        {
+          "type": "heading",
+          "text": "ACCA Diploma in Financial and Management Accounting — RQF Level 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "This level can prepare students for junior bookkeeping, accounts-clerk and accounting-administration positions."
+        },
+        {
+          "type": "heading",
+          "text": "Stage 2: Financial and Management Accounting — Level 3"
+        },
+        {
+          "type": "heading",
+          "text": "FA2 — Maintaining Financial Records"
+        },
+        {
+          "type": "paragraph",
+          "text": "Build stronger financial-accounting skills and learn how to maintain complete and accurate accounting records."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Accounting principles and concepts",
+            "Advanced double-entry bookkeeping",
+            "Recording assets, liabilities, income and expenses",
+            "Accruals and prepayments",
+            "Inventory and non-current assets",
+            "Error correction and suspense accounts",
+            "Preparation of basic financial statements"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "MA2 — Managing Costs and Finance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learn how cost and financial information supports planning, control and short-term business decisions."
+        },
+        {
+          "type": "heading",
+          "text": "Key areas include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cost classification and cost behaviour",
+            "Materials, labour and overhead accounting",
+            "Absorption and marginal costing",
+            "Job, batch, process and service costing",
+            "Cost-volume-profit analysis",
+            "Short-term decision-making",
+            "Cash-flow management and cash budgets",
+            "Presenting management information"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Award"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students who pass FA2 and MA2 and have completed Foundations in Professionalism become eligible for the:"
+        },
+        {
+          "type": "heading",
+          "text": "ACCA Diploma in Financial and Management Accounting — RQF Level 3"
+        },
+        {
+          "type": "paragraph",
+          "text": "This level can support progression into accounting-administration, cost-accounting and junior finance positions."
+        },
+        {
+          "type": "heading",
+          "text": "Stage 3: Accounting and Business — Level 4"
+        },
+        {
+          "type": "heading",
+          "text": "FBT — Business and Technology"
+        },
+        {
+          "type": "paragraph",
+          "text": "Understand how organisations operate and how governance, ethics, technology, leadership and finance functions contribute to effective business management."
+        },
+        {
+          "type": "heading",
+          "text": "FMA — Management Accounting"
+        },
+        {
+          "type": "paragraph",
+          "text": "Develop management-accounting techniques used in planning, budgeting, controlling costs and monitoring organisational performance."
+        },
+        {
+          "type": "heading",
+          "text": "FFA — Financial Accounting"
+        },
+        {
+          "type": "paragraph",
+          "text": "Develop the technical ability to record transactions, apply double-entry principles, prepare basic financial statements and perform introductory financial-statement analysis."
+        },
+        {
+          "type": "heading",
+          "text": "Award"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students who pass FBT, FMA and FFA and complete Foundations in Professionalism become eligible for the:"
+        },
+        {
+          "type": "heading",
+          "text": "ACCA Diploma in Accounting and Business — RQF Level 4"
+        },
+        {
+          "type": "paragraph",
+          "text": "This award is broadly comparable to the first year of an undergraduate degree and provides progression to the ACCA Qualification."
+        }
+      ]
+    },
+    {
+      "id": "foundations-in-professionalism",
+      "title": "Foundations in Professionalism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Foundations in Professionalism is an online ethics and professional-behaviour module. It helps students understand integrity, responsibility, ethical conduct and professionalism in finance."
+        },
+        {
+          "type": "paragraph",
+          "text": "Students complete the module only once, regardless of how many FIA awards they pursue. It may be completed before or after the relevant exams, but it must be completed before an FIA diploma can be awarded."
+        }
+      ]
+    },
+    {
+      "id": "progression-to-acca",
+      "title": "Progression to ACCA",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After completing the ACCA Diploma in Accounting and Business at RQF Level 4, FIA students can transfer to the ACCA Qualification."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because FBT, FMA and FFA correspond to the current Applied Knowledge exams, successful students’ progress to the Applied Skills level, where they continue with subjects such as law, taxation, financial reporting, performance management, audit and financial management."
+        }
+      ]
+    },
+    {
+      "id": "fia-progression-at-a-glance",
+      "title": "FIA Progression at a Glance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "FA1 + MA1 → Diploma in Financial and Management Accounting — Level 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "FA2 + MA2 → Diploma in Financial and Management Accounting — Level 3"
+        },
+        {
+          "type": "paragraph",
+          "text": "FBT + FMA + FFA + Foundations in Professionalism"
+        },
+        {
+          "type": "paragraph",
+          "text": " → Diploma in Accounting and Business — Level 4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Completion of Level 4 → Transfer to ACCA Applied Skills"
+        }
+      ]
+    },
+    {
+      "id": "why-choose-raad-institute-for-fia",
+      "title": "Why Choose Raad Institute for FIA?",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Beginner-Friendly Learning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start accounting from the fundamentals through clear explanations, structured lessons and step-by-step guidance."
+        },
+        {
+          "type": "heading",
+          "text": "Exam-Focused Preparation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepare through syllabus-based tuition, exam-standard question practice, revision sessions and mock examinations."
+        },
+        {
+          "type": "heading",
+          "text": "Practical Skills Development"
+        },
+        {
+          "type": "paragraph",
+          "text": "Build relevant skills in bookkeeping, double entry, financial records, costing, budgeting, spreadsheets and business operations."
+        },
+        {
+          "type": "heading",
+          "text": "Structured Progression"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow a clear pathway from FA1 and MA1 through to the ACCA Diploma in Accounting and Business."
+        },
+        {
+          "type": "heading",
+          "text": "Student Support"
+        },
+        {
+          "type": "paragraph",
+          "text": "Receive support with study planning, student administration, exam preparation and progression through the FIA pathway."
+        },
+        {
+          "type": "heading",
+          "text": "Professional Learning Environment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Study in an environment focused on discipline, professional development and long-term career progression."
+        }
+      ]
+    },
+    {
+      "id": "career-opportunities",
+      "title": "Career Opportunities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "FIA develops the foundational knowledge required for entry-level finance and accounting positions such as:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Junior Accounts Clerk",
+            "Junior Bookkeeper",
+            "Accounts Assistant",
+            "Finance Assistant",
+            "Payroll Assistant",
+            "Accounting Administrator",
+            "Costing Assistant",
+            "Receivables or Payables Assistant",
+            "Trainee Accountant"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The appropriate role will depend on the FIA level completed, the student’s practical skills and the employer’s requirements."
+        }
+      ]
+    },
+    {
+      "id": "exam-information",
+      "title": "Exam Information",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The complete FIA pathway includes seven core exams. The first two stages consist of FA1, MA1, FA2, and MA2, followed by the higher-level FIA papers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Students are also required to complete the Foundations in Professionalism module as part of the qualification."
+        },
+        {
+          "type": "paragraph",
+          "text": "FIA exams are delivered through computer-based examinations. Each exam is normally two hours long, and the pass mark is 50%."
+        },
+        {
+          "type": "paragraph",
+          "text": "The FA1, MA1, FA2, and MA2 exams each contain 50 compulsory questions, with every question worth two marks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Exams are generally available on demand throughout the year, giving students flexibility in choosing their exam dates."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are no formal academic entry requirements for FIA. However, students with little or no accounting background are advised to begin with FA1 and MA1 before progressing to the higher stages."
+        },
+        {
+          "type": "paragraph",
+          "text": "After completing the Level 4 Diploma in Accounting and Business, eligible students can progress to the ACCA Applied Skills level."
+        },
+        {
+          "type": "paragraph",
+          "text": "ACCA confirms that FIA examinations are computer-based, two hours long and have a 50% pass mark. FA1, MA1, FA2 and MA2 each contain 50 compulsory two-mark questions."
+        }
+      ]
+    },
+    {
+      "id": "how-many-fia-papers-are-there",
+      "title": "How Many FIA Papers Are There?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The answer depends on the student’s objective:"
+        },
+        {
+          "type": "heading",
+          "text": "Four Foundation Papers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students completing the first two stages study:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "FA1 — Recording Financial Transactions",
+            "MA1 — Management Information",
+            "FA2 — Maintaining Financial Records",
+            "MA2 — Managing Costs and Finance"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These lead to the Level 2 and Level 3 diplomas."
+        },
+        {
+          "type": "heading",
+          "text": "Seven-Exam Pathway to ACCA Applied Skills"
+        },
+        {
+          "type": "paragraph",
+          "text": "Learners who choose to begin with the introductory awards can follow this seven-exam route. Not every learner must take all seven exams to earn the Level 4 Diploma; the appropriate starting award depends on prior knowledge:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "FA1",
+            "MA1",
+            "FA2",
+            "MA2",
+            "FBT",
+            "FMA",
+            "FFA"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "They must also complete Foundations in Professionalism."
+        },
+        {
+          "type": "heading",
+          "text": "Optional Certified Accounting Technician Route"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students seeking the Certified Accounting Technician—CAT qualification must complete:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The seven core FIA exams",
+            "Two specialist exams selected from:",
+            "FAU — Foundations in Audit",
+            "FTX — Foundations in Taxation",
+            "FFM — Foundations in Financial Management",
+            "Foundations in Professionalism",
+            "The required practical experience"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CAT is an additional pathway and should not be confused with the standard seven-exam route to the ACCA Diploma in Accounting and Business."
+        }
+      ]
+    },
+    {
+      "id": "start-your-accounting-journey-with-fia",
+      "title": "Start Your Accounting Journey with FIA",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Build your knowledge step by step, earn recognized ACCA awards and establish a strong pathway towards the full ACCA Qualification."
+        },
+        {
+          "type": "heading",
+          "text": "Enrol at Raad Institute"
+        }
+      ]
+    },
+    {
+      "id": "looking-ahead-to-july-2027",
+      "title": "Looking ahead to July 2027",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Current FIA awards and the new Foundations route have their own transition arrangements; check the official guidance for your exam record. ACCA will introduce a redesigned Foundations level from July 2027, consisting of three exams—F1 Accounts Preparation, F2 Management Information and Costing, and F3 Decision Making with Data—together with an Enterprise and Entrepreneurship employability module. Use ACCA’s official transition guidance to plan studies that extend into the new structure."
+        }
+      ]
+    }
+  ]
+}
