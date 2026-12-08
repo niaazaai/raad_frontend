@@ -1,0 +1,54 @@
+{
+  "story": {
+    "title": "Four Brothers, One System, and the Dedicated Home of ACCA in Afghanistan",
+    "paragraphs": [
+      "Raad’s story began with four brothers from one family in Afghanistan who accessed ACCA through a CPA Afghanistan scholarship, an opportunity that would otherwise have been out of reach. With limited resources and no dedicated mentorship or structured support, they built their own study system: a fixed daily routine, long focused hours, and reviewing the examiner’s report after every past paper. That method carried all four to full qualification and into professional careers in Afghanistan and abroad.",
+      "Raad itself grew out of a conversation about the barriers Afghan students still faced, an unstructured path, a lack of honest guidance, and discouragingly low pass rates. Determined to build the dedicated home of ACCA in Afghanistan, the brothers set out to reach students nationwide rather than in one city alone. Starting from scratch, they built a Kabul campus engineered for serious study, with heated rooms, uninterrupted solar, generator and battery power, and a study room already expanded to meet demand. Alongside it, they launched Raad’s dedicated online Learning Management System (LMS), bringing structured online ACCA classes to all 34 provinces of Afghanistan and beyond with the exact same teaching standard as the physical campus.",
+      "Building that infrastructure demanded deeply personal commitment. The founders invested their lifetime savings and, where necessary, stepped away from established careers to devote themselves to the institute. It was a deliberate risk grounded in one conviction: ACCA requires real effort, and a good system does not remove the work, it stops the work from being wasted.",
+      "Today, seeing our students earn consistently high pass rates and outstanding exam scores shows that the dream of building the dedicated home of ACCA in Afghanistan is coming to life. Every result proves what capable students can achieve with honest mentorship and the right environment. Yet for all we have built so far, this is only the beginning, the real work is still ahead."
+    ]
+  },
+  "mission": {
+    "title": "Leading the profession beyond the classroom.",
+    "text": "Lead Afghanistan’s accounting profession by pairing global qualifications like ACCA with the practical, real-world skills businesses, corporations and public institutions genuinely need."
+  },
+  "vision": {
+    "title": "Independent at home. Valued worldwide.",
+    "text": "An Afghanistan fully self-reliant in accounting—led by qualified Afghan professionals who serve the country independently and build careers anywhere in the world."
+  },
+  "valueIntro": "Six principles that shape how we teach, mentor and build the profession.",
+  "values": [
+    [
+      "Integrity",
+      "Put honest guidance above commercial gain and uphold the ethical judgement professional accountancy demands."
+    ],
+    [
+      "Discipline & Rigour",
+      "Replace guesswork and rote study with structured systems, high teaching standards and consistent accountability."
+    ],
+    [
+      "Student-First Mentorship",
+      "Keep every learner’s progress at the centre through accessible, full-time mentors who have walked the path."
+    ],
+    [
+      "Practical Competence",
+      "Connect exam preparation to real-world accounting so graduates perform with confidence in any organisation."
+    ],
+    [
+      "Purposeful Innovation",
+      "Use dedicated technology to extend campus-standard education across Afghanistan without ever compromising quality."
+    ],
+    [
+      "Professional Responsibility",
+      "Build a self-reliant accounting community that serves Afghanistan with competence and meets global standards."
+    ]
+  ],
+  "lms": {
+    "eyebrow": "Online Learning & Resources",
+    "title": "Learning That Goes Beyond the Classroom",
+    "paragraphs": [
+      "At Raad, learning doesn't end when a class does. Our dedicated Learning Management System (LMS) brings your courses, recorded lessons, study materials, and progress tracking together in one seamless digital experience.",
+      "Access your learning resources from your laptop, tablet, or smartphone, revisit lessons at your own pace, and stay connected to your studies—anytime, anywhere."
+    ]
+  }
+}
