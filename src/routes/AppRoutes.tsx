@@ -12,18 +12,11 @@ const VerifyEmailPage = lazy(() => import("@/pages/auth/VerifyEmail"));
 const VerifyEmailSuccessPage = lazy(() => import("@/pages/auth/VerifyEmailSuccess"));
 const VerifyEmailExpiredPage = lazy(() => import("@/pages/auth/VerifyEmailExpired"));
 
-const LandingPage = lazy(() => import("@/pages/LandingPage"));
-const AboutPage = lazy(() => import("@/pages/AboutPage"));
-const PrivacyPolicyPage = lazy(() => import("@/pages/PrivacyPolicyPage"));
-const CookiePolicyPage = lazy(() => import("@/pages/CookiePolicyPage"));
-const ContactPage = lazy(() => import("@/pages/ContactPage"));
-const QualificationPage = lazy(() => import("@/pages/QualificationPage"));
-const BlogsPage = lazy(() => import("@/pages/BlogsPage"));
-const BlogDetailPage = lazy(() => import("@/pages/BlogDetailPage"));
-const StudentSuccessPage = lazy(() => import("@/pages/StudentSuccessPage"));
 const ExploreCoursesPage = lazy(() => import("@/pages/ExploreCoursesPage"));
 const CourseViewPage = lazy(() => import("@/modules/Course/features/CourseViewPage/CourseViewPage"));
-const PublicWebsiteLayout = lazy(() => import("@/layouts/PublicWebsiteLayout"));
+const MarketingSiteLayout = lazy(() => import("@/marketing/MarketingSiteLayout"));
+const MarketingHome = lazy(() => import("@/marketing/MarketingHome"));
+const MarketingSubpage = lazy(() => import("@/marketing/MarketingSubpage"));
 
 // Error pages
 const NotFoundPage = lazy(() => import("@/pages/errors/NotFound"));
@@ -72,14 +65,6 @@ const AppRoutes = () => {
         }
       />
       <Route
-        path="/register"
-        element={
-          <Suspense fallback={<PageLoader />}>
-            <RegisterPage />
-          </Suspense>
-        }
-      />
-      <Route
         path="/verify-email"
         element={
           <Suspense fallback={<PageLoader />}>
@@ -104,100 +89,53 @@ const AppRoutes = () => {
         }
       />
 
-      {/* Public marketing site — one WebsiteShell so Lenis/ScrollTrigger survive SPA nav */}
+      {/* LMS public catalog (dynamic) — outside marketing chrome */}
+      <Route
+        path="/explore-courses"
+        element={
+          <Suspense fallback={<PageLoader />}>
+            <ExploreCoursesPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/course/courses/:courseId/view"
+        element={
+          <Suspense fallback={<PageLoader />}>
+            <CourseViewPage />
+          </Suspense>
+        }
+      />
+
+      {/* Raad Institute marketing site (from raad.af) */}
       <Route
         element={
           <Suspense fallback={<PageLoader />}>
-            <PublicWebsiteLayout />
+            <MarketingSiteLayout />
           </Suspense>
         }
       >
         <Route
-          path="/"
+          index
           element={
             <Suspense fallback={<PageLoader />}>
-              <LandingPage />
+              <MarketingHome />
             </Suspense>
           }
         />
         <Route
-          path="/about"
+          path="register"
           element={
             <Suspense fallback={<PageLoader />}>
-              <AboutPage />
+              <RegisterPage />
             </Suspense>
           }
         />
         <Route
-          path="/privacy-policy"
+          path="*"
           element={
             <Suspense fallback={<PageLoader />}>
-              <PrivacyPolicyPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/cookie-policy"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <CookiePolicyPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/qualifications/:slug"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <QualificationPage />
-            </Suspense>
-          }
-        />
-        {/* Public blog listing/detail — /blog* avoids clash with admin /blogs */}
-        <Route
-          path="/blog"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <BlogsPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/blog/:id"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <BlogDetailPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/student-success"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <StudentSuccessPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/contact"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <ContactPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/explore-courses"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <ExploreCoursesPage />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/course/courses/:courseId/view"
-          element={
-            <Suspense fallback={<PageLoader />}>
-              <CourseViewPage />
+              <MarketingSubpage />
             </Suspense>
           }
         />
