@@ -1,0 +1,56 @@
+[
+  {
+    "id": "abdul-wali-naseri",
+    "name": "Abdul Wali Naseri",
+    "title": "The Power of Mentorship",
+    "quote": "My teachers at Raad ask me to think beyond the syllabus. Their guidance has changed how I see my future.",
+    "image": "/assets/student-voices/abdul-wali-naseri.jpeg",
+    "width": 1430,
+    "height": 805
+  },
+  {
+    "id": "hassibullah-farsaam",
+    "name": "Hassibullah Farsaam",
+    "title": "Confidence Through Learning",
+    "quote": "Practice helped me understand topics I used to find difficult. With my teachers’ encouragement, I started to trust myself.",
+    "image": "/assets/student-voices/hassibullah-farsaam.jpeg",
+    "width": 1430,
+    "height": 1073
+  },
+  {
+    "id": "hilal-karimi",
+    "name": "Hilal Karimi",
+    "title": "A Different Learning Experience",
+    "quote": "I came to prepare for exams. Our lessons and discussions are also teaching me to think like an accountant.",
+    "image": "/assets/student-voices/hilal-karimi.jpeg",
+    "width": 1430,
+    "height": 805
+  },
+  {
+    "id": "ahmad-farzad-hussain-zada",
+    "name": "Ahmad Farzad Hussain Zada",
+    "title": "Turning Ambition into Progress",
+    "quote": "I knew I wanted to study ACCA, but I wasn’t sure where to start. At Raad, I can see my next step.",
+    "image": "/assets/student-voices/ahmad-farzad-hussain-zada.jpeg",
+    "width": 1430,
+    "height": 1073
+  },
+  {
+    "id": "mustafa-safay",
+    "name": "Mustafa Safay",
+    "title": "More Than an Institute",
+    "quote": "At Raad, people notice the work I put in. That encouragement makes the career I want feel closer.",
+    "image": "/assets/student-voices/mustafa-safay.jpeg",
+    "width": 1430,
+    "height": 1073
+  },
+  {
+    "id": "rahman-aqa-haji-zada",
+    "name": "Rahman Aqa Haji Zada",
+    "title": "Where Potential Meets Opportunity",
+    "quote": "My mentors believe in me. Having a plan to follow gives me the confidence to aim higher.",
+    "image": "/assets/student-voices/rahman-aqa-haji-zada.jpeg",
+    "width": 1430,
+    "height": 805
+  }
+]
