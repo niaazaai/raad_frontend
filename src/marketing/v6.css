@@ -1,0 +1,171 @@
+/* Super New Prompts · shared surfaces and motion, with stable appearance IDs. */
+:root {
+  --ambient-blue:#cfdceb; --ambient-purple:#e2d9ed; --ambient-fold:#edf0f5;
+  --ambient-opacity:.53; --ambient-period:36s; --ambient-travel:10px;
+  --hero-ambient:.22; --hero-depth-opacity:.18; --hero-zoom:1.035;
+  --reveal-distance:12px; --reveal-duration:620ms; --hover-rise:-3px;
+  --hero-copy-duration:740ms; --parallax-strength:.3;
+}
+html[data-appearance=dark] {
+  --ambient-blue:#254466; --ambient-purple:#3c2c5b; --ambient-fold:#192d43;
+  --ambient-opacity:.46; --ambient-period:40s; --ambient-travel:12px;
+  --hero-ambient:.28; --hero-depth-opacity:.22; --hero-zoom:1.04;
+}
+html[data-appearance=fusion] {
+  --ambient-blue:#adc5e3; --ambient-purple:#cbb5e2; --ambient-fold:#e4eaf7;
+  --ambient-opacity:.5; --ambient-period:32s; --ambient-travel:18px;
+  --hero-ambient:.42; --hero-depth-opacity:.32; --hero-zoom:1.05;
+  --reveal-distance:16px; --reveal-duration:680ms; --parallax-strength:.65;
+}
+html[data-appearance=motion] {
+  --ambient-blue:#a5c1e7; --ambient-purple:#c2aadd; --ambient-fold:#e0e5f5;
+  --ambient-opacity:.56; --ambient-period:28s; --ambient-travel:24px;
+  --hero-ambient:.5; --hero-depth-opacity:.42; --hero-zoom:1.065;
+  --reveal-distance:20px; --reveal-duration:740ms; --hover-rise:-4px;
+  --hero-copy-duration:820ms; --parallax-strength:1;
+}
+body {isolation:isolate}
+html body {background:var(--background)}
+.page-atmosphere {position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:layout paint;--scene-strength:.7;--scroll-drift:0px}
+.page-atmosphere[data-family=home] {--scene-strength:1}
+.page-atmosphere[data-family=about] {--scene-strength:.74}
+.page-atmosphere[data-family=qualification] {--scene-strength:.62}
+.page-atmosphere[data-family=paper] {--scene-strength:.4}
+.page-atmosphere[data-family=contact],.page-atmosphere[data-family=support] {--scene-strength:.36}
+.page-atmosphere[data-family=courses] {--scene-strength:.48}
+.ambient-layer {position:absolute;width:min(76vw,1150px);height:min(85vh,860px);opacity:calc(var(--ambient-opacity)*var(--scene-strength));transition:opacity 700ms ease;translate:0 calc(var(--scroll-drift)*var(--parallax-strength));}
+.ambient-layer>span {display:block;width:100%;height:100%;border-radius:43% 57% 60% 40% / 48% 36% 64% 52%;background:linear-gradient(145deg,color-mix(in srgb,currentColor 70%,transparent),color-mix(in srgb,currentColor 15%,transparent) 80%);box-shadow:inset 0 1px 0 #ffffff45,0 12px 50px #064f9c03;animation:raad-surface-float var(--ambient-period) ease-in-out infinite alternate;transition:color 700ms ease;}
+.ambient-blue {left:-39%;top:8%;rotate:-22deg;color:var(--ambient-blue)}
+.ambient-purple {right:-31%;top:-32%;rotate:21deg;color:var(--ambient-purple);translate:0 calc(var(--scroll-drift)*var(--parallax-strength)*-.75)}
+.ambient-purple>span {border-radius:64% 36% 40% 60% / 58% 43% 57% 42%;animation-delay:-14s;animation-direction:alternate-reverse}
+.ambient-fold {width:72vw;height:65vh;right:-38%;bottom:-33%;rotate:-30deg;color:var(--ambient-fold)}
+.ambient-fold>span {border-radius:46% 54% 30% 70% / 66% 55% 45% 34%;animation-delay:-8s}
+.page-atmosphere[data-composition="1"] .ambient-blue {top:-24%;left:-32%;rotate:24deg}
+.page-atmosphere[data-composition="1"] .ambient-purple {top:48%;right:-37%;rotate:-26deg}
+.page-atmosphere[data-composition="2"] .ambient-blue {top:50%;left:-42%;rotate:-38deg}
+.page-atmosphere[data-composition="2"] .ambient-purple {top:-30%;right:-18%;rotate:40deg}
+.page-atmosphere[data-family=home] .ambient-blue {left:-31%;top:18%}
+.page-atmosphere[data-family=paper] .ambient-fold,.page-atmosphere[data-family=contact] .ambient-fold {display:none}
+@keyframes raad-surface-float {
+  from {transform:translate3d(0,0,0) rotate(-1deg) scale(1)}
+  to {transform:translate3d(var(--ambient-travel),calc(var(--ambient-travel)*-.65),0) rotate(2deg) scale(1.025)}
+}
+
+/* Translucent sections keep a quiet, continuous page atmosphere. Cards remain solid. */
+html .section-neutral {background:color-mix(in srgb,var(--paper) 80%,transparent)}
+html .home-about,html .help-intro,html .page-intro {background:color-mix(in srgb,var(--background) 64%,transparent)}
+body,.site-header,.site-footer,.section-neutral,.page-intro,.home-about,
+.card,.pathway-card,.person-info,.entry-card,.course-card,.paper-panel,.admissions-band,
+.appearance-menu,.enquiry-form,.help-intro {
+  transition:background-color 420ms ease,color 360ms ease,border-color 360ms ease,box-shadow 360ms ease;
+}
+.appearance-menu {width:min(355px,calc(100vw - 24px));padding:15px;max-height:calc(100dvh - 110px);overflow-y:auto}
+.appearance-menu [data-slot=dropdown-menu-label]:first-child {font-size:1.15rem;letter-spacing:-.01em}
+.appearance-menu .appearance-hint {font-size:.875rem!important;line-height:1.55;padding-bottom:9px}
+.appearance-option {min-height:77px;border-radius:8px;transition:background-color 220ms ease;color:var(--ink)}
+.appearance-option strong {font-size:1rem}
+.appearance-option small {font-size:.875rem}
+.appearance-option[data-state=checked] {background:var(--surface-soft)}
+.appearance-save-choice {display:inline;padding:0;border:0;color:var(--blue);background:none;text-decoration:underline;text-underline-offset:3px}
+
+/* The same hero treatment in every mode, with a measured increase in depth. */
+html .cinema-hero .hero-atmosphere {inset:-4%;opacity:var(--hero-ambient);background:radial-gradient(ellipse at 90% 5%,#b7cef348,transparent 60%),radial-gradient(ellipse at 5% 100%,#8b6abc45,transparent 58%);animation:raad-hero-atmosphere var(--ambient-period) ease-in-out infinite alternate;mix-blend-mode:screen}
+html .cinema-hero .hero-atmosphere:after {display:none}
+html .cinema-hero .hero-depth {opacity:var(--hero-depth-opacity);translate:0 0}
+html .cinema-hero .hero-depth span {border:0;box-shadow:inset 0 1px 0 #ffffff32;background:linear-gradient(150deg,#cadbff30,#c2a4ea05 85%);border-radius:40% 60% 65% 35% / 53% 36% 64% 47%;animation:raad-surface-float calc(var(--ambient-period)*.8) ease-in-out infinite alternate}
+html .cinema-hero .hero-depth span:nth-child(1) {width:65vw;height:65vw;right:-40vw;top:-38vw;rotate:28deg}
+html .cinema-hero .hero-depth span:nth-child(2) {width:58vw;height:40vw;right:-24vw;bottom:-32vw;rotate:-25deg;animation-delay:-12s}
+html .cinema-hero .hero-depth span:nth-child(3) {width:48vw;height:38vw;right:65%;top:70%;rotate:23deg;animation-delay:-6s;opacity:.55}
+html .cinema-hero .cinema-slide[data-active=true] img {animation:raad-hero-breathe 20s ease-in-out infinite alternate}
+html .cinema-hero[data-running=false] .cinema-slide img,html .cinema-hero[data-running=false] .hero-depth span,html .cinema-hero[data-running=false] .hero-atmosphere {animation-play-state:paused}
+.cinema-hero .cinema-copy-inner {animation:none}
+.cinema-copy-inner>.eyebrow,.cinema-copy-inner>:is(h1,h2),.cinema-copy-inner>p,.cinema-copy-inner>a {animation:raad-copy-reveal var(--hero-copy-duration) var(--motion-ease) backwards}
+.cinema-copy-inner>:is(h1,h2) {animation-delay:45ms}
+.cinema-copy-inner>p {animation-delay:95ms}
+.cinema-copy-inner>a {animation-delay:145ms}
+@keyframes raad-copy-reveal {from{opacity:0;translate:0 var(--reveal-distance)}to{opacity:1;translate:0 0}}
+@keyframes raad-hero-breathe {from{transform:scale(1.01)}to{transform:scale(var(--hero-zoom))}}
+@keyframes raad-hero-atmosphere {from{transform:translate3d(-.5%,0,0) scale(1)}to{transform:translate3d(1.5%,-1%,0) scale(1.035)}}
+
+/* Reveals enhance existing content; keyboard focus and reduced motion reveal it immediately. */
+.section-will-reveal {opacity:0;transform:translateY(var(--reveal-distance));transition:opacity var(--reveal-duration) var(--motion-ease),transform var(--reveal-duration) var(--motion-ease);transition-delay:var(--reveal-delay,0ms)}
+.section-will-reveal.section-revealed,.section-will-reveal:focus-within {opacity:1;transform:none}
+.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.benefit-item {transition:translate 280ms var(--motion-ease),box-shadow 280ms ease,background-color 350ms ease,border-color 350ms ease,opacity var(--reveal-duration) var(--motion-ease),transform var(--reveal-duration) var(--motion-ease)}
+.text-link,.hero-secondary-link {text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px;transition:text-decoration-color 220ms ease,color 220ms ease}
+.button>svg,.text-link>svg,.category-card>svg,.benefit-item .icon-box {transition:translate 240ms var(--motion-ease)}
+@media(hover:hover) and (pointer:fine){
+  .pathway-card:hover,.course-card:hover,.person-card:hover,.article-card:hover,.category-card:hover,.about-link-card:hover,.level-card:hover {transform:none;translate:0 var(--hover-rise);box-shadow:var(--shadow)}
+  .benefit-item:hover .icon-box {translate:0 -3px}
+  .text-link:hover,.hero-secondary-link:hover {text-decoration-color:currentColor}
+  .button:hover>svg {translate:2px -1px}
+}
+.testimonial-heading {display:block;margin-bottom:32px}
+.testimonial-heading h2 {font-size:clamp(2.2rem,3.5vw,3.1rem);line-height:1.14;max-width:760px}
+.sample-badge {font-size:12px;white-space:normal;line-height:1.5}
+
+/* Compact, direct admissions invitation; the same enquiry form opens on request. */
+.home-enquiry.section {padding-block:24px 76px}
+.admissions-band {position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(270px,.7fr);column-gap:56px;row-gap:28px;align-items:center;padding:40px 44px 0;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 12px 46px #064f9c08}
+.admissions-band:before {content:'';position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(180deg,#064f9c,#490092)}
+.admissions-band:after {content:'';position:absolute;z-index:-1;right:-100px;top:-170px;width:400px;height:400px;border-radius:43% 57% 65% 35%;background:linear-gradient(135deg,color-mix(in srgb,var(--ambient-blue) 38%,transparent),color-mix(in srgb,var(--ambient-purple) 18%,transparent));animation:raad-surface-float var(--ambient-period) ease-in-out infinite alternate}
+.admissions-copy .eyebrow {margin-bottom:14px;font-size:.75rem}
+.admissions-copy h2 {font-size:clamp(2rem,3.1vw,2.8rem);line-height:1.1}
+.admissions-copy p {font-size:1rem;margin-top:17px;max-width:430px}
+.admissions-actions {display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.admissions-actions>.button {min-height:52px;min-width:235px;justify-content:space-between;gap:35px}
+.admissions-direct {display:grid;gap:6px}
+.admissions-direct a {display:flex;align-items:center;gap:11px;min-height:36px;font-size:1rem;color:var(--ink)}
+.admissions-direct svg {color:var(--blue);flex:none}
+.admissions-direct a:hover {text-decoration:underline;text-underline-offset:4px}
+.admissions-visit {grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;min-height:65px;border-top:1px solid var(--line);padding:16px 0;color:var(--text);font-size:.875rem}
+.admissions-visit>span:first-child,.admissions-visit>a {display:flex;align-items:center;gap:8px}
+.admissions-visit>a {margin-left:auto;font-weight:700;color:var(--blue);min-height:32px}
+.admissions-dialog[data-slot=dialog-content] {width:calc(100vw - 32px);max-width:620px;max-height:calc(100dvh - 40px);overflow-y:auto;padding:30px;border-color:var(--line);background:var(--surface);color:var(--ink);gap:10px;z-index:120}
+.admissions-dialog [data-slot=dialog-title] {font-size:1.75rem;line-height:1.2;padding-right:25px}
+.admissions-dialog [data-slot=dialog-description] {font-size:1rem;color:var(--text)}
+.admissions-dialog .enquiry-form {padding:20px 0 0;border:0;box-shadow:none;border-radius:0;background:transparent}
+.admissions-dialog .enquiry-form textarea {min-height:110px;max-height:250px}
+.admissions-dialog .enquiry-form fieldset {gap:16px}
+.admissions-dialog [data-slot=dialog-close] {width:36px;height:36px;display:grid;place-items:center}
+body:has(.admissions-dialog) [data-slot=dialog-overlay] {z-index:119}
+body:has(.admissions-dialog) [data-slot=select-content] {z-index:125}
+body:has(.admissions-dialog) .nexa-widget {visibility:hidden}
+
+/* Idle pages and constrained devices do no continuous atmospheric work. */
+html[data-page-visible=false] .ambient-layer>span,
+html[data-page-visible=false] .hero-atmosphere,
+html[data-page-visible=false] .hero-depth span,
+html[data-page-visible=false] .cinema-slide img,
+html[data-page-visible=false] .admissions-band:after {animation-play-state:paused}
+html[data-motion=lite] .ambient-layer>span,html[data-motion=lite] .cinema-hero .hero-atmosphere,
+html[data-motion=lite] .cinema-hero .hero-depth span,html[data-motion=lite] .cinema-hero .cinema-slide img,
+html[data-motion=lite] .admissions-band:after {animation:none!important}
+html[data-motion=lite] .ambient-layer {translate:none}
+html[data-motion=lite] .cinema-copy-inner>* {animation:none}
+html[data-motion=lite] .section-will-reveal {opacity:1;transform:none}
+@media(max-width:760px){
+  .ambient-layer {width:115vw;height:70vh;--ambient-travel:7px}
+  .ambient-blue,.page-atmosphere[data-family=home] .ambient-blue {left:-80%;top:15%}
+  .ambient-purple {right:-65%;top:-18%}
+  .ambient-fold {display:none}
+  .home-enquiry.section {padding-block:12px 48px}
+  .admissions-band {grid-template-columns:1fr;padding:28px 25px 0;gap:24px;border-radius:12px}
+  .admissions-actions {gap:18px}
+  .admissions-actions>.button {width:100%;min-width:0}
+  .admissions-direct {display:flex;flex-wrap:wrap;gap:8px 22px}
+  .admissions-copy h2 {font-size:2.25rem}
+  .admissions-visit {gap:8px 20px;font-size:.875rem;padding-block:16px}
+  .admissions-visit>a {margin-left:0}
+  .admissions-dialog[data-slot=dialog-content] {padding:25px 20px;max-height:calc(100dvh - 24px)}
+  .admissions-dialog .form-row {grid-template-columns:1fr;gap:16px}
+  .testimonial-heading h2 {font-size:2.35rem}
+  .testimonial-heading {margin-bottom:26px}
+  .sample-badge {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  html *,html *:before,html *:after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .ambient-layer,.cinema-copy-inner>* {translate:none!important}
+  .section-will-reveal {opacity:1!important;transform:none!important}
+  .pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card {translate:none!important}
+  html .cinema-hero .cinema-slide img {transform:none!important}
+}
