@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "faq-1",
+    "sourceNumber": "1",
+    "question": "Where is Raad Institute located?",
+    "answer": "Our main campus is situated between Gul Surkh Square and Prozha-e-Taimani, operating as Afghanistan’s dedicated home of ACCA and CIA.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-3",
+    "sourceNumber": "3",
+    "question": "Are course fees refundable?",
+    "answer": "All fees are non-refundable as per our standard institute policy, except under the specific conditions outlined in your initial enrollment agreement.",
+    "category": "courses-fees",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-4",
+    "sourceNumber": "4",
+    "question": "How do Raad mock exams prepare me for the real test?",
+    "answer": "Our mock exams strictly preserve the structure, formatting, and scoring systems of the actual syllabus, utilizing medium-difficulty questions to ensure you are academically prepared without relying on confusing or tricky phrasing, and besides we use ACCA original mock tests as well.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-5",
+    "sourceNumber": "5",
+    "question": "What professional technology courses are available?",
+    "answer": "We offer specialized training in modern business systems, including QuickBooks, Excel, and Power BI.",
+    "category": "courses-fees",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-6",
+    "sourceNumber": "6",
+    "question": "Who do I contact if I am locked out of the LMS?",
+    "answer": "For immediate system or account support, please email our accounts and administration department at info@raad.af or call +93 74 844 9000.",
+    "category": "online-learning",
+    "href": "/student-portal",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-7",
+    "sourceNumber": "7",
+    "question": "What is Raad Institute?",
+    "answer": "Raad Institute is a professional education institute in Afghanistan dedicated to developing future accountants, finance professionals and internal auditors. Raad focuses particularly on globally recognised professional qualifications such as ACCA and CIA and aims to combine professional education with practical skills, academic guidance and career development",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-8",
+    "sourceNumber": "8",
+    "question": "Which professional qualifications does Raad teach?",
+    "answer": "Raad’s principal professional programmes are ACCA (Association of Chartered Certified Accountants) and CIA (Certified Internal Auditor). The Raad website presents both qualifications prominently as part of its professional education offering.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-9",
+    "sourceNumber": "9",
+    "question": "Why should I choose Raad for ACCA or CIA?",
+    "answer": "Raad provides a focused professional learning environment, experienced professional faculty, structured teaching and student support. The institute also emphasises modern classrooms, dedicated learning facilities and guidance from experienced professionals.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-10",
+    "sourceNumber": "10",
+    "question": "Who can join Raad?",
+    "answer": "Students, graduates, working professionals and other learners who want to pursue ACCA or CIA may contact Raad for academic guidance. Your eligibility for the professional qualification itself depends on the relevant ACCA or IIA requirements.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-11",
+    "sourceNumber": "11",
+    "question": "Does Raad provide guidance before I enrol?",
+    "answer": "Yes. Raad’s enrolment approach includes personal consultation so that students can discuss their academic background, career goals and qualification options before beginning their studies.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-12",
+    "sourceNumber": "12",
+    "question": "What is ACCA?",
+    "answer": "ACCA stands for Association of Chartered Certified Accountants. It is a globally recognised professional accountancy qualification designed to develop knowledge and skills in accounting, finance, audit, taxation, financial management, leadership and professional ethics",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-13",
+    "sourceNumber": "13",
+    "question": "Why should I study ACCA?",
+    "answer": "ACCA can provide a strong professional pathway for careers in accounting, audit, finance, taxation, financial management and related areas. The qualification combines technical examinations, professional skills and relevant practical experience.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-14",
+    "sourceNumber": "14",
+    "question": "How many exams are in the ACCA Qualification?",
+    "answer": "The current ACCA Qualification consists of 13 exams, subject to any exemptions a student may receive based on previous qualifications. Students also need to complete the relevant ethics/professional skills component and the Practical Experience Requirement to become an ACCA member.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-15",
+    "sourceNumber": "15",
+    "question": "What are the levels of the ACCA Qualification?",
+    "answer": "The current structure consists of Applied Knowledge, Applied Skills, and Strategic Professional. Strategic Professional includes two Essentials exams and two Options exams.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-16",
+    "sourceNumber": "16",
+    "question": "What are the Applied Knowledge exams?",
+    "answer": "The Applied Knowledge level consists of Business and Technology (BT), Management Accounting (MA), and Financial Accounting (FA). These papers establish the fundamental knowledge required for further ACCA study.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-17",
+    "sourceNumber": "17",
+    "question": "What are the Applied Skills exams?",
+    "answer": "Applied Skills consists of Corporate and Business Law (LW), Performance Management (PM), Taxation (TX), Financial Reporting (FR), Audit and Assurance (AA), and Financial Management (FM).",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-18",
+    "sourceNumber": "18",
+    "question": "What are the Strategic Professional exams?",
+    "answer": "Students complete two Essentials exams—Strategic Business Leader (SBL) and Strategic Business Reporting (SBR)—and select two Options from AFM, APM, ATX and AAA.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-19",
+    "sourceNumber": "19",
+    "question": "Can I receive exemptions from ACCA exams?",
+    "answer": "Yes. Depending on your previous academic qualifications, you may be eligible for exemptions from certain ACCA exams. The exact exemptions are determined by ACCA, not Raad. Students should check their individual exemption status through ACCA",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-20",
+    "sourceNumber": "20",
+    "question": "Do I need accounting experience before starting ACCA?",
+    "answer": "Not necessarily. Students can start the ACCA journey without having professional accounting experience. However, relevant practical experience is required to become an ACCA member.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-21",
+    "sourceNumber": "21",
+    "question": "What is the Practical Experience Requirement (PER)?",
+    "answer": "PER is the practical experience component of the ACCA journey. To qualify for membership, students must complete at least 36 months of relevant experience and achieve the required performance objectives, with their experience appropriately supervised and recorded. Experience can be gained before, during or after the exams.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-22",
+    "sourceNumber": "22",
+    "question": "Can I complete my ACCA exams while working?",
+    "answer": "Yes. Many students study ACCA while working. The flexibility of the qualification allows students to plan their exams around their work, study and personal commitments.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-23",
+    "sourceNumber": "23",
+    "question": "How long does it take to complete ACCA?",
+    "answer": "There is no single fixed duration for every student. Completion time depends on exemptions, exam pace, study time, previous knowledge and personal circumstances. Students should create a realistic study and exam plan rather than focusing only on a fixed number of months or years.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-24",
+    "sourceNumber": "24",
+    "question": "What is the Ethics and Professional Skills Module?",
+    "answer": "The Ethics and Professional Skills Module develops professional judgement, ethical decision-making, communication and other workplace skills required of future professional accountants. It is a required component of the ACCA Qualification.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-25",
+    "sourceNumber": "25",
+    "question": "What is CIA?",
+    "answer": "CIA stands for Certified Internal Auditor. It is a globally recognised professional certification for internal auditors and professionals working in internal audit, risk management, compliance, internal control and related areas.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-26",
+    "sourceNumber": "26",
+    "question": "How many parts does the CIA exam have?",
+    "answer": "The traditional CIA certification pathway consists of three exam parts. The three parts cover internal audit fundamentals, internal audit engagements and the internal audit function.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-27",
+    "sourceNumber": "27",
+    "question": "What is CIA Part 1?",
+    "answer": "CIA Part 1 focuses on the foundations and fundamentals of internal auditing. It establishes the knowledge candidates need to understand the role, principles and professional responsibilities of internal audit.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-28",
+    "sourceNumber": "28",
+    "question": "What is CIA Part 2?",
+    "answer": "CIA Part 2 focuses on internal audit engagements and the knowledge and skills needed to conduct and manage audit work effectively.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-28b",
+    "sourceNumber": "28b",
+    "question": "What is CIA Part 3?",
+    "answer": "CIA Part 3 focuses on the internal audit function and broader business, governance, risk, financial and operational knowledge required by internal audit professionals.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-29",
+    "sourceNumber": "29",
+    "question": "Do I need a university degree to pursue the CIA?",
+    "answer": "Eligibility depends on the pathway you use. Under the traditional CIA pathway, candidates with a bachelor’s degree or equivalent are eligible subject to the applicable requirements, including professional experience. Other pathways are also available for certain candidates. Students should have their eligibility confirmed by the IIA.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-30",
+    "sourceNumber": "30",
+    "question": "Which FIA papers does Raad Institute offer?",
+    "answer": "Raad Institute currently offers FA1 – Recording Financial Transactions and MA1 – Management Information from the FIA programme.\n\nWe do not offer FA2 and MA2 as separate classes because the topics covered in these papers are explained in greater depth in the FA (formerly F3) – Financial Accounting and MA (formerly F2) – Management Accounting papers of ACCA.\n\nWe recommend that students start FA after completing FA1. After completing FA, students can also sit for the FA2 exam with a stronger understanding of the concepts.\n\nThis pathway helps students save both time and money while building a stronger foundation for their ACCA journey.\n\nThis is Raad’s tuition recommendation, not an ACCA exemption or automatic exam-entry entitlement. Confirm your intended FIA award and exam registration with ACCA.",
+    "category": "qualifications",
+    "href": "/qualifications/fia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-31",
+    "sourceNumber": "31",
+    "question": "Does Raad provide mock tests, revision sessions, and study materials?",
+    "answer": "Yes. Raad provides students with mock tests, revision sessions, and learning resources to support their exam preparation.\n\nThe mock tests provided to students are purchased by Raad and are offered to our students free of charge.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-32",
+    "sourceNumber": "32",
+    "question": "Does Raad have an LMS?",
+    "answer": "Yes. Raad provides an LMS (Learning Management System) where students can access learning resources and practice materials, including mock tests.",
+    "category": "online-learning",
+    "href": "/student-portal",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-33",
+    "sourceNumber": "33",
+    "question": "How can I register for a course at Raad?",
+    "answer": "Students can register by visiting Raad Institute or contacting our team through our available communication channels.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-34",
+    "sourceNumber": "34",
+    "question": "Can I register online?",
+    "answer": "Yes. Students can contact Raad through WhatsApp and our online communication channels to receive information about available programmes, fees, schedules, and the registration process.",
+    "category": "online-learning",
+    "href": "/student-portal",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-35",
+    "sourceNumber": "35",
+    "question": "What documents are required for registration?",
+    "answer": "For Raad foundation tuition, basic English comprehension is important and formal academic qualifications are not normally required. Registering directly for the ACCA Qualification is a separate process: ACCA requires evidence that you meet its academic entry requirements. Submit your transcript to ACCA when requesting exemptions or entry at Applied Skills. CIA applicants must meet The IIA’s education or approved alternative-pathway requirements and provide the requested documents.",
+    "category": "getting-started",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-36",
+    "sourceNumber": "36",
+    "question": "Do students studying at Raad qualify for the Ministry of Finance scholarship?",
+    "answer": "Raad’s supplied guidance describes a Ministry of Finance reimbursement scholarship for eligible male students, subject to examination success, recognised-institution status and the programme’s terms. Current funding, eligibility, eligible expenses and Raad’s recognition under that scheme have not been independently confirmed for this preview. Obtain current written confirmation from the Ministry and Raad before relying on reimbursement or making a payment.",
+    "category": "courses-fees",
+    "href": "/contact",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-37",
+    "sourceNumber": "37",
+    "question": "Does Raad help students with ACCA exam booking?",
+    "answer": "Yes. Raad provides students with guidance and support throughout the ACCA exam booking process, including information about the booking procedure and relevant deadlines.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-38",
+    "sourceNumber": "38",
+    "question": "Can students take their ACCA exams at Raad?",
+    "answer": "Yes. Students can take their ACCA exams at Raad's exam centre, subject to the applicable exam arrangements and availability. Confirm the specific paper, centre arrangements and booking availability before paying.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-39",
+    "sourceNumber": "39",
+    "question": "Who teaches at Raad Institute?",
+    "answer": "Raad Institute is supported by ACCA Members and experienced professionals who bring both academic knowledge and practical experience to the classroom.\n\nOur instructors focus on helping students understand concepts clearly and prepare effectively for their professional examinations.",
+    "category": "getting-started",
+    "href": "/about/faculty",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-40",
+    "sourceNumber": "40",
+    "question": "Can I start ACCA directly without studying FIA?",
+    "answer": "Yes, if you meet ACCA’s direct-entry requirements: normally two A Levels and three GCSEs, or equivalent, in five separate subjects including English and mathematics. ACCA may request evidence. Learners without the required qualifications can begin through FIA, which has no formal academic entry requirement. Raad tuition admission and registration with ACCA are separate processes.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-41",
+    "sourceNumber": "41",
+    "question": "Can I start ACCA from the Skills level?",
+    "answer": "Yes. If you already have relevant academic qualifications, you may be eligible to start from the Skills level.\n\nYou will need to submit your academic transcript to ACCA and receive confirmation of your applicable exemptions before starting at the appropriate level.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-42",
+    "sourceNumber": "42",
+    "question": "What are the entry requirements for CIA?",
+    "answer": "To start the CIA programme, students generally need a bachelor's degree or the required professional experience in areas such as internal audit, external audit, or risk management, subject to the applicable CIA/IIA requirements.\n\nStudents should contact Raad to confirm their eligibility before registration.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-43",
+    "sourceNumber": "43",
+    "question": "Why should I study ACCA at Raad Institute?",
+    "answer": "Raad Institute provides students with experienced ACCA Members as instructors, mock tests, revision support, learning resources, and an LMS to support their studies.\n\nOur focus is not only on helping students pass exams but also on helping them understand the concepts and build a strong foundation for their professional careers.",
+    "category": "qualifications",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-44",
+    "sourceNumber": "44",
+    "question": "How should I choose my first ACCA paper?",
+    "answer": "Start with the paper that matches your current level and background. If you are new to accounting, begin with a foundation paper or an Applied Knowledge paper before moving to more advanced subjects. A short academic assessment can also help you choose the right starting point. You can also seek a professional ACCA member advice which is most useful.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-45",
+    "sourceNumber": "45",
+    "question": "Can I study two ACCA papers at the same time?",
+    "answer": "Yes, but it depends on your available study time, previous knowledge, and the difficulty of the papers. For many students, one paper at a time is easier to manage, while students with more time and a strong foundation may be able to prepare for two papers together.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-46",
+    "sourceNumber": "46",
+    "question": "How many hours should I study each week for one ACCA paper?",
+    "answer": "There is no single number that works for everyone. A good plan should include class time, reading, question practice, revision, and mock exams. Consistency is more important than studying for many hours only a few days before the exam.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-47",
+    "sourceNumber": "47",
+    "question": "Do I need to be good at mathematics to succeed in ACCA?",
+    "answer": "You do not need advanced mathematics for most ACCA papers. You should be comfortable with basic arithmetic, percentages, ratios, formulas, and using a calculator. The main challenge is usually understanding the accounting or finance concept and applying it correctly.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-48",
+    "sourceNumber": "48",
+    "question": "What should I do if my English is not strong enough for ACCA?",
+    "answer": "ACCA study materials and exams are in English, so reading comprehension is important. Improve your accounting vocabulary, read short sections every day, and practise explaining concepts in simple English. Your English can improve while you study ACCA if you work on both skills consistently.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-49",
+    "sourceNumber": "49",
+    "question": "Is it better to study ACCA online or in person?",
+    "answer": "Both can work well. In-person classes are useful for students who prefer direct interaction and a fixed routine, while online classes offer more flexibility. Choose the format that helps you attend consistently, ask questions, and complete regular practice.",
+    "category": "online-learning",
+    "href": "/student-portal",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-50",
+    "sourceNumber": "50",
+    "question": "How can I study online if my internet connection is sometimes unstable?",
+    "answer": "Download study materials whenever possible, keep offline copies of notes and practice questions, and plan live classes around your most reliable connection times. Do not depend only on streaming videos; combine online learning with offline revision and question practice.",
+    "category": "online-learning",
+    "href": "/student-portal",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-51",
+    "sourceNumber": "51",
+    "question": "How should I plan ACCA studies around university or a full-time job?",
+    "answer": "Use a weekly plan with fixed study blocks rather than waiting for free time to appear. Break large topics into small daily targets and protect time for question practice. A realistic plan that you can maintain is better than an intensive plan that you stop after a few days.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-52",
+    "sourceNumber": "52",
+    "question": "What should I do if I fall behind in my ACCA class?",
+    "answer": "Do not try to catch up by reading everything at once. Identify the most important missed topics, review the class notes or recordings, and complete a small number of practice questions for each topic. Ask your instructor where to focus first.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-53",
+    "sourceNumber": "53",
+    "question": "How can I know whether I am ready to sit an ACCA exam?",
+    "answer": "You should be able to complete exam-standard questions under time pressure, explain the main syllabus areas without depending heavily on notes, and perform consistently in mocks or timed practice. Readiness is based on performance, not only on finishing the textbook.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-54",
+    "sourceNumber": "54",
+    "question": "When should I start revising for an ACCA exam?",
+    "answer": "Revision should begin before you finish the final chapter. Keep reviewing earlier topics while learning new ones, then increase timed question practice as the exam approaches. Leaving all revision until the final week creates unnecessary pressure.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-55",
+    "sourceNumber": "55",
+    "question": "Should I use only the study text, or do I also need an exam kit?",
+    "answer": "The study text helps you learn the syllabus, but question practice is essential. An exam kit, ACCA practice resources, specimen exams, and other exam-standard questions help you learn how the knowledge is tested.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-56",
+    "sourceNumber": "56",
+    "question": "Why are practice questions so important in ACCA?",
+    "answer": "ACCA exams test application, not only memory. Practice questions show you how a topic can appear in different situations, improve your speed, and reveal weaknesses that may not be obvious when you are only reading notes.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-57",
+    "sourceNumber": "57",
+    "question": "How should I use mock exams effectively?",
+    "answer": "Sit a mock under realistic time conditions, mark it carefully, and then study your mistakes. The most valuable part of a mock is not the score; it is understanding why you lost marks and correcting those weaknesses before the real exam.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-58",
+    "sourceNumber": "58",
+    "question": "What should I do after failing an ACCA exam?",
+    "answer": "First, analyse the result and identify the real cause: weak concepts, limited practice, poor time management, exam technique, or incomplete preparation. Build a focused re-study plan around those weaknesses instead of simply repeating the same study method.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-59",
+    "sourceNumber": "59",
+    "question": "Should I repeat a failed paper immediately or move to another paper?",
+    "answer": "It depends on how close you were to passing and how strong your understanding is. If the knowledge is still fresh and the gap is manageable, an early resit may be sensible. If the foundation is weak, more time may be needed before attempting the paper again.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-60",
+    "sourceNumber": "60",
+    "question": "How can I improve my time management during an ACCA exam?",
+    "answer": "Practise complete questions with a strict time limit before the exam. Learn to move on when your allocated time is finished and return later if possible. Spending too long on one difficult requirement can cost marks elsewhere.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-61",
+    "sourceNumber": "61",
+    "question": "Is memorising answers enough to pass ACCA exams?",
+    "answer": "No. Memorisation may help with definitions, but ACCA questions often require application, analysis, calculation, professional judgement, or explanation. You need to understand why an answer is correct and how to adapt your knowledge to a new scenario.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-62",
+    "sourceNumber": "62",
+    "question": "How can I improve in calculation-based ACCA papers?",
+    "answer": "Start with the basic formula and understand what each number represents. Show your workings clearly, practise short calculations repeatedly, and then move to full exam questions. Accuracy improves when you understand the process instead of trying to memorise steps.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-63",
+    "sourceNumber": "63",
+    "question": "How can I improve in theory-based ACCA papers?",
+    "answer": "Learn the concept first, then practise writing short, relevant answers. Use the facts in the question, answer exactly what is being asked, and avoid writing everything you know about the topic. Clear application usually matters more than long explanations.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-64",
+    "sourceNumber": "64",
+    "question": "What computer skills do I need for ACCA computer-based exams?",
+    "answer": "You should be comfortable using a keyboard and mouse, navigating between questions, entering calculations, and working with the exam interface. For papers that use spreadsheet or word-processing style tools, practise those functions before exam day so technology does not slow you down.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-65",
+    "sourceNumber": "65",
+    "question": "How should I use specimen exams, examiner guidance, and the ACCA Practice Platform?",
+    "answer": "Use them to understand question style, exam requirements, and common mistakes. Do not only read model answers; attempt the question first, compare your response with the guidance, and note what a strong answer does differently.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-66",
+    "sourceNumber": "66",
+    "question": "How should I choose my Strategic Professional option paper?",
+    "answer": "Choose an option that matches your strengths, previous performance, and career direction. For example, students interested in audit may prefer an audit-focused option, while students interested in corporate finance may prefer a finance-focused option. Do not choose only because another student says a paper is easy.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-67",
+    "sourceNumber": "67",
+    "question": "Should I choose ACCA papers based on my future career goals?",
+    "answer": "Yes. Your core papers build a broad professional foundation, but your advanced studies can also support your preferred career area. Thinking about audit, taxation, financial management, reporting, or performance management can help you make better study choices.",
+    "category": "study-support",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-68",
+    "sourceNumber": "68",
+    "question": "How will the ACCA qualification redesign in 2027 affect students who are already studying?",
+    "answer": "ACCA has published transition rules so that students who are part-way through the qualification can receive credit for relevant progress already completed. Students will not normally be required to repeat equivalent elements they have already passed. Because transition details can depend on your individual progress, check ACCA's transition guidance before making exam decisions.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-69",
+    "sourceNumber": "69",
+    "question": "Should I stop studying ACCA and wait for the 2027 changes?",
+    "answer": "No. ACCA has encouraged current students to continue progressing rather than delay their studies. The transition arrangements are designed to carry completed progress into the redesigned qualification, so continuing your planned studies is generally the better approach.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-70",
+    "sourceNumber": "70",
+    "question": "Can ACCA knowledge help me manage a small business?",
+    "answer": "Yes. ACCA develops useful knowledge in budgeting, costing, cash flow, financial reporting, taxation, performance, risk, and decision-making. These skills can help business owners understand their numbers and make more informed decisions.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-71",
+    "sourceNumber": "71",
+    "question": "Which ACCA skills are especially useful for NGO finance work?",
+    "answer": "Budgeting, donor reporting, financial controls, audit readiness, cash management, ethics, and accurate financial reporting are particularly useful. Strong Excel and accounting-system skills are also valuable in NGO finance roles.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-72",
+    "sourceNumber": "72",
+    "question": "How can ACCA help someone who wants to work in audit?",
+    "answer": "ACCA develops knowledge of financial reporting, audit and assurance, business law, ethics, risk, and internal controls. These areas form a strong technical base for audit work, but practical experience and professional judgement are also essential.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-73",
+    "sourceNumber": "73",
+    "question": "What software skills are useful for ACCA students?",
+    "answer": "Excel is one of the most useful tools, especially for calculations, data analysis, reconciliations, and reporting. Familiarity with accounting software such as QuickBooks and exposure to tools such as Power BI can also strengthen your practical workplace skills.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-74",
+    "sourceNumber": "74",
+    "question": "What career areas can ACCA students explore in Afghanistan?",
+    "answer": "Depending on experience and employer requirements, ACCA students can explore roles in accounting, finance, audit, banking, NGOs, budgeting, reporting, taxation, internal control, consulting, and business operations. Progress in the qualification should be combined with practical skills and relevant work experience.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-75",
+    "sourceNumber": "75",
+    "question": "What is the difference between financial accounting and management accounting?",
+    "answer": "Financial accounting focuses mainly on preparing financial information for external users such as owners, regulators, lenders, and investors. Management accounting focuses on information used internally for planning, costing, budgeting, control, and decision-making.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-76",
+    "sourceNumber": "76",
+    "question": "What is the difference between internal audit and external audit?",
+    "answer": "Internal audit works inside or on behalf of an organisation to evaluate risk management, governance, controls, and operations. External audit provides an independent opinion on financial statements in accordance with the applicable audit framework.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-77",
+    "sourceNumber": "77",
+    "question": "What is the difference between accounting and finance?",
+    "answer": "Accounting records, classifies, reports, and explains financial transactions and results. Finance focuses more on how money is raised, invested, managed, and used to create value. In practice, the two areas are closely connected.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-78",
+    "sourceNumber": "78",
+    "question": "Why is professional ethics important in accounting and finance?",
+    "answer": "Accountants and finance professionals work with information that affects major decisions. Integrity, objectivity, confidentiality, professional competence, and responsible behaviour help protect trust in financial information and the profession.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-79",
+    "sourceNumber": "79",
+    "question": "Who should consider CIA instead of ACCA?",
+    "answer": "CIA is especially suitable for people who want to specialise in internal audit, risk, governance, compliance, and internal controls. ACCA is broader across accounting, finance, audit, taxation, reporting, and business. The better choice depends on the career path you want.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-80",
+    "sourceNumber": "80",
+    "question": "Can ACCA and CIA complement each other?",
+    "answer": "Yes. ACCA can provide a broad accounting and finance foundation, while CIA develops deeper expertise in internal audit, governance, risk, and controls. Professionals working in audit, risk, or assurance may benefit from knowledge from both areas.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-81",
+    "sourceNumber": "81",
+    "question": "Is CIA useful for people working in risk, compliance, or internal controls?",
+    "answer": "Yes. CIA knowledge is closely connected to governance, risk management, control, assurance, and internal audit practices. It can be valuable for professionals whose roles involve evaluating processes, controls, risks, and organisational effectiveness.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-82",
+    "sourceNumber": "82",
+    "question": "What practical skills should a future internal auditor develop?",
+    "answer": "Strong internal auditors need analytical thinking, professional scepticism, communication, interviewing, report writing, risk assessment, data analysis, and an understanding of business processes. Technical knowledge is important, but the ability to communicate findings clearly is equally valuable.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-83",
+    "sourceNumber": "83",
+    "question": "How does accounting knowledge help with CIA studies?",
+    "answer": "Accounting knowledge helps internal auditors understand financial processes, controls, transactions, reporting, and business risks. It is especially useful when reviewing finance functions, testing controls, analysing data, or communicating with accounting teams.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-84",
+    "sourceNumber": "84",
+    "question": "What are the three main components I must complete for ACCA membership?",
+    "answer": "To become an ACCA member under the current qualification, you must complete the required ACCA exams, the Ethics and Professional Skills Module (EPSM), and the Practical Experience Requirement (PER). PER includes at least 36 months of relevant supervised experience and the required performance objectives.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-85",
+    "sourceNumber": "85",
+    "question": "How many ACCA PER performance objectives do I need to complete?",
+    "answer": "You need nine performance objectives in total: all five Essential objectives and any four Technical objectives selected from the available technical objectives that best fit your role and experience.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-86",
+    "sourceNumber": "86",
+    "question": "What are the five Essential ACCA PER performance objectives?",
+    "answer": "The five Essentials cover ethics and professionalism; stakeholder relationship management; strategy, innovation and sustainable value creation; governance, risk and control; and leadership and management. Every student completing PER through the standard route must achieve all five.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-87",
+    "sourceNumber": "87",
+    "question": "Can I choose which Technical performance objectives to complete for PER?",
+    "answer": "Yes. You choose four Technical objectives from ACCA's technical objective list. The best choices are normally those that match the work you actually perform, your sector, and your career direction.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-88",
+    "sourceNumber": "88",
+    "question": "What is MyExperience in ACCA?",
+    "answer": "MyExperience is ACCA's online tool for planning, recording and tracking PER. You use it to record employers, roles, relevant time, supervisors and performance objectives, and to submit experience for supervisor approval.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-89",
+    "sourceNumber": "89",
+    "question": "When should I start recording my ACCA practical experience?",
+    "answer": "Start as soon as you begin a relevant role. ACCA recommends updating MyExperience regularly because it can be difficult later to recover old employer details, dates or supervisor approvals after changing jobs.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-90",
+    "sourceNumber": "90",
+    "question": "Can experience gained before I became an ACCA student count toward PER?",
+    "answer": "Relevant experience can potentially count even if it was gained before you completed your exams or became an affiliate. It still needs to meet ACCA's relevance requirements and be properly recorded and verified.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-91",
+    "sourceNumber": "91",
+    "question": "Does my 36 months of ACCA experience have to be with one employer?",
+    "answer": "No. The 36 months does not have to be continuous or gained with one employer. Relevant experience can be accumulated across different employers, roles, job rotations, projects or periods of work, provided it is appropriately recorded and signed off.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-92",
+    "sourceNumber": "92",
+    "question": "Can part-time work count toward ACCA PER?",
+    "answer": "Yes, relevant part-time experience can count. MyExperience considers factors such as hours worked and how much of the role is relevant, so the amount of qualifying experience may be calculated proportionately.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-93",
+    "sourceNumber": "93",
+    "question": "What happens to my PER during a long career break?",
+    "answer": "A period when you are not gaining relevant work experience does not count toward the 36 months. You should close the relevant role in MyExperience and record a new role or new period when you return to relevant work.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-94",
+    "sourceNumber": "94",
+    "question": "Who can be my ACCA practical experience supervisor?",
+    "answer": "Your supervisor should know your work and normally be your line manager or another person closely connected with your work. To sign off performance objectives, the supervisor must be a qualified accountant who is a member of an IFAC member body and/or is recognised by law in the country where you work.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-95",
+    "sourceNumber": "95",
+    "question": "What if my line manager is not a qualified accountant?",
+    "answer": "A non-qualified line manager can still approve the relevant time you worked. You can then nominate a second qualified supervisor, with an appropriate business connection to your employer or organisation, to review and sign off your performance objectives.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-96",
+    "sourceNumber": "96",
+    "question": "Can I have more than one ACCA practical experience supervisor?",
+    "answer": "Yes. You may have different supervisors for different roles, periods or performance objectives. This is common when students change employers, departments, managers or responsibilities.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-97",
+    "sourceNumber": "97",
+    "question": "Can a friend or relative sign off my ACCA PER?",
+    "answer": "ACCA advises avoiding friends or relatives as practical experience supervisors where possible because of potential conflicts of interest. If a family relationship cannot be avoided, the relationship may need to be disclosed when applying for membership.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-98",
+    "sourceNumber": "98",
+    "question": "What is the ACCA Approved Employer performance objective exemption?",
+    "answer": "Some trainees working for ACCA Approved Employers under eligible Trainee Development streams may be allowed by their employer to claim a performance objective exemption. This can remove the need to document each objective individually, but the trainee must still record and complete the required 36 months of relevant experience.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-99",
+    "sourceNumber": "99",
+    "question": "If I pass all ACCA exams but have not completed PER, am I an ACCA member?",
+    "answer": "No. Passing the exams alone does not make you an ACCA member. Until you have also completed EPSM and PER and satisfied the membership requirements, you cannot use the ACCA member designation as though you were a full member.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-100",
+    "sourceNumber": "100",
+    "question": "What happens after my ACCA exams, EPSM and PER are all complete?",
+    "answer": "Once the required elements are complete and properly signed off, you can apply for ACCA membership through MyACCA. ACCA will check that the membership requirements have been satisfied before admitting you as a member.",
+    "category": "membership",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-101",
+    "sourceNumber": "101",
+    "question": "Will the 36-month PER disappear when the redesigned ACCA Qualification starts in 2027?",
+    "answer": "No. ACCA has confirmed that the existing 36-month PER and performance objective requirements will continue through the 2027 transition. ACCA is planning future options that may allow limited simulated experience from selected Optional Employability Modules to count toward PER, but this will not take effect immediately in September 2027.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-102",
+    "sourceNumber": "102",
+    "question": "How many ACCA exam sessions are held each year?",
+    "answer": "ACCA runs four main exam sessions each year: March, June, September and December. Some exams are session-based, while selected lower-level and law exams are available as on-demand computer-based exams.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-103",
+    "sourceNumber": "103",
+    "question": "What is the difference between an on-demand ACCA exam and a session exam?",
+    "answer": "On-demand exams can be booked throughout the year through authorised exam partners and provide results quickly. Session exams are offered in ACCA's scheduled March, June, September and December exam sessions and must be entered before the relevant booking deadline.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-104",
+    "sourceNumber": "104",
+    "question": "Which current ACCA exams are commonly available on demand?",
+    "answer": "Under the current qualification, BT, MA and FA are on-demand exams, and the English and Global variants of Corporate and Business Law (LW) are also available on demand. Availability can vary by location and exam partner, so students should check ACCA's current booking information.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-105",
+    "sourceNumber": "105",
+    "question": "How quickly do I receive results for an on-demand ACCA exam?",
+    "answer": "For on-demand CBEs, the result is normally displayed at the end of the exam and uploaded to the student's ACCA account within the timeframe stated by ACCA, currently up to 72 hours.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-106",
+    "sourceNumber": "106",
+    "question": "How long do session-based ACCA exam results usually take?",
+    "answer": "Session exam results are normally released several weeks after the exam session. ACCA publishes the exact results date for each sitting in its exam calendar and MyACCA.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-107",
+    "sourceNumber": "107",
+    "question": "How many ACCA exams can I attempt in one exam cycle?",
+    "answer": "Under the current progression rules, students can take a maximum of four exams in an exam cycle and a maximum of eight distinct exams over a calendar year. Always check the latest ACCA progression rules before booking.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-108",
+    "sourceNumber": "108",
+    "question": "What is the ACCA Practice Platform?",
+    "answer": "The Practice Platform is ACCA's free exam-practice environment. It lets students practise in a computer-based format similar to the live exam, attempt specimen and past-exam content, use marking guides and sample answers, and track practice performance.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-109",
+    "sourceNumber": "109",
+    "question": "Why should I practise on the ACCA Practice Platform even if I use an exam kit?",
+    "answer": "An exam kit develops question practice, while the Practice Platform also helps you become comfortable with the computer-based exam workspace and functionality. Using both reduces the risk that unfamiliar exam software affects your performance.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-110",
+    "sourceNumber": "110",
+    "question": "What is the ACCA Study Hub?",
+    "answer": "The ACCA Study Hub is a digital learning platform available to eligible ACCA and Foundations students through MyACCA. It provides full-syllabus study content, short quizzes, revision and practice questions, and flashcards.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-111",
+    "sourceNumber": "111",
+    "question": "Is the ACCA Study Hub a complete replacement for tuition or an exam kit?",
+    "answer": "ACCA describes the Study Hub as complementary to other study options rather than a replacement for every form of tuition or question practice. Students can combine it with classes, Content Partner materials and the Practice Platform.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-112",
+    "sourceNumber": "112",
+    "question": "Do ACCA Study Hub questions exactly copy the live CBE environment?",
+    "answer": "No. ACCA states that Study Hub revision questions are exam-standard, but they do not fully mimic the computer-based exam environment. The Practice Platform is the better resource for practising the exam interface.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-113",
+    "sourceNumber": "113",
+    "question": "What are ACCA examiner reports and why should students read them?",
+    "answer": "Examiner reports explain how students performed in previous exams, highlight common mistakes and provide insight into the marking process and exam technique. They are especially useful when used alongside sample or practice exams.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-114",
+    "sourceNumber": "114",
+    "question": "What are ACCA technical articles?",
+    "answer": "Technical articles are official ACCA study-support resources that explain important or developing syllabus areas. They can be particularly useful when a topic has changed because of a new accounting standard, tax rule, regulation or examinable technical development.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-115",
+    "sourceNumber": "115",
+    "question": "What is an ACCA specimen exam?",
+    "answer": "A specimen exam demonstrates the structure, style and types of requirements students can expect for an exam. It is useful early in your studies to understand how the syllabus is assessed and again during revision for realistic practice.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-116",
+    "sourceNumber": "116",
+    "question": "Are old ACCA past exams always safe to use without checking the current syllabus?",
+    "answer": "No. Older past exams can still be useful for technique, but ACCA warns that past questions may not have been updated for later changes in legislation, standards, syllabus content or exam format. Always compare them with the current syllabus and current practice resources.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-117",
+    "sourceNumber": "117",
+    "question": "What are ACCA Get Ready Modules?",
+    "answer": "Get Ready Modules are support resources designed to help students identify gaps in underpinning knowledge before moving into a later exam. They can be useful for students who received exemptions or who have not used earlier knowledge for some time.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-118",
+    "sourceNumber": "118",
+    "question": "Are ACCA exams computer-based?",
+    "answer": "Yes. ACCA states that its exams are delivered as computer-based exams. The exact format and booking method depend on whether the paper is on-demand or session-based.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-119",
+    "sourceNumber": "119",
+    "question": "Can I still take a remote ACCA session exam from home?",
+    "answer": "From March 2026 ACCA withdrew broad availability of remote session exams. Remote session exams are now generally limited to countries where ACCA does not have exam-centre provision, so students should check current availability for their location.",
+    "category": "exams",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-120",
+    "sourceNumber": "120",
+    "question": "What are Kaplan and BPP in relation to ACCA?",
+    "answer": "Kaplan Publishing and BPP Learning Media are ACCA Content Partners that produce ACCA study materials such as study texts and question-and-answer resources. They are separate organisations from ACCA.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-121",
+    "sourceNumber": "121",
+    "question": "Are Kaplan and BPP both officially recognised by ACCA?",
+    "answer": "Yes. ACCA lists BPP Learning Media and Kaplan Publishing as its Content Partners for the main ACCA and Foundations qualifications.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-122",
+    "sourceNumber": "122",
+    "question": "Which is better for ACCA: Kaplan or BPP?",
+    "answer": "There is no single best choice for every student. Both are ACCA Content Partners. Some learners prefer one provider's writing style, layout or question explanations, so the best choice is the resource you can understand and practise consistently.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-123",
+    "sourceNumber": "123",
+    "question": "What is the difference between a study text and an exam kit?",
+    "answer": "A study text is mainly designed to teach and explain the syllabus. An exam kit or question bank is mainly designed for question practice, revision and exam technique. Most students benefit from learning the concepts and then completing substantial exam-standard question practice.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-124",
+    "sourceNumber": "124",
+    "question": "Does ACCA recommend using Content Partner question banks?",
+    "answer": "ACCA states that Content Partner question-and-answer banks are a strong source of exam-style practice and recommends them as a primary resource for question practice, alongside ACCA's own official resources.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-125",
+    "sourceNumber": "125",
+    "question": "Are Kaplan and BPP materials updated when the ACCA syllabus changes?",
+    "answer": "ACCA states that its Content Partners update their question-and-answer banks to reflect the latest syllabus content, examinable documents and exam structure. Students should still make sure they purchase or use the edition that matches their exam year.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-126",
+    "sourceNumber": "126",
+    "question": "Does ACCA examine or approve every page of current Kaplan and BPP books?",
+    "answer": "Not in the same way as under the former content approval model. Since 1 September 2024, BPP and Kaplan operate as ACCA Content Partners, and their materials are not reviewed page-by-page by ACCA Examining Teams. They nevertheless remain official ACCA Content Partners with access to ACCA support and syllabus information.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-127",
+    "sourceNumber": "127",
+    "question": "What is an ACCA Approved Learning Partner (ALP)?",
+    "answer": "An Approved Learning Partner is a tuition provider recognised by ACCA for meeting standards in teaching and student support. This is different from being a Content Partner, which relates to the production of learning materials.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-128",
+    "sourceNumber": "128",
+    "question": "Is an ACCA Content Partner the same thing as an Approved Learning Partner?",
+    "answer": "No. Content Partner status relates to learning materials, while Approved Learning Partner status relates to tuition delivery and student support. An organisation may have relationships with ACCA under more than one programme, but the programmes serve different purposes.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-129",
+    "sourceNumber": "129",
+    "question": "What do ACCA Silver, Gold and Platinum learning-provider levels mean?",
+    "answer": "ACCA's current Approved Learning Partner programme uses different approval levels, including Silver, Gold and Platinum, to recognise learning providers. Students should use ACCA's official learning-provider information to verify a provider's current status because statuses can change.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-130",
+    "sourceNumber": "130",
+    "question": "Should I use only Kaplan or BPP and ignore ACCA's own resources?",
+    "answer": "No. A strong study plan can combine a Content Partner text and question bank with ACCA's own Study Hub, Practice Platform, specimen exams, technical articles and examiner reports. These resources serve different purposes and work well together.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-131",
+    "sourceNumber": "131",
+    "question": "How do I know which edition of a Kaplan or BPP book to use?",
+    "answer": "Check the exam session or syllabus period printed on the book or digital product and compare it with the exam session you plan to sit. Using an outdated edition can be risky where standards, tax rules, law, syllabus coverage or exam structure have changed.",
+    "category": "resources",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-132",
+    "sourceNumber": "132",
+    "question": "What are the main levels of the redesigned ACCA Qualification?",
+    "answer": "The redesigned ACCA Qualification will have three main qualification levels: Knowledge, Expertise and Strategic Professional. Students who do not meet the minimum entry criteria will have a separate Foundations route into the qualification.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-133",
+    "sourceNumber": "133",
+    "question": "What are the three exams in the redesigned ACCA Foundations level?",
+    "answer": "The future Foundations level will contain F1 Accounts Preparation, F2 Management Information and Costing, and F3 Decision Making with Data. Students will also complete the Enterprise and Entrepreneurship Essential Employability Module.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-134",
+    "sourceNumber": "134",
+    "question": "What are the exams in the redesigned ACCA Knowledge level?",
+    "answer": "The Knowledge level will contain K1 Financial Accounting, K2 Management Accounting and K3 Business Law. It will also include the Responsible Business Management Essential Employability Module.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-135",
+    "sourceNumber": "135",
+    "question": "What are the exams in the redesigned ACCA Expertise level?",
+    "answer": "The Expertise level will contain five mandatory exams: E1 Taxation, E2 Financial Reporting, E3 Audit, Risk and Control, E4 Finance and Investment, and E5 Performance with Data Analysis. Students will also complete the Digital Tech and Innovation Essential Employability Module.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-136",
+    "sourceNumber": "136",
+    "question": "What are the mandatory exams in the redesigned Strategic Professional level?",
+    "answer": "Students will complete two mandatory exams: S1 Business and Sustainability Reporting and S2 Strategic Business Leader. They will also select one Options exam and complete the Ethical, Sustainable Leadership Essential Employability Module.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-137",
+    "sourceNumber": "137",
+    "question": "How many Options exams will be required at Strategic Professional from September 2027?",
+    "answer": "The redesigned qualification will require one Options exam, rather than the two Options exams required under the current Strategic Professional structure.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-138",
+    "sourceNumber": "138",
+    "question": "What Strategic Professional Options will be available in the redesigned ACCA Qualification?",
+    "answer": "The planned Options are SAA Audit and Assurance Professional, SCF Corporate Finance Professional, STA Taxation Advisory Professional, SDS Data Science Professional, and SPI Performance and Insights Professional.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-139",
+    "sourceNumber": "139",
+    "question": "Why is ACCA introducing Data Science Professional as a new Options exam?",
+    "answer": "ACCA says the Data Science Professional option reflects the increasing importance of technology, analytics and data-driven decision-making in the accountancy profession. Data and technology will also be embedded more broadly across the redesigned qualification.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-140",
+    "sourceNumber": "140",
+    "question": "What are Essential Employability Modules in the new ACCA structure?",
+    "answer": "Essential Employability Modules are practical learning components attached to each level of the redesigned pathway. They are intended to develop workplace-ready capabilities alongside technical exam knowledge.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-141",
+    "sourceNumber": "141",
+    "question": "What Essential Employability Module belongs to each redesigned ACCA level?",
+    "answer": "The planned modules are Enterprise and Entrepreneurship at Foundations, Responsible Business Management at Knowledge, Digital Tech and Innovation at Expertise, and Ethical, Sustainable Leadership at Strategic Professional.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-142",
+    "sourceNumber": "142",
+    "question": "When will the first redesigned ACCA Foundations and Knowledge exams become available?",
+    "answer": "ACCA's published transition timeline states that the redesigned Foundations and Knowledge exams are planned to become available as on-demand exams from July 2027.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-143",
+    "sourceNumber": "143",
+    "question": "When will the first redesigned Expertise and Strategic Professional session exams take place?",
+    "answer": "The first session for the redesigned Expertise and Strategic Professional exams is planned for September 2027. ACCA has published transition milestones and exam-entry dates leading up to that session.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-144",
+    "sourceNumber": "144",
+    "question": "When is the final session for the current Applied Skills and Strategic Professional exams?",
+    "answer": "ACCA's transition timeline identifies June 2027 as the final session for the current Applied Skills and Strategic Professional exams before students transition to the redesigned structure. Some on-demand exams have separate timing, so students should check the transition guidance for their exact paper.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-145",
+    "sourceNumber": "145",
+    "question": "How will current Applied Skills passes transfer to the future Expertise level?",
+    "answer": "ACCA has published direct transition credit for equivalent papers: TX to E1 Taxation, FR to E2 Financial Reporting, AA to E3 Audit, Risk and Control, FM to E4 Finance and Investment, and PM to E5 Performance with Data Analysis.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-146",
+    "sourceNumber": "146",
+    "question": "What happens if I have not completed Corporate and Business Law (LW) before the 2027 transition?",
+    "answer": "Under ACCA's current transition guidance, students who have not completed LW before transition will need to complete K3 Business Law and will need to enter for it before or at the same time as their Expertise exams, subject to ACCA's final transition rules.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-147",
+    "sourceNumber": "147",
+    "question": "Will I need the Digital Tech and Innovation module if I complete all current Applied Skills papers before transition?",
+    "answer": "ACCA's transition guidance states that students who complete the full Applied Skills level, including LW, before transition receive credit that means they will not need to complete the Expertise Digital Tech and Innovation Essential Employability Module. Students with incomplete Applied Skills at transition may need the module.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-148",
+    "sourceNumber": "148",
+    "question": "What happens if I do not complete BT before the Applied Knowledge transition?",
+    "answer": "ACCA has stated that BT does not have a direct future exam equivalent. Students who have not completed the relevant current Applied Knowledge requirements before transition may need the Responsible Business Management Essential Employability Module under the redesigned structure. Use ACCA's transition tool for your exact position.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-149",
+    "sourceNumber": "149",
+    "question": "Will ACCA still offer tax and law variants after the redesign?",
+    "answer": "Yes. ACCA has stated that local variants will continue for K3 Business Law, E1 Taxation and STA Taxation Advisory Professional, although availability will depend on the variants ACCA offers for each market.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-150",
+    "sourceNumber": "150",
+    "question": "Will the redesigned ACCA Qualification still require PER?",
+    "answer": "Yes. Exams and employability modules do not replace PER. ACCA membership will continue to require the Practical Experience Requirement, including the relevant supervised experience and performance objectives.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-151",
+    "sourceNumber": "151",
+    "question": "Will ACCA exemptions continue under the redesigned qualification?",
+    "answer": "Yes. ACCA will continue to recognise relevant prior learning and publish exemptions for the redesigned qualification. ACCA has stated that redesigned-qualification exemptions will be shown through its exemptions tools as the transition approaches.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-152",
+    "sourceNumber": "152",
+    "question": "Will existing ACCA exam passes be lost when the qualification changes?",
+    "answer": "No. ACCA's transition approach is designed to give students credit for equivalent elements already completed. The exact credit depends on which exams and modules you have completed, so current students should use ACCA's official Transition Tool.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-153",
+    "sourceNumber": "153",
+    "question": "Should a current student delay exams until the redesigned ACCA Qualification begins?",
+    "answer": "ACCA advises students to keep progressing rather than delay unnecessarily. Completing current papers can provide transition credit and may reduce additional requirements after the change.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-154",
+    "sourceNumber": "154",
+    "question": "What awards will students receive at the redesigned ACCA levels?",
+    "answer": "ACCA plans a Diploma in Accounting and Business at Foundations, a Higher Diploma in Accounting and Business at Knowledge, and an Advanced Diploma in Accounting and Business at Expertise. Strategic Professional completion leads toward affiliate or member status depending on completion of the remaining membership requirements.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-155",
+    "sourceNumber": "155",
+    "question": "Will the future ACCA Qualification include more technology, AI and sustainability?",
+    "answer": "Yes. ACCA has explicitly stated that the redesign will place greater emphasis on sustainability, social impact, AI and technology, with these themes embedded across exams and employability modules.",
+    "category": "acca-2027",
+    "href": "/qualifications/updates/acca-qualification-2027",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-156",
+    "sourceNumber": "156",
+    "question": "Can ACCA students also earn a University of London degree?",
+    "answer": "Yes. ACCA and the University of London offer academic pathways including the BSc Professional Accountancy for eligible ACCA students, affiliates and members, allowing academic study to be combined with progress toward the professional qualification.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-157",
+    "sourceNumber": "157",
+    "question": "Is the University of London BSc Professional Accountancy the same as the old Oxford Brookes ACCA degree?",
+    "answer": "No. They are separate programmes with different universities, structures and eligibility rules. The Oxford Brookes BSc (Hons) in Applied Accounting reached its final submission deadline in 2026, while ACCA now has a BSc Professional Accountancy collaboration with the University of London.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-158",
+    "sourceNumber": "158",
+    "question": "Can ACCA affiliates or members study for a master's degree through an ACCA university partnership?",
+    "answer": "Yes. ACCA has a University of London MSc in Professional Accountancy pathway for eligible ACCA affiliates and members. Students should check the current programme eligibility, fees and intake dates before applying.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-159",
+    "sourceNumber": "159",
+    "question": "What is the difference between an ACCA student, affiliate and member?",
+    "answer": "An ACCA student is still progressing through qualification requirements. An affiliate has completed the required exam elements but has not yet completed all requirements for membership. A member has satisfied the membership requirements and has been formally admitted to ACCA membership.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-160",
+    "sourceNumber": "160",
+    "question": "Can I use the letters ACCA after my name as soon as I pass the exams?",
+    "answer": "No. The ACCA designatory letters are for members who have been formally admitted to membership. Passing the exams and becoming an affiliate is not the same as becoming an ACCA member.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-161",
+    "sourceNumber": "161",
+    "question": "What is an ACCA Approved Employer?",
+    "answer": "An ACCA Approved Employer is an organisation recognised by ACCA for meeting standards in areas such as trainee development or professional development. Depending on the approval stream and level, employees may receive specific benefits connected with PER or development processes.",
+    "category": "careers",
+    "href": "/qualifications/acca",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-162",
+    "sourceNumber": "162",
+    "question": "Has the CIA exam syllabus changed recently?",
+    "answer": "Yes. The IIA introduced a revised CIA syllabus beginning in 2025 to align the certification more closely with modern internal audit practice and the Global Internal Audit Standards. Candidates should check which syllabus version applies to the language and testing period they select.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-163",
+    "sourceNumber": "163",
+    "question": "What professional standards are the new CIA exams aligned with?",
+    "answer": "The revised CIA syllabus is aligned with The IIA's Global Internal Audit Standards and current global internal audit practice. This is intended to keep the certification relevant as governance, risk, technology and assurance practices evolve.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-164",
+    "sourceNumber": "164",
+    "question": "How many questions are in each CIA exam part?",
+    "answer": "CIA Part 1 has 125 multiple-choice questions. CIA Part 2 has 100 multiple-choice questions, and CIA Part 3 also has 100 multiple-choice questions.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-165",
+    "sourceNumber": "165",
+    "question": "How much time is allowed for each CIA exam part?",
+    "answer": "The standard time limit is 150 minutes for Part 1 and 120 minutes each for Parts 2 and 3.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-166",
+    "sourceNumber": "166",
+    "question": "Do I have to take CIA Parts 1, 2 and 3 in numerical order?",
+    "answer": "No. The IIA does not require candidates to take the three parts in numerical order. You can choose an order that fits your preparation, although many candidates prefer to begin with Part 1 because it establishes important internal audit foundations.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-167",
+    "sourceNumber": "167",
+    "question": "Are CIA exam questions published after the exam?",
+    "answer": "No. The CIA exam is non-disclosed, meaning current live exam questions and answers are not published or released. The IIA provides sample questions and separate practice resources instead.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-168",
+    "sourceNumber": "168",
+    "question": "Where can I find official CIA sample questions?",
+    "answer": "The IIA publishes official sample questions for CIA Parts 1, 2 and 3 on its certification website. It also offers practice-question products using retired exam questions with explanations for correct and incorrect responses.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-169",
+    "sourceNumber": "169",
+    "question": "Can I take the CIA exam online from home?",
+    "answer": "The IIA currently describes the CIA as using a test-centre-only delivery model. Candidates should schedule through the official certification system and authorised testing arrangements.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-170",
+    "sourceNumber": "170",
+    "question": "What is CCMS in the CIA certification process?",
+    "answer": "CCMS is The IIA's Certification Candidate Management System. Candidates use it for certification applications, exam registration and other certification-related processes.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-171",
+    "sourceNumber": "171",
+    "question": "Can I apply for CIA before I have completed all required work experience?",
+    "answer": "For several eligibility routes, candidates may apply and sit the exams before completing the full experience requirement. However, all required experience must be verified before the CIA designation is awarded, and the requirements depend on the candidate's education or pathway.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-172",
+    "sourceNumber": "172",
+    "question": "How much experience is normally required for a CIA candidate with a bachelor's degree?",
+    "answer": "Under The IIA's current traditional pathway, a candidate with a bachelor's degree or equivalent generally needs two years of internal audit experience or accepted equivalent experience before certification is awarded.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-173",
+    "sourceNumber": "173",
+    "question": "How much experience is normally required for a CIA candidate with a master's degree?",
+    "answer": "Under The IIA's current pathway, a candidate with a master's degree or equivalent generally needs one year of internal audit experience or accepted equivalent experience.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-174",
+    "sourceNumber": "174",
+    "question": "What experience can be treated as equivalent to internal audit experience for CIA eligibility?",
+    "answer": "The IIA recognises certain related experience as equivalent, including areas such as risk management, compliance, external audit, internal control, quality assurance and other audit or assessment disciplines, subject to the current certification rules.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-175",
+    "sourceNumber": "175",
+    "question": "What is the Internal Audit Practitioner (IAP) pathway?",
+    "answer": "The Internal Audit Practitioner designation is an entry-level internal audit credential connected with CIA Part 1. It is designed for students and early-career professionals and can also provide a pathway toward the full CIA under The IIA's current rules.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-176",
+    "sourceNumber": "176",
+    "question": "Can an ACCA member receive any CIA eligibility exemptions?",
+    "answer": "The IIA currently states that qualified ACCA members can receive waivers for the CIA supporting education and work-experience requirements. This applies to qualified ACCA members, not simply to ACCA students, and candidates still need to meet the applicable CIA examination and programme requirements.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-177",
+    "sourceNumber": "177",
+    "question": "What is the CIA Challenge Exam?",
+    "answer": "The CIA Challenge Exam is an accelerated one-part pathway available to certain experienced or already-qualified professionals, such as eligible CPA/CA holders, CISA holders and, under specified pathways, professionals with extensive internal audit or related experience. Eligibility must be confirmed through The IIA.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-178",
+    "sourceNumber": "178",
+    "question": "How is the CIA Challenge Exam different from the normal CIA pathway?",
+    "answer": "The traditional CIA pathway uses three exam parts. The Challenge Exam condenses the required assessment into one 150-question examination for candidates who meet specific professional eligibility criteria.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-179",
+    "sourceNumber": "179",
+    "question": "What is covered broadly in CIA Part 1 under the revised syllabus?",
+    "answer": "CIA Part 1 focuses on internal audit fundamentals, ethics and professionalism, governance, risk management and control, and fraud risks. It is designed to establish the core professional foundation for internal auditing.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-180",
+    "sourceNumber": "180",
+    "question": "What is covered broadly in CIA Part 2 under the revised syllabus?",
+    "answer": "CIA Part 2 focuses on the internal audit engagement, including engagement planning, gathering and evaluating information, and engagement supervision and communication. The emphasis is on applying internal audit methods during actual assurance and advisory work.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-181",
+    "sourceNumber": "181",
+    "question": "What is covered broadly in CIA Part 3 under the revised syllabus?",
+    "answer": "CIA Part 3 focuses on managing and operating the internal audit function, including planning, quality, reporting and monitoring activities. Candidates should use the current IIA syllabus for the exact domains and weightings that apply to their exam language and date.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-182",
+    "sourceNumber": "182",
+    "question": "Is the CIA exam available in languages other than English?",
+    "answer": "Yes. The IIA offers the CIA exam in multiple languages, including English and several other major languages. Availability and the applicable syllabus version can vary by language and date, so candidates should check the current language-offerings page before registering.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-183",
+    "sourceNumber": "183",
+    "question": "What is the passing score for the CIA exam?",
+    "answer": "The IIA reports CIA results on a scaled scoring system. A scaled score of 600 or higher, on a scale that extends to 750, is the standard passing score.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-184",
+    "sourceNumber": "184",
+    "question": "Does earning the CIA mean I never have to study again?",
+    "answer": "No. CIA certification holders must maintain their designation through continuing professional education and annual renewal requirements. Active practising CIA holders are currently required to complete and report the applicable CPE hours each year.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-185",
+    "sourceNumber": "185",
+    "question": "How many CPE hours does an active practising CIA normally need each year?",
+    "answer": "The IIA currently requires active practising CIA certification holders to complete 40 CPE hours annually, subject to the current certification renewal policy and any applicable ethics or reporting requirements.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-186",
+    "sourceNumber": "186",
+    "question": "What is the difference between CIA and CRMA?",
+    "answer": "CIA is the broad professional certification for internal auditors, covering internal audit fundamentals, engagements and the internal audit function. CRMA is a separate IIA certification focused specifically on risk management assurance. The CIA is not currently required as a prerequisite for CRMA.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  },
+  {
+    "id": "faq-187",
+    "sourceNumber": "187",
+    "question": "What is the role of The IIA Professional Certifications Board in CIA?",
+    "answer": "The Professional Certifications Board provides oversight for The IIA's certification programmes and approves matters such as exam content or format changes. This helps maintain the professional quality and relevance of the CIA certification.",
+    "category": "cia",
+    "href": "/qualifications/cia",
+    "linkLabel": "Explore related information"
+  }
+]
