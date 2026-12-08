@@ -1,0 +1,105 @@
+{
+  "artwork": {
+    "acca-2027-seminar": {
+      "src": "/assets/hero-updates/acca-2027-seminar.jpeg",
+      "alt": "Raad students and faculty at the ACCA 2027 seminar in Kabul",
+      "width": 1380,
+      "height": 776,
+      "artWidth": "100%"
+    },
+    "fia-pathway": {
+      "src": "/assets/hero-updates/fia-pathway.jpeg",
+      "alt": "FIA learning pathway: foundations, Levels 2–4 and progression to ACCA",
+      "width": 1379,
+      "height": 630,
+      "artWidth": "147%",
+      "topFill": "linear-gradient(90deg,#2148a3 0%,#7494e7 25%,#b1c1fc 50%,#cdd2fc 75%,#c2b9fa 100%)",
+      "bottomFill": "linear-gradient(90deg,#4e3fbe 0%,#8ba0f3 25%,#cbcffe 50%,#b0aef9 75%,#b9b7f8 100%)"
+    },
+    "acca-pathway": {
+      "src": "/assets/hero-updates/acca-pathway.jpeg",
+      "alt": "ACCA qualification pathway from Applied Knowledge to membership",
+      "width": 1378,
+      "height": 472,
+      "artWidth": "160%",
+      "topFill": "linear-gradient(90deg,#1d247e 0%,#475ebc 25%,#95a7f3 50%,#c5d0fd 75%,#b2c2fd 100%)",
+      "bottomFill": "linear-gradient(90deg,#3729a2 0%,#658de4 25%,#a8bdfc 50%,#afbffd 75%,#aab7fd 100%)"
+    },
+    "acca-applied-knowledge": {
+      "src": "/assets/hero-updates/acca-applied-knowledge.jpeg",
+      "alt": "ACCA Applied Knowledge: Business and Technology, Management Accounting and Financial Accounting",
+      "width": 1378,
+      "height": 610,
+      "artWidth": "176%",
+      "topFill": "linear-gradient(90deg,#2d3dae 0%,#4561cc 25%,#6a88e8 50%,#8fa9f6 75%,#93aaf8 100%)",
+      "bottomFill": "linear-gradient(90deg,#3320a0 0%,#2b37ad 25%,#324bbf 50%,#2e52c0 75%,#2f50c3 100%)"
+    },
+    "acca-applied-skills": {
+      "src": "/assets/hero-updates/acca-applied-skills.jpeg",
+      "alt": "The six Applied Skills papers in the ACCA qualification",
+      "width": 1378,
+      "height": 472,
+      "artWidth": "173%",
+      "topFill": "linear-gradient(90deg,#08389c 0%,#2840ae 25%,#5375d7 50%,#99abf7 75%,#b9c4fa 100%)",
+      "bottomFill": "linear-gradient(90deg,#311b99 0%,#2e42b2 25%,#3b60c8 50%,#4168cf 75%,#3161c3 100%)"
+    },
+    "acca-strategic-professional": {
+      "src": "/assets/hero-updates/acca-strategic-professional.jpeg",
+      "alt": "ACCA Strategic Professional: Essentials and Options papers",
+      "width": 1378,
+      "height": 472,
+      "artWidth": "172%",
+      "topFill": "linear-gradient(90deg,#182ba4 0%,#2b49c1 25%,#4e6ee5 50%,#7083f9 75%,#7a9bfa 100%)",
+      "bottomFill": "linear-gradient(90deg,#261893 0%,#1e359f 25%,#294cb4 50%,#2a3fa8 75%,#0a49aa 100%)"
+    },
+    "cia-pathway": {
+      "src": "/assets/hero-updates/cia-pathway.jpeg",
+      "alt": "CIA learning pathway through three exam parts to certification",
+      "width": 1381,
+      "height": 603,
+      "artWidth": "166%",
+      "topFill": "linear-gradient(90deg,#4d6cd8 0%,#9aacf6 25%,#bdc4fb 50%,#d6d4fc 75%,#c5b0fb 100%)",
+      "bottomFill": "linear-gradient(90deg,#5463e2 0%,#a5b1fb 25%,#a3a3fd 50%,#b0affb 75%,#aeb0fb 100%)"
+    },
+    "cia-part-1": {
+      "src": "/assets/hero-updates/cia-part-1.jpeg",
+      "alt": "CIA Part 1: Internal Audit Fundamentals",
+      "width": 1162,
+      "height": 581,
+      "artWidth": "170%",
+      "topFill": "linear-gradient(90deg,#072678 0%,#252e8b 25%,#8277df 50%,#af9df3 75%,#c1b1fa 100%)",
+      "bottomFill": "linear-gradient(90deg,#361a88 0%,#42309c 25%,#3d309a 50%,#362b93 75%,#3e319a 100%)"
+    },
+    "cia-part-2": {
+      "src": "/assets/hero-updates/cia-part-2.jpeg",
+      "alt": "CIA Part 2: Internal Audit Engagement",
+      "width": 1016,
+      "height": 508,
+      "artWidth": "153%",
+      "topFill": "linear-gradient(90deg,#072970 0%,#1f3187 25%,#8f8ce3 50%,#bab1f4 75%,#b4a4ef 100%)",
+      "bottomFill": "linear-gradient(90deg,#360d91 0%,#8062de 25%,#b9aefa 50%,#c4c7fc 75%,#bfc6fc 100%)"
+    },
+    "cia-part-3": {
+      "src": "/assets/hero-updates/cia-part-3.jpeg",
+      "alt": "CIA Part 3: Internal Audit Function",
+      "width": 1084,
+      "height": 542,
+      "artWidth": "174%",
+      "topFill": "linear-gradient(90deg,#10247a 0%,#242c8e 25%,#9187ea 50%,#bbaefd 75%,#a294eb 100%)",
+      "bottomFill": "linear-gradient(90deg,#4e25b1 0%,#7e6adb 25%,#b6aafc 50%,#bfbdfc 75%,#cdcbfd 100%)"
+    }
+  },
+  "routes": {
+    "/qualifications": "acca-2027-seminar",
+    "/events-reports": "acca-2027-seminar",
+    "/qualifications/fia": "fia-pathway",
+    "/qualifications/acca": "acca-pathway",
+    "/qualifications/acca/applied-knowledge": "acca-applied-knowledge",
+    "/qualifications/acca/applied-skills": "acca-applied-skills",
+    "/qualifications/acca/strategic-professional": "acca-strategic-professional",
+    "/qualifications/cia": "cia-pathway",
+    "/qualifications/cia/part-1": "cia-part-1",
+    "/qualifications/cia/part-2": "cia-part-2",
+    "/qualifications/cia/part-3": "cia-part-3"
+  }
+}
