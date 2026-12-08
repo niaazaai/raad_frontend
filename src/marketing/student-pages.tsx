@@ -1,0 +1,25 @@
+import {ResponsiveImage} from './responsive-image';
+import {HeroFrame} from './page-hero';
+import Link from './raad-link';
+import {ArrowRight,ArrowUpRight,Check,BookOpen} from 'lucide-react';
+import {students,studentPath,studentPhotoAlt,type Student} from './content/student-data';
+import {papers,paperPath} from './content/site';
+import {StudentDirectory} from './site-students';
+import {CTA} from './site-components';
+
+export function SuccessStoriesPage(){return <><HeroFrame className="student-directory-intro"><div className="container"><div className="page-hero-copy"><span className="eyebrow">SUCCESS STORY · Raad INSTITUTE</span><h1>Every milestone<br/><em>has a person behind it.</em></h1><p>Meet our learning community. Open a student’s story to explore the results and achievements shared with Raad.</p></div></div></HeroFrame><section className="section section-tight"><StudentDirectory/></section><CTA title="Write your own next chapter."/></>}
+
+export function StudentPage({student:s}:{student:Student}){
+  const photo=s.photos[0],next=students[(students.findIndex(x=>x.slug===s.slug)+1)%students.length];
+  return <><HeroFrame className="student-profile-hero"><div className="container student-profile-grid"><div className="student-profile-copy"><Link href="/success-stories" className="eyebrow">Raad STUDENT STORIES<ArrowUpRight size={15}/></Link><h1>{s.name||'A Raad student story.'}</h1><p>{s.achievements.length?'Celebrating progress in Foundations in Accountancy. Each result is a step forward in a professional learning journey.':'A member of our learning community, with a story still to share.'}</p>{!s.name&&<p className="student-review-note">This learner’s name is awaiting confirmation.</p>}<div className="student-profile-summary"><strong>{s.achievements.length||'—'}</strong><span>{s.achievements.length===1?'paper result shared':s.achievements.length?'paper results shared':'Results awaiting confirmation'}</span></div><a href="#achievements" className="button">Explore achievements<ArrowRight size={18}/></a></div><figure className="student-profile-photo"><ResponsiveImage src={photo.src} width={photo.width} height={photo.height} alt={studentPhotoAlt(s)} fetchPriority="high"/>{s.position&&<figcaption>{s.name||'The featured learner'} is pictured on the {s.position}.</figcaption>}</figure></div></HeroFrame>
+  <section className="section student-achievements" id="achievements"><div className="container student-achievement-layout"><div><span className="eyebrow">PROGRESS, ONE PAPER AT A TIME</span><h2>Achievements.</h2><p>The results currently shared for this student, brought together in one place.</p><Link href="/qualifications/fia" className="text-link">About the FIA pathway<ArrowUpRight size={18}/></Link></div><div className="achievement-timeline">{s.achievements.length?s.achievements.map(a=>{
+    const p=papers.find(p=>p.code===a.paperCode);
+    return <article className="achievement-record" key={a.paperCode}><span className="achievement-check"><Check size={20}/></span><div className="achievement-record-heading"><div><span className="eyebrow">{a.paperCode} · FOUNDATIONS IN ACCOUNTANCY</span><h3>{p?.name||a.paperCode}</h3></div><div className="achievement-score">{a.score!=null&&<strong>{a.score}%</strong>}<span>Pass</span></div></div><p>{p?.overview||'A foundation paper developing practical accounting knowledge.'}</p><div className="achievement-record-footer"><span>{a.evidence==='provisional'?'Provisional CBE result':'Supplied examination history'}</span><Link href={paperPath(a.paperCode)}>Explore this paper<ArrowUpRight size={16}/></Link></div></article>
+    }):<div className="achievement-pending"><BookOpen size={28}/><h3>More of this story is on its way.</h3><p>We’re waiting for a clear result record before adding paper names and marks.</p></div>}
+    <p className="achievement-source-note">Based on photographs supplied by Raad. Provisional results are subject to ACCA confirmation. Exam passes are milestones; they do not by themselves confer ACCA membership.</p>
+    <div className="achievement-next-note"><h3>A journey that keeps growing.</h3><p>{s.achievements.length?'These are the results available for this profile. Further achievements will appear here when they are shared.':'This profile is ready for the student’s confirmed achievements.'}</p></div>
+  </div></div></section>
+  {s.photos.length>1&&<section className="section student-gallery"><div className="container"><span className="eyebrow">MOMENTS AT Raad</span><h2>Another moment from the day.</h2>{s.photos.slice(1).map(p=><ResponsiveImage key={p.src} src={p.src} width={p.width} height={p.height} alt={`Another photograph of ${s.name} with the same exam result`} loading="lazy"/>)}</div></section>}
+  <section className="student-next"><div className="container"><div><span className="eyebrow">KEEP EXPLORING</span><h2>Another story. Another step forward.</h2></div><Link href={studentPath(next)} className="button secondary">{next.name||'Meet another learner'}<ArrowRight size={18}/></Link></div></section><CTA title="Your progress begins with a first step."/>
+  </>;
+}
