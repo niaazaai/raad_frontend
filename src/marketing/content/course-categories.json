@@ -1,0 +1,148 @@
+{
+  "hub": {
+    "heading": "Professional Development Courses in Kabul",
+    "hero": "Explore practical finance, accounting, technology and professional skills at Raad. Find a subject that fits your work, study or career goals.",
+    "overviewHeading": "Choose a skill that supports your next task",
+    "paragraphs": [
+      "Finance and accounting skills help turn everyday transactions into information that people can use. You may want to understand bookkeeping, interpret financial statements or prepare a realistic budget. You may already understand the principles and need a better way to organise records in Excel, follow a bookkeeping workflow in QuickBooks or communicate results through Power BI. Look under Finance for bookkeeping, analysis and budgeting, Technical Skills for spreadsheet and accounting software courses, and Technology for business intelligence.",
+      "Technical Skills concentrates on accurate methods, spreadsheets and reporting workflows. Technology covers business intelligence and the organisation of everyday digital work. AI subjects explore supervised assistance with drafting, research and accounting-related tasks, including the checks needed before using an output. These tools are most useful when you can explain a result, question an assumption and work effectively with other people.",
+      "Soft Skills offers subjects such as communication, leadership, teamwork and time management. Marketing connects audience understanding with purposeful content and measurement. Other Trainings brings together career readiness and professional report writing, helping you present relevant experience or organise evidence for a reader. Choose according to a task you need to perform, rather than a course title alone.",
+      "Raad offers Excel, QuickBooks and Power BI training. Ask about current classes in these subjects and contact the team for availability of the other catalogue topics. Use a category or the search box to narrow your choices, then read the course's learning areas, suggested starting knowledge and practical examples. Before making arrangements, discuss your goals with Raad and confirm the current curriculum, delivery options, schedules and fees. A catalogue listing does not mean that a class is currently scheduled."
+    ]
+  },
+  "finance": {
+    "heading": "Finance & Accounting Courses in Kabul",
+    "hero": "Understand financial records, interpret reports and explore the tools used to support planning and decisions.",
+    "overviewHeading": "From reliable records to informed decisions",
+    "paragraphs": [
+      "Finance work connects several different questions: what happened, what the records show and what may happen next. Bookkeeping provides the recording foundations. Financial statement analysis helps readers interpret performance and financial position, while budgeting and forecasting translate assumptions into plans. Accurate records, clear reporting and careful interpretation are useful together; a polished dashboard cannot correct incomplete underlying information.",
+      "Choose Bookkeeping & Accounting Fundamentals if you want to understand how a transaction becomes a ledger entry and how those entries feed into a trial balance. Financial Statement Analysis starts with the resulting reports and asks what they tell you about a business. Budgeting & Forecasting looks ahead: what you expect to earn or spend, where actual results differ, and how to revise a plan when assumptions change."
+    ],
+    "audience": "Accounting students may begin with the recording cycle or connect their studies to practical tools. Finance staff and bookkeepers may focus on reconciliations, reports and analysis. NGO teams can explore project expenditure and budgets, while business owners may be more interested in cash forecasts and understanding statements. Your starting point should depend on the records and decisions you work with, not simply your job title.",
+    "outcomes": [
+      "Trace financial information from source records to a useful report.",
+      "Compare actual results with plans and explain questions worth investigating.",
+      "Choose a tool according to the task and the quality of available data.",
+      "Separate supported observations from assumptions about future performance."
+    ],
+    "guidance": "Contact Raad about current availability. Explain whether you want to record transactions, interpret reports or build a budget, and confirm the curriculum and class arrangements before choosing a course.",
+    "cta": "Ask About Finance Training"
+  },
+  "soft-skills": {
+    "heading": "Soft Skills Training in Kabul",
+    "hero": "Build clearer communication, thoughtful working relationships and a more organised approach to everyday responsibilities.",
+    "overviewHeading": "Work with people, purpose and clarity",
+    "paragraphs": [
+      "A technically correct answer is more useful when other people can understand and act on it. Soft skills connect knowledge with everyday behaviour: explaining a request, listening to a concern, agreeing responsibilities or presenting a finding. For students and professionals in Kabul, these situations arise in group study, administration, finance teams and many other workplaces. Development begins with recognising the specific interaction you want to handle better.",
+      "The eight subjects in this category address different parts of that challenge. Effective Communication focuses on messages and listening; Presentation Skills considers a prepared explanation to an audience. Leadership Essentials and Teamwork & Collaboration explore how shared work is organised. Time Management and Problem Solving support practical planning and decisions. Emotional Intelligence concerns self-awareness and respectful responses, while Personal Branding helps you explain strengths honestly. Together, these options make professional development more concrete than a general promise of confidence."
+    ],
+    "audience": "Students can connect these subjects to group assignments and explaining their work. Early-career professionals may need clearer emails, better handovers or realistic weekly plans. Team leaders may want to set expectations and give constructive feedback. You do not need a supervisory role to benefit from collaboration; choose the course that matches the situation you encounter most often.",
+    "outcomes": [
+      "Express a request with a clear purpose and next action.",
+      "Agree responsibilities and review progress without leaving ownership unclear.",
+      "Prepare a focused explanation of findings for a particular audience.",
+      "Respond to feedback and disagreement with specific, respectful language."
+    ],
+    "guidance": "Read the individual pages to distinguish related subjects before enquiring. Describe a routine communication or planning difficulty to Raad, using an example that protects other people's privacy. Course availability and current learning arrangements require confirmation; the catalogue does not indicate a scheduled intake or guarantee a particular personal outcome.",
+    "cta": "Ask About Soft Skills Training"
+  },
+  "technical-skills": {
+    "heading": "Technical Skills Training for Accounting and Business",
+    "hero": "Apply accounting methods and software to organised records, reviewable spreadsheets and useful business reports.",
+    "overviewHeading": "Make your working process easier to check",
+    "paragraphs": [
+      "Technical competence includes more than knowing which button to press. A useful accounting workflow leaves a clear connection between the source record, the calculation and the final output. This category concentrates on practical accounting and spreadsheet work: organising information consistently, applying a method correctly and checking whether the result makes sense. It is intended to help visitors distinguish the tools they need from the financial questions those tools support.",
+      "Excel for Data Analysis covers organised data, formulas and summaries. QuickBooks Fundamentals follows the movement of everyday business transactions into accounting reports. Financial Modelling Essentials concerns linked assumptions and forecasts, while NGO Financial Reporting focuses on project expenditure, budgets and supporting records. If your main aim is understanding statements or planning budgets rather than selecting a tool, the wider Finance category offers useful starting points."
+    ],
+    "audience": "Accounting learners, bookkeepers, finance assistants and NGO staff often prepare work that another person must review. The relevant starting knowledge varies: spreadsheet familiarity may help with modelling, while understanding basic transaction types can help with bookkeeping software. These are suggested preparation points, not published admission requirements. Tell Raad what you currently prepare and where mistakes or delays arise.",
+    "outcomes": [
+      "Organise source information so totals and classifications can be reviewed.",
+      "Distinguish transaction recording from analysis and forward-looking planning.",
+      "Explain how a spreadsheet or report connects to supporting records.",
+      "Recognise when a result needs checking before it is shared."
+    ],
+    "guidance": "Raad offers Excel and QuickBooks training; ask about current classes and the software used. Contact the team for availability of modelling and NGO reporting. For any course, confirm the curriculum and learning arrangements before committing. The emphasis here is on dependable processes and clear outputs rather than a broad IT or engineering curriculum.",
+    "cta": "Ask About Technical Skills Training"
+  },
+  "technology": {
+    "heading": "Technology Courses for the Workplace",
+    "hero": "Turn organised information into readable reports and improve the way everyday digital work is coordinated.",
+    "overviewHeading": "Use digital tools with a clear working purpose",
+    "paragraphs": [
+      "Technology is useful when it supports a well-defined task. A reporting team may need to combine data into a dashboard that answers management questions. An administrator may need a reliable way to name files, track changes and share documents. Both require organised information, but they call for different learning priorities. This category brings business intelligence and everyday digital working together without implying a software-development curriculum.",
+      "Power BI Foundations introduces the preparation and relationships behind a readable report, along with basic measures, charts and filters. Digital Productivity considers documents, shared work and repeatable office processes. Spreadsheet preparation often connects the two: a consistently structured Excel table is easier to review, hand over and use as reporting input. Visitors exploring technology courses in Kabul can compare these options according to the information they handle and the outputs their colleagues need."
+    ],
+    "audience": "Administrators, students and office teams may want to reduce confusion over documents and responsibilities. Professionals beginning business intelligence may be more interested in models and dashboards. Finance and reporting staff can consider how Power BI presents financial trends, while recognising that software output still depends on sound source data and interpretation. Discuss your existing tools and experience with Raad.",
+    "outcomes": [
+      "Organise information so a colleague can understand its structure and version.",
+      "Explain the purpose of a basic dashboard and its main filters.",
+      "Identify preparation steps before using a spreadsheet as reporting input.",
+      "Make a routine document process easier to follow and repeat."
+    ],
+    "guidance": "Raad offers Power BI training; ask about current classes, product requirements and learning arrangements. Digital Productivity availability should be confirmed separately. Check the current curriculum and any software access needed before making plans. The aim is to choose a useful workplace skill, rather than assume that every digital task requires a new application.",
+    "cta": "Ask About Technology Training"
+  },
+  "ai": {
+    "heading": "AI Training for Professionals in Afghanistan",
+    "hero": "Explore practical AI assistance while keeping judgement, source checking and confidentiality in human hands.",
+    "overviewHeading": "Understand the task before choosing AI assistance",
+    "paragraphs": [
+      "Generative AI can produce a fluent draft without establishing that its claims are correct. Useful professional work therefore begins with a clear task, appropriate source material and a plan for reviewing the result. This category introduces supervised applications rather than model engineering. For professionals considering AI courses in Afghanistan, the central question is when assistance is appropriate and how to retain responsibility for the final work.",
+      "AI for Professionals considers instructions, drafting, summarising and research support across everyday work. AI for Accounting Workflows applies similar principles to explanations, documentation and reviewing accounting-related suggestions. Both subjects place checking and confidentiality alongside practical use. A generated narrative about financial movements must be reconciled with source records; a suggested process must fit the organisation's actual controls. Neither subject implies autonomous accounting, a vendor certification or a guaranteed reduction in working time."
+    ],
+    "audience": "Students, administrators and other professionals may start with general drafting tasks using public or non-confidential material. Accounting learners and finance teams should also understand the transaction or report being discussed before assessing an AI suggestion. Familiarity with a task helps you notice omissions and misleading explanations. No technical development background is stated as a course admission requirement.",
+    "outcomes": [
+      "Write an instruction with a clear purpose, context and expected output.",
+      "Compare a generated draft with its source and identify unsupported claims.",
+      "Recognise when sensitive information should stay outside an AI tool.",
+      "Keep review and approval with the person responsible for the work."
+    ],
+    "guidance": "Contact Raad for availability of both AI subjects and confirm the current curriculum. Ask which tools, if any, are used and what access is needed. Use synthetic or anonymised examples when discussing work. Organisation-specific approval and information-handling rules remain relevant even when a tool is widely available to the public.",
+    "cta": "Ask About AI Training"
+  },
+  "marketing": {
+    "heading": "Marketing Courses in Kabul",
+    "hero": "Understand your audience, plan purposeful communication and evaluate results against a clear objective.",
+    "overviewHeading": "Plan communication around real audience needs",
+    "paragraphs": [
+      "A marketing activity needs more than a publication date and an attractive message. It should address a defined audience, answer a relevant need and have a purpose that can be evaluated. The subjects in this category introduce the connection between understanding people, choosing channels and organising useful communication. They are relevant to small teams that need a practical starting point before considering more specialised marketing work.",
+      "Digital Marketing Foundations considers audiences, positioning, campaign objectives, channel selection and meaningful measures. Content Planning turns those decisions into themes, briefs, review stages and a publication calendar. For visitors comparing digital marketing courses in Kabul, the distinction is useful: one subject develops the reasoning behind a campaign, while the other helps organise its messages over time. Social media is one possible channel, alongside other appropriate ways to reach an audience. Neither course description promises sales, followers or search rankings."
+    ],
+    "audience": "Early-career marketers, communications staff, entrepreneurs and small-business teams may need to explain an offer with limited resources. A clear example of your audience and objective can help identify a suitable subject. You need not assume an advanced advertising background; equally, this catalogue does not establish specialist platform training, professional certification or access to paid advertising services.",
+    "outcomes": [
+      "Describe an audience and a useful objective for a simple campaign.",
+      "Choose a channel because it fits the message and the intended reader.",
+      "Organise a content calendar with ownership and review points.",
+      "Use feedback and relevant measures to improve the next plan."
+    ],
+    "guidance": "Contact Raad to confirm course availability and current coverage. Bring a non-confidential example of the communication you want to improve, such as explaining a service or answering common customer questions. Discuss whether audience strategy or content organisation is your immediate priority, and confirm the learning arrangements before planning attendance.",
+    "cta": "Ask About Marketing Training"
+  },
+  "other-trainings": {
+    "heading": "Career Readiness and Professional Writing Courses",
+    "hero": "Prepare to explain your experience and communicate workplace findings with structure, evidence and a clear purpose.",
+    "overviewHeading": "Present your experience and your findings clearly",
+    "paragraphs": [
+      "Other Trainings contains two focused subjects: Career Readiness and Professional Report Writing. Both concern how you select and explain relevant information, but they serve different readers. A job application needs evidence of your suitability for a role. A workplace report needs findings that help someone understand an issue or make a decision. Clear structure and honest claims matter in both situations.",
+      "Career Readiness connects a focused CV, interview preparation and realistic professional-development goals. Professional Report Writing considers purpose, evidence, concise findings and recommendations. Together, these options support practical professional development in Afghanistan without suggesting recruitment services or sector-specific compliance qualifications. Personal Branding and Effective Communication offer related ways to strengthen a professional introduction or a message to colleagues. Choose according to the document or conversation you need to prepare, rather than treating employability as a single skill."
+    ],
+    "audience": "Students and job seekers may want to identify transferable skills and explain actual experience. Administrators, NGO staff and other professionals may need to organise records into a readable report. Someone moving into a new role may need both. Suggested preparation includes a clear goal and an example of your current work, with personal or organisational details removed where appropriate.",
+    "outcomes": [
+      "Support a professional introduction with truthful examples of your experience.",
+      "Select relevant information for a CV or a workplace report.",
+      "Distinguish a documented finding from an interpretation or recommendation.",
+      "Identify a realistic next learning priority after reviewing your current work."
+    ],
+    "guidance": "Ask Raad about availability and the current curriculum for each subject. Career preparation does not guarantee interviews or employment, and general report writing does not establish legal, audit or donor compliance. Discuss the type of application or report you need to prepare so the team can help you assess fit and current learning arrangements.",
+    "cta": "Ask About Career and Writing Courses"
+  },
+  "languages": {
+    "heading": "Language Courses at Raad",
+    "hero": "Ask about language study for work, professional exams or everyday communication.",
+    "overviewHeading": "What would you like to do in another language?",
+    "paragraphs": [
+      "You might want to follow an ACCA lecture more easily, write clearer emails or feel more comfortable speaking at work. Tell us which language you want to study, your current level and one situation you would like to handle with more confidence."
+    ],
+    "cta": "Ask About Language Courses"
+  }
+}
