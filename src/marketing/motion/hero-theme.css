@@ -1,0 +1,110 @@
+/* Photography stays untouched. Separate transparent layers let the theme crossfade. */
+html .cinema-hero {background:#064f9c}
+html .cinema-hero .cinema-images:after {
+  background:linear-gradient(100deg,rgba(6,79,156,.96) 0%,rgba(6,79,156,.88) 27%,rgba(6,79,156,.62) 51%,rgba(6,79,156,.16) 78%,rgba(6,79,156,.04) 100%);
+}
+html .cinema-hero .cinema-images:before {
+  display:block;content:'';position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(100deg,rgba(5,23,53,.82),rgba(5,28,65,.76) 30%,rgba(14,22,61,.44) 62%,rgba(6,30,61,.1));
+  opacity:0;transition:opacity var(--motion-theme) var(--ease-cinematic);
+}
+html[data-appearance=dark] .cinema-hero .cinema-images:before {opacity:1}
+html[data-appearance=fusion] .cinema-hero .cinema-images:before {opacity:.08}
+html[data-appearance=motion] .cinema-hero .cinema-images:before {opacity:.12}
+html .cinema-hero .hero-atmosphere {
+  inset:-4%;z-index:1;opacity:.24;mask-image:none;mix-blend-mode:screen;
+  background:radial-gradient(ellipse at 70% 18%,#b9dcff50,transparent 62%),radial-gradient(ellipse at 90% 95%,#49009218,transparent 55%);
+  animation:raad-hero-atmosphere 32s ease-in-out infinite alternate;
+  transition:opacity var(--motion-theme) ease;
+}
+html[data-appearance=dark] .cinema-hero .hero-atmosphere {opacity:.13}
+html .cinema-hero .hero-depth {display:none}
+html .cinema-hero .cinema-slide img {filter:none;background:#064f9c}
+html .cinema-hero .cinema-copy :is(.eyebrow,p,.hero-secondary-link) {color:#f2f7ff}
+
+/* The same treatment carries into the existing internal photographic heroes. */
+html[data-appearance] .page-hero-shade {
+  background:linear-gradient(100deg,#064f9cf5 0%,#064f9ce3 30%,#064f9caa 58%,#064f9c25 100%);
+}
+html .page-hero-shade:after {
+  content:'';position:absolute;inset:0;opacity:0;
+  background:linear-gradient(100deg,#051735d6,#071d40b8 35%,#17113c60 70%,#061e3d20);
+  transition:opacity var(--motion-theme) var(--ease-cinematic);
+}
+html[data-appearance=dark] .page-hero-shade:after {opacity:1}
+html[data-appearance=fusion] .page-hero-shade:after {opacity:.08}
+html[data-appearance=motion] .page-hero-shade:after {opacity:.12}
+@media(max-width:760px) {
+  html .cinema-hero .cinema-images:after {background:linear-gradient(0deg,#064f9cf7 0%,#064f9ce8 38%,#064f9ca1 66%,#064f9c24 100%)}
+  html .cinema-hero .cinema-images:before {background:linear-gradient(0deg,#051735d9 0%,#051735bf 40%,#071d406b 70%,#061e3d20 100%)}
+  html[data-appearance] .page-hero-shade {background:linear-gradient(100deg,#064f9cf5,#064f9cd6 65%,#064f9cb8)}
+}
+@media(prefers-reduced-motion:reduce) {
+  html .cinema-hero .hero-atmosphere {animation:none}
+  html .cinema-hero .cinema-images:before,html .page-hero-shade:after {transition:none}
+}
+
+/* Dynamic alone carries both logo colours. Light, Dark and Signature retain
+   their existing photographic treatment. The lights sit behind all copy. */
+.hero-brand-lights {display:none;position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+html[data-appearance=motion] .hero-brand-lights {display:block}
+html[data-appearance=motion] .cinema-hero>.hero-brand-lights {
+  z-index:2;
+  /* A stationary feather keeps drifting colour on the copy side of the hero. */
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 25%,#000000b8 36%,#00000040 46%,transparent 56%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 25%,#000000b8 36%,#00000040 46%,transparent 56%);
+}
+html[data-appearance=motion] .cinema-hero .cinema-images:after {
+  background:linear-gradient(90deg,#064f9cf0 0%,#173689e8 22%,#30217ba8 34%,#1c284a59 44%,#1c284a1a 54%,#1c284a00 66%);
+}
+html[data-appearance=motion] .cinema-hero .cinema-images:before,
+html[data-appearance=motion] .page-hero-shade:after {opacity:0}
+html[data-appearance=motion] .cinema-hero .hero-atmosphere {opacity:0;animation:none}
+html[data-appearance=motion] .page-hero-shade {
+  background:linear-gradient(108deg,#064f9cf5 0%,#064f9ce8 26%,#490092b8 58%,#49009248 84%,#064f9c24 100%);
+}
+.hero-brand-light {position:absolute;inset:-25%;pointer-events:none;mix-blend-mode:screen;transform-origin:center;opacity:.8}
+.hero-brand-light-blue {
+  background:radial-gradient(ellipse at 22% 36%,#064f9ce6 0%,#064f9c80 24%,#064f9c00 58%);
+  animation:raad-brand-blue-drift 18s ease-in-out infinite alternate;
+}
+.hero-brand-light-purple {
+  background:radial-gradient(ellipse at 72% 62%,#490092ed 0%,#49009285 26%,#49009200 60%);
+  animation:raad-brand-purple-drift 23s ease-in-out infinite alternate;
+}
+html[data-appearance=motion] .cinema-hero .hero-brand-light-blue {
+  background:radial-gradient(ellipse at 23% 35%,#064f9ce6 0%,#064f9c80 24%,#064f9c00 58%);
+}
+html[data-appearance=motion] .cinema-hero .hero-brand-light-purple {
+  background:radial-gradient(ellipse at 28% 67%,#490092ed 0%,#49009285 26%,#49009200 60%);
+}
+@keyframes raad-brand-blue-drift {
+  from{transform:translate3d(-5%,3%,0) scale(1)}
+  to{transform:translate3d(8%,-5%,0) scale(1.1)}
+}
+@keyframes raad-brand-purple-drift {
+  from{transform:translate3d(5%,-4%,0) scale(1.06)}
+  to{transform:translate3d(-7%,5%,0) scale(.98)}
+}
+html[data-appearance=motion] .rotating-hero .hero-brand-light {opacity:.65}
+:is(.cinema-hero,.rotating-hero)[data-running=false] .hero-brand-light {animation-play-state:paused}
+html[data-page-visible=false] .hero-brand-light {animation-play-state:paused}
+html[data-motion=lite] .hero-brand-light {animation:none}
+@media(max-width:760px) {
+  html[data-appearance=motion] .cinema-hero .cinema-images:after {
+    background:linear-gradient(0deg,#173689fa 0%,#064f9ce8 28%,#30217bb3 45%,#1c284a38 62%,#1c284a00 78%);
+  }
+  html[data-appearance=motion] .page-hero-shade {
+    background:linear-gradient(108deg,#064f9cf5,#064f9ce0 34%,#490092cc 72%,#49009299);
+  }
+  html[data-appearance=motion] .cinema-hero>.hero-brand-lights {
+    -webkit-mask-image:linear-gradient(0deg,#000 0%,#000 32%,#000000a6 48%,#00000038 62%,transparent 76%);
+    mask-image:linear-gradient(0deg,#000 0%,#000 32%,#000000a6 48%,#00000038 62%,transparent 76%);
+  }
+  html[data-appearance=motion] .cinema-hero .hero-brand-light-blue {background:radial-gradient(ellipse at 35% 80%,#064f9ce6 0%,#064f9c80 24%,#064f9c00 58%)}
+  html[data-appearance=motion] .cinema-hero .hero-brand-light-purple {background:radial-gradient(ellipse at 57% 84%,#490092ed 0%,#49009285 26%,#49009200 60%)}
+  .hero-brand-light {opacity:.65;animation-duration:26s}
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-brand-light {animation:none!important;transform:none!important}
+}
