@@ -1,0 +1,444 @@
+[
+  {
+    "slug": "khaleqdad-mohammadi",
+    "name": "Khaleqdad Mohammadi",
+    "label": "Khaleqdad Mohammadi",
+    "photos": [
+      {
+        "src": "/assets/v2/khaleqdad-mohammadi-result.jpg",
+        "width": 1443,
+        "height": 2048,
+        "sourceImage": 5
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FBT",
+        "score": 73,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 5
+      }
+    ]
+  },
+  {
+    "slug": "hassibullah-farsaam",
+    "name": "Hassibullah Farsaam",
+    "label": "Hassibullah Farsaam",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-10.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 20
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FFA",
+        "score": 92,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 20
+      }
+    ]
+  },
+  {
+    "slug": "mohammad-yahya-safa",
+    "name": "Mohammad Yahya Safa",
+    "label": "Mohammad Yahya Safa",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-16.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 26
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 86,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 26
+      }
+    ]
+  },
+  {
+    "slug": "saqib-rahmani",
+    "name": "Saqib Rahmani",
+    "label": "Saqib Rahmani",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-09.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 19
+      }
+    ],
+    "position": "right",
+    "achievements": [
+      {
+        "paperCode": "MA1",
+        "score": 84,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 19
+      }
+    ]
+  },
+  {
+    "slug": "mohammad-fayaz-habibi",
+    "name": "Mohammad Fayaz Habibi",
+    "label": "Mohammad Fayaz Habibi",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-03.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 13
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 77,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 13
+      }
+    ]
+  },
+  {
+    "slug": "abubaker-shamsi",
+    "name": "Abubaker Shamsi",
+    "label": "Abubaker Shamsi",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-12.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 22
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 78,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 22
+      }
+    ]
+  },
+  {
+    "slug": "mustafa-yaqoub",
+    "name": "Mustafa Yaqoub",
+    "label": "Mustafa Yaqoub",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-18.jpeg",
+        "width": 1280,
+        "height": 960,
+        "sourceImage": 28
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 76,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 28
+      }
+    ]
+  },
+  {
+    "slug": "islamudin-mohammadi",
+    "name": "Islamudin Mohammadi",
+    "label": "Islamudin Mohammadi",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-13.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 23
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 76,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 23
+      }
+    ]
+  },
+  {
+    "slug": "rezwan-allah-naseri",
+    "name": "Rezwan Allah Naseri",
+    "label": "Rezwan Allah Naseri",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-15.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 25
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 70,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 25
+      }
+    ]
+  },
+  {
+    "slug": "abdul-bari-naseri",
+    "name": "Abdul Bari Naseri",
+    "label": "Abdul Bari Naseri",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-01.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 11
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 60,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 11
+      }
+    ]
+  },
+  {
+    "slug": "aryan-mayar",
+    "name": "Aryan Mayar",
+    "label": "Aryan Mayar",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-05.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 15
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 66,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 15
+      }
+    ]
+  },
+  {
+    "slug": "mustafa-wardak",
+    "name": "Mustafa Wardak",
+    "label": "Mustafa Wardak",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-11.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 21
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": 64,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 21
+      }
+    ]
+  },
+  {
+    "slug": "mohammad-heshame-rahimee",
+    "name": "Mohammad Heshame Rahimee",
+    "label": "Mohammad Heshame Rahimee",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-02.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 12
+      },
+      {
+        "src": "/assets/v3/student-achievement-08.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 18
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 12
+      }
+    ]
+  },
+  {
+    "slug": "wali-mohammad-fateh",
+    "name": "Wali Mohammad Fateh",
+    "label": "Wali Mohammad Fateh",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-17.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 27
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 27
+      }
+    ]
+  },
+  {
+    "slug": "student-14",
+    "name": null,
+    "label": "Raad learner · 14",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-14.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 24
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "provisional",
+        "sourceImage": 24
+      }
+    ]
+  },
+  {
+    "slug": "student-04",
+    "name": null,
+    "label": "Raad learner · 04",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-04.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 14
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "exam-history",
+        "sourceImage": 14
+      }
+    ]
+  },
+  {
+    "slug": "student-06",
+    "name": null,
+    "label": "Raad learner · 06",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-06.jpeg",
+        "width": 1432,
+        "height": 1075,
+        "sourceImage": 16
+      }
+    ],
+    "position": null,
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "exam-history",
+        "sourceImage": 16
+      }
+    ]
+  },
+  {
+    "slug": "student-09-left",
+    "name": null,
+    "label": "Raad learner · 09",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-09.jpeg",
+        "width": 1431,
+        "height": 1073,
+        "sourceImage": 19
+      }
+    ],
+    "position": "left",
+    "achievements": [
+      {
+        "paperCode": "FA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "exam-history",
+        "sourceImage": 19
+      },
+      {
+        "paperCode": "MA1",
+        "score": null,
+        "status": "Pass",
+        "evidence": "exam-history",
+        "sourceImage": 19
+      }
+    ]
+  },
+  {
+    "slug": "student-07",
+    "name": null,
+    "label": "Raad learner · 07",
+    "photos": [
+      {
+        "src": "/assets/v3/student-achievement-07.jpeg",
+        "width": 1430,
+        "height": 1073,
+        "sourceImage": 17
+      }
+    ],
+    "position": null,
+    "achievements": []
+  }
+]
