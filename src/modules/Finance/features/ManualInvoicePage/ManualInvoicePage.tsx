@@ -117,6 +117,7 @@ const ManualInvoicePage = () => {
     "finance.service_income.create",
   ]);
   const canDeleteService = hasPermission("finance.service_names.delete");
+  const canBackdate = hasPermission("finance.backdate");
 
   const [studentId, setStudentId] = useState<number | null>(null);
   const [selectedStudentLabel, setSelectedStudentLabel] = useState("");
@@ -189,9 +190,17 @@ const ManualInvoicePage = () => {
   const serviceOptions = useMemo(() => {
     const hidden = new Set(hiddenServices.map((name) => name.toLowerCase()));
     const allowed = new Set(PRESET_SERVICE_NAMES.map((name) => name.toLowerCase()));
+    allowed.add("online payment changes");
+    const seen = new Set<string>();
     const fromSaved = savedServiceNames
       .map((option) => (option.label || option.value).trim())
-      .filter((name) => allowed.has(name.toLowerCase()));
+      .map((name) => (name.toLowerCase() === "online payment changes" ? "Online Payment Charges" : name))
+      .filter((name) => {
+        const key = name.toLowerCase();
+        if (!allowed.has(key) || seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
     const base = serviceNamesQuery.isSuccess ? fromSaved : [...PRESET_SERVICE_NAMES];
     return base.filter((name) => name !== "" && !hidden.has(name.toLowerCase()));
   }, [hiddenServices, savedServiceNames, serviceNamesQuery.isSuccess]);
@@ -208,9 +217,11 @@ const ManualInvoicePage = () => {
       setSelectedStudentLabel(match?.label ?? "");
       const student = availableStudents.find((row) => String(row.id) === value);
       if (student) {
+        const nextName = `${student.first_name ?? ""} ${student.last_name ?? ""}`.trim();
         const nextNationalId = keepNationalIdChars(String(student.national_id ?? ""));
         const nextPhone = keepPhoneChars(String(student.phone_number ?? ""));
         const nextEmail = String(student.email ?? "").trim();
+        setCustomerName((current) => (current.trim() ? current : nextName));
         setNationalId((current) => (current.trim() ? current : nextNationalId));
         setPhone((current) => (current.trim() ? current : nextPhone));
         setEmail((current) => (current.trim() ? current : nextEmail));
@@ -269,7 +280,9 @@ const ManualInvoicePage = () => {
 
   const handleSubmit = async () => {
     const parsedAmount = Number(amount);
-    if (!Number.isFinite(parsedAmount) || parsedAmount <= 0) {
+    const isServiceInvoice = resolvedServiceName.trim() !== "";
+    const amountIsZero = !Number.isFinite(parsedAmount) || Math.round(parsedAmount * 100) === 0;
+    if (amountIsZero || (!isServiceInvoice && parsedAmount < 0.01)) {
       toast.error(t("finance.manualInvoice.amountRequired"));
       return;
     }
@@ -522,7 +535,7 @@ const ManualInvoicePage = () => {
                   <Input
                     id="manual-amount"
                     type="number"
-                    min={0.01}
+                    min={resolvedServiceName.trim() ? undefined : 0.01}
                     step="0.01"
                     value={amount}
                     onChange={(e) => setAmount(e.target.value)}
@@ -573,6 +586,7 @@ const ManualInvoicePage = () => {
                     id="manual-date"
                     value={transactionDate}
                     onChange={setTransactionDate}
+                    min={canBackdate ? undefined : todayIsoDate()}
                     placeholder={t("finance.manualInvoice.date")}
                     className="w-full"
                   />

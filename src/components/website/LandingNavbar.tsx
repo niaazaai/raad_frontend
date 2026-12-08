@@ -102,11 +102,18 @@ const LandingNavbar = ({ loginHref = "/login", className }: LandingNavbarProps) 
             {isLoading ? (
               <span className="inline-block h-8 w-24 rounded-full bg-primary/15" aria-hidden />
             ) : (
-              <Button asChild size="sm" className="rounded-full px-4 font-semibold shadow-sm">
-                <a href={isAuthenticated ? accountHref : loginHref}>
-                  {isAuthenticated ? t("nav.dashboard") : t("nav.signIn")}
-                </a>
-              </Button>
+              <>
+                {isAuthenticated ? null : (
+                  <Button asChild size="sm" variant="outline" className="hidden rounded-full px-4 font-semibold lg:inline-flex">
+                    <a href="/register">{t("nav.signUp")}</a>
+                  </Button>
+                )}
+                <Button asChild size="sm" className="rounded-full px-4 font-semibold shadow-sm">
+                  <a href={isAuthenticated ? accountHref : loginHref}>
+                    {isAuthenticated ? t("nav.dashboard") : t("nav.signIn")}
+                  </a>
+                </Button>
+              </>
             )}
             <button
               type="button"
@@ -150,11 +157,20 @@ const LandingNavbar = ({ loginHref = "/login", className }: LandingNavbarProps) 
             )}
           >
             {isLoading ? null : (
-              <Button asChild className="w-full rounded-full py-3 font-semibold">
-                <a href={isAuthenticated ? accountHref : loginHref} onClick={() => setMenuOpen(false)}>
-                  {isAuthenticated ? t("nav.dashboard") : t("nav.signIn")}
-                </a>
-              </Button>
+              <div className="flex flex-col gap-3">
+                {isAuthenticated ? null : (
+                  <Button asChild variant="outline" className="w-full rounded-full py-3 font-semibold">
+                    <a href="/register" onClick={() => setMenuOpen(false)}>
+                      {t("nav.signUp")}
+                    </a>
+                  </Button>
+                )}
+                <Button asChild className="w-full rounded-full py-3 font-semibold">
+                  <a href={isAuthenticated ? accountHref : loginHref} onClick={() => setMenuOpen(false)}>
+                    {isAuthenticated ? t("nav.dashboard") : t("nav.signIn")}
+                  </a>
+                </Button>
+              </div>
             )}
           </div>
         </nav>

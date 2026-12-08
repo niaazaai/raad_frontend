@@ -108,6 +108,8 @@ interface DatePickerProps extends BasePickerProps {
   /** `YYYY-MM-DD` */
   value?: string;
   onChange: (value: string) => void;
+  /** Dates before this `YYYY-MM-DD` cannot be chosen. */
+  min?: string;
 }
 
 const DatePicker = ({
@@ -119,6 +121,7 @@ const DatePicker = ({
   className,
   disabled,
   id,
+  min,
 }: DatePickerProps) => {
   const [open, setOpen] = React.useState(false);
   const dir = useCalendarDir();
@@ -146,6 +149,7 @@ const DatePicker = ({
           endMonth={new Date(new Date().getFullYear() + 5, 11)}
           defaultMonth={selected}
           selected={selected}
+          disabled={min ? { before: parseIsoDate(min) ?? undefined } : undefined}
           onSelect={(next) => {
             if (!next) return;
             onChange(localIsoDate(next));

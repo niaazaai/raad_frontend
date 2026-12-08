@@ -1,6 +1,6 @@
 import { useState, useCallback, useEffect, useMemo } from "react";
 import { useSearchParams } from "react-router-dom";
-import { Plus, Pencil as EditPencil, Shield, Ban as Prohibition, CircleCheck as CheckCircle, Mail, Trash2 as Trash } from "lucide-react";
+import { Plus, Pencil as EditPencil, Shield, Ban as Prohibition, CircleCheck as CheckCircle, Mail, Trash2 as Trash, GraduationCap } from "lucide-react";
 import { useUsers, useUpdateUserMutation, useDeleteUserMutation } from "../../hooks";
 import {
   UserManagement,
@@ -10,6 +10,7 @@ import {
 } from "../../data/models";
 import { UserFormDrawer } from "../UserForm/UserFormDrawer";
 import { UserRoleDrawer } from "../UserForm/UserRoleDrawer";
+import GrantCourseDrawer from "./GrantCourseDrawer";
 import { Button, DataTable, useConfirmDialog } from "@/components/ui";
 import { Can } from "@/features/auth";
 import { useConfirmPresets } from "@/i18n/useConfirmPresets";
@@ -69,6 +70,7 @@ const UserList = () => {
   const [roleDrawerOpen, setRoleDrawerOpen] = useState(false);
   const [editingUser, setEditingUser] = useState<UserManagement | null>(null);
   const [roleUser, setRoleUser] = useState<UserManagement | null>(null);
+  const [grantUser, setGrantUser] = useState<UserManagement | null>(null);
 
   const { confirm } = useConfirmDialog();
   const { mutate: updateUser } = useUpdateUserMutation();
@@ -241,6 +243,14 @@ const UserList = () => {
         permission: "users.update",
       },
       {
+        key: "grant-course",
+        label: "Grant course",
+        icon: <GraduationCap className="h-4 w-4" />,
+        onClick: (user) => setGrantUser(user),
+        permission: "course.student_subscriptions.grant",
+        hidden: (user) => user.type !== "student",
+      },
+      {
         key: "role",
         label: t("userManagement.roleAction"),
         icon: <Shield className="h-4 w-4" />,
@@ -343,6 +353,8 @@ const UserList = () => {
           <UserRoleDrawer user={roleUser} onSuccess={closeRoleDrawer} />
         </DrawerContent>
       </Drawer>
+
+      <GrantCourseDrawer user={grantUser} onClose={() => setGrantUser(null)} />
     </div>
   );
 };

@@ -30,6 +30,7 @@ import type { User } from "@/data/models/User";
 import { useTranslation } from "@/i18n/useTranslation";
 import { cn } from "@/lib/utils";
 import { useAuthStore } from "@/store/auth/authStore";
+import StudentProfileSettings from "@/pages/StudentProfileSettings";
 
 type ThemeChoice = ThemeMode.LIGHT | ThemeMode.DARK;
 
@@ -325,6 +326,8 @@ const SettingsPage = () => {
           </Button>
         )}
       </div>
+
+      {user.type === "student" ? <StudentProfileSettings emailFallback={user.email} /> : null}
 
       {editing ? (
         <form className="space-y-3" onSubmit={(event) => void handleSubmit(onSubmit)(event)}>

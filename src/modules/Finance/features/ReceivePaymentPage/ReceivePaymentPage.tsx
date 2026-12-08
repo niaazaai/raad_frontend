@@ -202,6 +202,7 @@ const ReceivePaymentPage = () => {
   const canReceive = hasPermission("finance.payments.receive");
   const canDiscount = hasPermission("finance.discounts.apply");
   const canWriteOff = hasPermission("finance.debts.writeoff");
+  const canBackdate = hasPermission("finance.backdate");
   const [searchParams, setSearchParams] = useSearchParams();
 
   const initialStudent = Number(searchParams.get("student") ?? "") || null;
@@ -596,6 +597,7 @@ const ReceivePaymentPage = () => {
                       id="recover-date"
                       value={recoverDate}
                       onChange={setRecoverDate}
+                      min={canBackdate ? undefined : localIsoDate()}
                       placeholder={t("course.classStudents.transactionDate")}
                       className="w-full"
                     />

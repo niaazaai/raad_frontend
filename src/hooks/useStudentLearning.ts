@@ -68,6 +68,7 @@ export interface CourseLearnMockTest {
 }
 
 export interface CourseLearnPayload {
+  student_code?: string | null;
   course: CourseLearnSummary;
   modules: CourseLearnModule[];
   lessons: CourseLearnLesson[];

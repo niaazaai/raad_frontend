@@ -83,7 +83,10 @@ const Header = () => {
     >
       <div className="flex min-w-0 items-center gap-2 pr-36 sm:gap-3 sm:pr-48">
         <SidebarTrigger
-          className="size-9 shrink-0 text-[#000000] hover:bg-black/5"
+          className={cn(
+            headerActionClass,
+            "size-11 shrink-0 px-0 max-md:absolute max-md:bottom-3 max-md:start-3 max-md:z-10 md:size-9",
+          )}
           aria-label={t("header.toggleSidebar")}
         />
         <div className="min-w-0">
@@ -119,7 +122,9 @@ const Header = () => {
         <button
           type="button"
           onClick={() => {
-            void logout();
+            void logout().then(() => {
+              window.location.assign("/login");
+            });
           }}
           className={cn(headerActionClass, "size-9 px-0")}
           aria-label={t("header.signOut")}

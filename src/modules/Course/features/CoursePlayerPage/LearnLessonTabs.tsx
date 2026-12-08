@@ -222,7 +222,7 @@ const LearnLessonTabs = ({
     <Tabs defaultValue="overview" className="flex w-full flex-col gap-1">
       <TabsList
         variant="default"
-        className="my-0 h-auto w-fit max-w-full flex-none flex-wrap justify-start gap-0.5 rounded-full border border-border bg-muted p-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="my-0 h-auto w-full max-w-full flex-none flex-nowrap justify-start gap-0.5 overflow-x-auto rounded-full border border-border bg-muted p-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         <TabsTrigger
           value="overview"

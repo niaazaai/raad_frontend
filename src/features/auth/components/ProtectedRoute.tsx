@@ -1,4 +1,5 @@
 import { ReactNode, memo } from "react";
+import { PageLoader } from "@/components/ui";
 import { useAuth } from "../hooks/useAuth";
 import { canAccessRoute } from "../canAccessRoute";
 import PermissionDeniedCard from "./PermissionDeniedCard";
@@ -23,6 +24,9 @@ const ProtectedRoute = ({
   fallback,
 }: ProtectedRouteProps) => {
   const auth = useAuth();
+  if (auth.isLoading || (auth.isAuthenticated && auth.user?.roles == null)) {
+    return <PageLoader className="min-h-[40vh]" />;
+  }
   const allowed = canAccessRoute({ permission, anyPermission, anyRole }, auth);
 
   if (!allowed) {

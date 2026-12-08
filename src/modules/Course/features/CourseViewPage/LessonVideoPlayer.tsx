@@ -32,10 +32,10 @@ interface HlsLevel {
 type WatermarkPos = { top?: string; bottom?: string; left?: string; right?: string };
 
 const WM_POSITIONS: WatermarkPos[] = [
-  { top: "8%", left: "5%" },
-  { top: "8%", right: "5%" },
-  { top: "50%", left: "5%" },
-  { top: "50%", right: "5%" },
+  { top: "8%", left: "4%" },
+  { top: "8%", right: "4%" },
+  { bottom: "14%", left: "4%" },
+  { bottom: "14%", right: "4%" },
 ];
 
 const PLAYER_HEADER = "X-Raad-Player";
@@ -192,7 +192,7 @@ const LessonVideoPlayer = ({
       maxBufferLength: 60,
       maxMaxBufferLength: 600,
       startLevel: -1,
-      abrEwmaDefaultEstimate: 1_500_000,
+      abrEwmaDefaultEstimate: 250_000,
       fragLoadingRetryDelay: 1000,
       fragLoadingMaxRetry: 3,
       manifestLoadingMaxRetry: 3,
@@ -353,8 +353,17 @@ const LessonVideoPlayer = ({
   // Fullscreen API
   useEffect(() => {
     const onFsChange = () => setIsFullscreen(!!document.fullscreenElement);
+    const video = videoRef.current;
+    const onIosBegin = () => setIsFullscreen(true);
+    const onIosEnd = () => setIsFullscreen(false);
     document.addEventListener("fullscreenchange", onFsChange);
-    return () => document.removeEventListener("fullscreenchange", onFsChange);
+    video?.addEventListener("webkitbeginfullscreen", onIosBegin);
+    video?.addEventListener("webkitendfullscreen", onIosEnd);
+    return () => {
+      document.removeEventListener("fullscreenchange", onFsChange);
+      video?.removeEventListener("webkitbeginfullscreen", onIosBegin);
+      video?.removeEventListener("webkitendfullscreen", onIosEnd);
+    };
   }, []);
 
   // Watermark position cycling every 12s
@@ -449,6 +458,19 @@ const LessonVideoPlayer = ({
   }, []);
 
   const toggleFullscreen = useCallback(() => {
+    const video = videoRef.current as (HTMLVideoElement & {
+      webkitEnterFullscreen?: () => void;
+      webkitExitFullscreen?: () => void;
+      webkitDisplayingFullscreen?: boolean;
+    }) | null;
+    if (video && typeof video.webkitEnterFullscreen === "function") {
+      if (video.webkitDisplayingFullscreen && typeof video.webkitExitFullscreen === "function") {
+        video.webkitExitFullscreen();
+      } else {
+        video.webkitEnterFullscreen();
+      }
+      return;
+    }
     const el = containerRef.current;
     if (!el) return;
     if (document.fullscreenElement) void document.exitFullscreen();
@@ -658,11 +680,11 @@ const LessonVideoPlayer = ({
       {watermarkText ? (
         <div
           className="pointer-events-none absolute z-20 transition-all duration-1000"
-          style={{ opacity: 0.16, ...wmPos }}
+          style={{ opacity: 0.85, ...wmPos }}
         >
           <span
-            className="block select-none whitespace-pre text-[11px] font-medium leading-relaxed text-neutral-300"
-            style={{ textShadow: "0 1px 2px rgba(0,0,0,0.6)" }}
+            className="block select-none whitespace-pre text-sm font-semibold leading-relaxed text-white"
+            style={{ textShadow: "0 0 2px #000, 0 0 4px #000, 0 1px 2px #fff" }}
           >
             {watermarkText}
           </span>

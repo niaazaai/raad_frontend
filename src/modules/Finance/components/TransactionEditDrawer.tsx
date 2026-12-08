@@ -18,7 +18,9 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui";
+import { useAuth } from "@/features/auth";
 import { useTranslation } from "@/i18n/useTranslation";
+import { localIsoDate } from "@/modules/Finance/components/financeFormat";
 import { cn } from "@/lib/utils";
 import { CURRENCIES } from "@/modules/Course/components/ClassStudentPaymentForm";
 import type { FinancialTransactionRow } from "../data/models/FinanceReport";
@@ -78,6 +80,7 @@ function optionalNumber(value: string): number | null {
 
 const TransactionEditDrawer = ({ open, row, onClose }: TransactionEditDrawerProps) => {
   const { t } = useTranslation();
+  const canBackdate = useAuth().hasPermission("finance.backdate");
   const { mutate: save, isPending } = useUpdateFinancialTransaction();
   const [form, setForm] = useState<EditFormState | null>(null);
 
@@ -231,6 +234,7 @@ const TransactionEditDrawer = ({ open, row, onClose }: TransactionEditDrawerProp
                   <Input
                     id="tx-date"
                     type="date"
+                    min={canBackdate ? undefined : localIsoDate()}
                     value={form.transaction_date}
                     onChange={(e) => setField("transaction_date", e.target.value)}
                     dir="ltr"

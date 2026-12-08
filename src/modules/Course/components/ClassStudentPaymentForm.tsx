@@ -14,6 +14,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui";
+import { useAuth } from "@/features/auth";
 import { useTranslation } from "@/i18n/useTranslation";
 import { cn } from "@/lib/utils";
 import { localIsoDate } from "@/modules/Finance/components/financeFormat";
@@ -259,6 +260,7 @@ export function ClassStudentPaymentForm({
   canWriteOff = true,
 }: ClassStudentPaymentFormProps) {
   const { t } = useTranslation();
+  const canBackdate = useAuth().hasPermission("finance.backdate");
 
   const feeSource = enrollment.class_fee != null ? Number(enrollment.class_fee) : classFee;
   const discountAmount = form.discount_amount ? Number(form.discount_amount) : 0;
@@ -513,6 +515,7 @@ export function ClassStudentPaymentForm({
             id="transaction-date"
             value={form.transaction_date}
             onChange={(value) => onFormChange({ ...form, transaction_date: value })}
+            min={canBackdate ? undefined : localIsoDate()}
             placeholder={t("course.classStudents.transactionDate")}
             className="w-full"
           />

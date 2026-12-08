@@ -10,6 +10,8 @@ import { Button } from "@/components/ui";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Spinner } from "@/components/ui/spinner";
 import { useAuth } from "@/features/auth";
+import { RequestMethod } from "@/data/constants/methods";
+import { useQueryApi } from "@/hooks";
 import { useTranslation } from "@/i18n/useTranslation";
 import {
   getCourseLearnFromResponse,
@@ -46,6 +48,24 @@ function formatDuration(seconds: number | null | undefined): string | null {
   const minutes = Math.floor(total / 60);
   const secs = total % 60;
   return `${minutes.toString().padStart(2, "0")}:${secs.toString().padStart(2, "0")}`;
+}
+
+interface StudentSelfProfile {
+  first_name: string | null;
+  last_name: string | null;
+  phone_number: string | null;
+  national_id: string | null;
+  email: string | null;
+}
+
+function profileAlreadySaved(profile: StudentSelfProfile | null, emailFallback?: string | null): boolean {
+  if (!profile) return false;
+  const filled = (value: string | null | undefined) => Boolean(value && value.trim());
+  return filled(profile.first_name)
+    && filled(profile.last_name)
+    && filled(profile.phone_number)
+    && filled(profile.national_id)
+    && filled(profile.email || emailFallback);
 }
 
 function plainText(value: string | null | undefined): string {
@@ -128,8 +148,21 @@ const CoursePlayerPage = () => {
   const [searchParams] = useSearchParams();
   const requestedLessonId = Number(searchParams.get("lesson"));
   const requestedTime = Math.max(0, Math.floor(Number(searchParams.get("t")) || 0));
+  const isStudent = user?.type === "student";
+  const profileQuery = useQueryApi<StudentSelfProfile | null>({
+    queryKey: ["me", "student-profile", user?.id ?? null],
+    url: "/me/student-profile",
+    method: RequestMethod.GET,
+    options: { enabled: Boolean(isStudent && user?.id) },
+  });
+  const profileReady = !isStudent || profileAlreadySaved(profileQuery.data?.data ?? null, user?.email);
 
-  const learnQuery = useCourseLearn(validId, { enabled: validId != null });
+  useEffect(() => {
+    if (!isStudent || !profileQuery.isFetched || profileQuery.isLoading) return;
+    if (!profileReady) navigate("/settings", { replace: true });
+  }, [isStudent, profileQuery.isFetched, profileQuery.isLoading, profileReady, navigate]);
+
+  const learnQuery = useCourseLearn(validId, { enabled: validId != null && profileReady });
   const payload = useMemo(() => getCourseLearnFromResponse(learnQuery.data), [learnQuery.data]);
   const recordWatch = useRecordLessonWatch();
 
@@ -357,7 +390,7 @@ const CoursePlayerPage = () => {
     selectedLesson != null &&
     (selectedLesson.video_status === "ready" || selectedLesson.video_status === "active");
 
-  const playbackQuery = useLessonPlayback(selectedId, Boolean(canPlay && selectedId != null));
+  const playbackQuery = useLessonPlayback(selectedId, Boolean(canPlay && selectedId != null && profileReady));
   const playbackEnvelope = playbackQuery.data as ApiResponse<LessonPlaybackPayload> | undefined;
   const playbackPayload = playbackEnvelope?.data;
   const src =
@@ -366,7 +399,7 @@ const CoursePlayerPage = () => {
       : "";
   const pType = playbackPayload?.type === "hls" ? "hls" : "progressive";
 
-  const loading = validId == null || learnQuery.isLoading;
+  const loading = validId == null || learnQuery.isLoading || (isStudent && (profileQuery.isLoading || !profileReady));
   const forbidden =
     learnQuery.isError &&
     learnQuery.error instanceof Error &&
@@ -464,7 +497,7 @@ const CoursePlayerPage = () => {
         onClose={() => setUnitPrompt(null)}
       />
       <div className="mb-5 flex items-center justify-between gap-4">
-        <h1 className="min-w-0 truncate text-xl font-semibold tracking-tight md:text-2xl">{course.title}</h1>
+        <h1 className="min-w-0 break-words text-xl font-semibold tracking-tight md:text-2xl">{course.title}</h1>
         <Button type="button" variant="outline" size="sm" className="shrink-0 gap-2" asChild>
           <Link to={`/course/courses/${validId}/view`}>
             <OpenNewWindow className="h-4 w-4" />
@@ -488,7 +521,9 @@ const CoursePlayerPage = () => {
                 playbackType={pType}
                 playerToken={playbackPayload?.session ?? undefined}
                 watermarkText={
-                  user ? ` ${user.name} · ${user.email} · ID ${user.id}` : "Raad - dedicated home of ACCA and CIA in Afghanistan"
+                  user
+                    ? `${user.name} · ID ${payload.student_code || user.id}`
+                    : "Raad - dedicated home of ACCA and CIA in Afghanistan"
                 }
                 onEnded={handleLessonEnded}
                 onEngaged={handleEngaged}

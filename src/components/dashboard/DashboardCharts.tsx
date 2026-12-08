@@ -164,7 +164,7 @@ export function ServiceIncomeCostBarChart({
           cost: p.value,
         }));
 
-  const hasData = data.some((d) => d.income > 0 || d.cost > 0);
+  const hasData = data.some((d) => d.income !== 0 || d.cost !== 0);
 
   return (
     <div className="flex h-full min-w-0 flex-col rounded-xl border border-border bg-card p-4">

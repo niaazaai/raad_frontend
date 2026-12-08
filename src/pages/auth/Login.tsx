@@ -5,11 +5,30 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Eye, EyeOff as EyeClosed } from "lucide-react";
 import { Button, Input, Label, PageLoader } from "@/components/ui";
 import { Card, CardContent } from "@/components/ui/card";
-import { LoginSchema, LoginFormData, getDashboardPath } from "@/data/models/User";
+import { LoginSchema, LoginFormData, getDashboardPath, type User } from "@/data/models/User";
 import { useAuth } from "@/features/auth";
+import { canAccessRoute } from "@/features/auth/canAccessRoute";
 import { useAuthStore } from "@/store";
 import { cn } from "@/lib/utils";
 import { getSafeRedirectPath } from "@/lib/authRedirect";
+import { gateForPath } from "@/routes/routeGate";
+
+function pathAfterLogin(user: User | null | undefined, rawRedirect: string | null): string {
+  const home = getDashboardPath(user?.type ?? "student");
+  const redirect = getSafeRedirectPath(rawRedirect);
+  if (!user || !redirect) return home;
+  const pathname = new URL(redirect, "https://raad.local").pathname;
+  const gate = gateForPath(pathname);
+  if (!gate) return home;
+  const permissions = user.permissions ?? [];
+  const roles = user.roles ?? [];
+  const allowed = canAccessRoute(gate, {
+    hasPermission: (permission) => permissions.includes(permission),
+    hasAnyPermission: (list) => list.some((permission) => permissions.includes(permission)),
+    hasAnyRole: (list) => list.some((role) => roles.includes(role)),
+  });
+  return allowed ? redirect : home;
+}
 
 const authFormLightScope =
   "[color-scheme:light] text-foreground [--background:#ffffff] [--foreground:#071437] [--muted-foreground:#64748b] [--border:#e5e7eb] [--input:#e5e7eb] [--ring:#0069B4] [--card:#ffffff] [--accent:#f1f5f9] [--accent-foreground:#071437] [--secondary-foreground:#071437]";
@@ -76,8 +95,7 @@ const LoginPage = () => {
 
   useEffect(() => {
     if (isAuthenticated && user) {
-      const redirect = getSafeRedirectPath(searchParams.get("redirect"));
-      navigate(redirect ?? getDashboardPath(user.type ?? "student"), { replace: true });
+      navigate(pathAfterLogin(user, searchParams.get("redirect")), { replace: true });
     }
   }, [isAuthenticated, user, navigate, searchParams]);
 
@@ -91,8 +109,7 @@ const LoginPage = () => {
       const result = await login(data.email, data.password, Boolean(data.remember));
       if (result === true) {
         const u = useAuthStore.getState().user;
-        const redirect = getSafeRedirectPath(searchParams.get("redirect"));
-        navigate(redirect ?? getDashboardPath(u?.type ?? "student"), { replace: true });
+        navigate(pathAfterLogin(u, searchParams.get("redirect")), { replace: true });
       } else {
         const currentError = useAuthStore.getState().error;
         setError("email", { type: "manual", message: currentError || "Invalid email or password" });
@@ -138,7 +155,7 @@ const LoginPage = () => {
               ) : null}
 
               <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
+                <Label htmlFor="email" className="text-[#071437]">Email</Label>
                 <Input
                   id="email"
                   type="email"
@@ -153,7 +170,7 @@ const LoginPage = () => {
 
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
-                  <Label htmlFor="password">Password</Label>
+                  <Label htmlFor="password" className="text-[#071437]">Password</Label>
                   <Link
                     to="/forgot-password"
                     className="ms-auto text-sm font-medium text-primary underline-offset-2 hover:underline"

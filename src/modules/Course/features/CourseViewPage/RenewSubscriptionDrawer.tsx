@@ -16,6 +16,7 @@ import { CONTACT_INFO } from "@/components/website/websiteData";
 import { useAuth } from "@/features/auth";
 import { RequestMethod } from "@/data/constants/methods";
 import { useMutationApi } from "@/hooks";
+import { useTranslation } from "@/i18n/useTranslation";
 import {
   getPublicCourseDetailFromResponse,
   PUBLIC_COURSES_QUERY_KEY,
@@ -62,6 +63,7 @@ function RenewSubscriptionDrawer({
   open: boolean;
   onClose: () => void;
 }) {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const [selectedPlanId, setSelectedPlanId] = useState<number | null>(null);
   const [voucherFile, setVoucherFile] = useState<File | null>(null);
@@ -130,7 +132,7 @@ function RenewSubscriptionDrawer({
                 Raad Institute • A/C: 1234567890 • IBAN: AE12 3456 7890 1234 5678
               </span>
               <span className="mt-2 block text-muted-foreground">
-                Upload the bank voucher below. Your subscription will be reviewed and activated within 24–48 hours.
+                {t("coursePlayer.paymentVoucherRenew")}
                 Support: {CONTACT_INFO.phone}
               </span>
             </p>
@@ -222,7 +224,7 @@ function RenewSubscriptionDrawer({
 
               <ImageDropzone
                 accept="image/*,application/pdf"
-                label="Upload bank voucher (image or PDF)"
+                label={t("coursePlayer.paymentVoucher")}
                 hint="JPG, PNG, or PDF · max 10 MB · proof of payment"
                 value={voucherFile}
                 onSelect={setVoucherFile}
@@ -233,10 +235,10 @@ function RenewSubscriptionDrawer({
               <Button
                 type="button"
                 className="w-full"
-                disabled={createSubscription.isPending || selectedPlanId == null || voucherFile == null}
+                disabled={createSubscription.isPending || selectedPlanId == null}
                 onClick={async () => {
-                  if (selectedPlanId == null || voucherFile == null || courseId == null || user?.id == null) {
-                    toast.error("Select a plan and upload your voucher.");
+                  if (selectedPlanId == null || courseId == null || user?.id == null) {
+                    toast.error("Select a plan.");
                     return;
                   }
                   if (blockedPlanIds.has(selectedPlanId)) {
@@ -248,7 +250,7 @@ function RenewSubscriptionDrawer({
                       plan_id: String(selectedPlanId),
                       course_id: String(courseId),
                       user_id: String(user.id),
-                      voucher_file: voucherFile,
+                      ...(voucherFile ? { voucher_file: voucherFile } : {}),
                     });
                     setShowSuccess(true);
                   } catch {

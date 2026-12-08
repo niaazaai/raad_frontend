@@ -253,6 +253,16 @@ const SPECIAL: Record<string, Record<AppLocale, Copy>> = {
     fa: { label: "ثبت حاضری", description: "شاگرد را حاضر، غایب یا رخصت علامت بزنید." },
     ps: { label: "حاضري ثبتول", description: "زده‌کوونکی حاضر، غیرحاضر یا په رخصت نښه کړئ." },
   },
+  "course.student_subscriptions.grant": {
+    en: { label: "Grant a course", description: "Give a student an active course subscription without a payment." },
+    fa: { label: "دادن دوره", description: "یک اشتراک فعال دوره را بدون پرداخت به دانشجو بدهید." },
+    ps: { label: "کورس ورکول", description: "زده کوونکي ته فعال کورس پرته له تادیې ورکړئ." },
+  },
+  "finance.backdate": {
+    en: { label: "Backdate finance entries", description: "Save a manual invoice, payment, or transaction on a date before today." },
+    fa: { label: "تاریخ گذشته مالی", description: "فاکتور دستی، پرداخت یا تراکنش را برای تاریخ قبل از امروز ذخیره کنید." },
+    ps: { label: "د مالي تېرې نېټې", description: "لاسي انوایس، تادیه یا معامله د نن ورځې نه مخکې نېټې ته خوندي کړئ." },
+  },
   "attendance.record.past": {
     en: { label: "Edit previous attendance", description: "Change present, absent, or leave on dates before today." },
     fa: { label: "ویرایش حاضری گذشته", description: "حاضر، غایب یا رخصت را برای تاریخ‌های قبل از امروز تغییر دهید." },

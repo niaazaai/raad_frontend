@@ -46,6 +46,7 @@ import {
 } from "@/hooks/usePublicCourses";
 import { getMyEnrollmentsFromResponse, useMyEnrollments } from "@/hooks/useStudentLearning";
 import { toast } from "sonner";
+import { useTranslation } from "@/i18n/useTranslation";
 import type { PublicSubscriptionPlan } from "@/hooks/usePublicCourses";
 import LessonVideoPlayer from "./LessonVideoPlayer";
 
@@ -93,7 +94,7 @@ const ACADEMIC_BACKGROUND_OPTIONS = [
 
 const enrollmentFieldClass = "h-8 rounded-lg px-3 text-sm shadow-none";
 const enrollmentSelectClass =
-  "h-8 w-full rounded-lg border border-input bg-transparent px-3 text-sm outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50";
+  "h-8 w-full rounded-lg border border-input bg-white px-3 text-sm text-[#071437] outline-none [color-scheme:light] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [&_option]:bg-white [&_option]:text-[#071437]";
 
 /** Afghanistan mobile: +93, then 7 and eight more digits. Example +93701234567. */
 const AF_MOBILE = /^\+937\d{8}$/;
@@ -158,6 +159,7 @@ function profileAlreadySaved(profile: StudentSelfProfile | null, emailFallback?:
 type EnrollmentData = z.infer<typeof EnrollmentSchema>;
 
 const CourseViewPage = () => {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const { user, status, isAuthenticated, fetchUser } = useAuth();
   const { courseId } = useParams<{ courseId: string }>();
@@ -471,9 +473,9 @@ const CourseViewPage = () => {
             </div>
           )}
         </div>
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 hidden lg:block">
           <div className="mx-auto max-w-6xl px-4 md:px-6">
-            <div dir="ltr" className="pointer-events-auto grid translate-y-1/2 grid-cols-2 gap-3 lg:grid-cols-4">
+            <div dir="ltr" className="pointer-events-auto grid translate-y-1/2 grid-cols-4 gap-3">
               {statTiles.map((stat) => {
                 const StatIcon = stat.icon;
                 return (
@@ -499,9 +501,31 @@ const CourseViewPage = () => {
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl space-y-6 px-4 pb-6 pt-[calc(4.5rem+0.75rem)] md:px-6">
+      <div className="mx-auto max-w-6xl space-y-6 px-4 pb-6 pt-4 lg:pt-[calc(4.5rem+0.75rem)] md:px-6">
         <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(260px,300px)]">
           <div className="min-w-0 space-y-4">
+            <div dir="ltr" className="grid grid-cols-2 gap-3 lg:hidden">
+              {statTiles.map((stat) => {
+                const StatIcon = stat.icon;
+                return (
+                  <div
+                    key={stat.key}
+                    className="flex h-36 w-full flex-col items-center justify-center rounded-md border border-border bg-card px-3 text-center shadow-sm"
+                  >
+                    <span
+                      className={cn(
+                        "mb-2 flex h-12 w-12 items-center justify-center rounded-full",
+                        stat.iconClass
+                      )}
+                    >
+                      <StatIcon className="h-7 w-7" strokeWidth={1.5} />
+                    </span>
+                    <span className="line-clamp-2 text-sm font-semibold text-foreground">{stat.label}</span>
+                    <span className="mt-0.5 text-[11px] text-muted-foreground">{stat.hint}</span>
+                  </div>
+                );
+              })}
+            </div>
             <div className="overflow-hidden rounded-md border border-border bg-muted">
               {previewQuery.isLoading ? (
                 <div className="flex h-56 items-center justify-center sm:h-72">
@@ -538,7 +562,7 @@ const CourseViewPage = () => {
               onClick={openPurchase}
             >
               {authPending ? <Spinner className="me-2 h-4 w-4" /> : <ShoppingBag className="me-2 h-4 w-4" />}
-              Admit to this course
+              Purchase
             </Button>
 
             <section className="space-y-3 pt-2">
@@ -800,7 +824,7 @@ const CourseViewPage = () => {
                   Raad Institute • A/C: 1234567890 • IBAN: AE12 3456 7890 1234 5678
                 </span>
                 <span className="mt-2 block text-muted-foreground">
-                  Upload the bank voucher (image or PDF) below. Your subscription will be reviewed and activated within 24-48 hours. Support: {CONTACT_INFO.phone}
+                  {t("coursePlayer.paymentVoucherHelp")} {CONTACT_INFO.phone}
                 </span>
               </p>
             </div>
@@ -1009,7 +1033,7 @@ const CourseViewPage = () => {
                           dense
                           zoneClassName="rounded-lg"
                           accept="image/*,application/pdf"
-                          label="Upload bank voucher (image or PDF)"
+                          label={t("coursePlayer.paymentVoucher")}
                           hint="JPG, PNG, or PDF · max 10 MB"
                           value={voucherFile}
                           onSelect={setVoucherFile}
@@ -1053,7 +1077,6 @@ const CourseViewPage = () => {
                           updateProfileMutation.isPending ||
                           profilePending ||
                           !selectedPlanId ||
-                          !voucherFile ||
                           (selectedPlanId != null && isPlanBlocked(selectedPlanId))
                         }
                         onClick={async () => {
@@ -1061,7 +1084,7 @@ const CourseViewPage = () => {
                             const isValid = await enrollmentForm.trigger();
                             if (!isValid) return;
                           }
-                          if (!selectedPlanId || !voucherFile || validId == null) {
+                          if (!selectedPlanId || validId == null) {
                             return;
                           }
 
@@ -1090,7 +1113,7 @@ const CourseViewPage = () => {
                               plan_id: String(selectedPlanId),
                               course_id: String(validId),
                               user_id: String(user.id),
-                              voucher_file: voucherFile,
+                              ...(voucherFile ? { voucher_file: voucherFile } : {}),
                               ...(profileReady ? {} : studentProfileInput),
                             });
                             setShowSuccess(true);

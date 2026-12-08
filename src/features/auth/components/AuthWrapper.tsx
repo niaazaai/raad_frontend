@@ -24,7 +24,14 @@ const AuthWrapper = ({ children, loginPath = "/login" }: AuthWrapperProps) => {
   }
 
   if (!user && (status === AuthStatus.UNAUTHENTICATED || status === AuthStatus.FAILED)) {
-    window.location.href = `${loginPath}?redirect=${encodeURIComponent(location.pathname)}`;
+    const skipRedirect = sessionStorage.getItem("raad.skipLoginRedirect") === "1";
+    if (skipRedirect) {
+      sessionStorage.removeItem("raad.skipLoginRedirect");
+    }
+    const target = skipRedirect
+      ? loginPath
+      : `${loginPath}?redirect=${encodeURIComponent(location.pathname)}`;
+    window.location.href = target;
     return null;
   }
 

@@ -91,13 +91,18 @@ const callApi = async <R = ObjectAny>({
   const processedData = hasFiles ? convertToFormData(data, method) : data;
 
   // Make the request
+  const requestHeaders: Record<string, string | false | undefined> = { ...headers };
+  if (processedData instanceof FormData) {
+    // Leave the boundary to the client. A bare multipart type drops the file.
+    requestHeaders["Content-Type"] = false;
+  } else if (!requestHeaders["Content-Type"] && !requestHeaders["content-type"]) {
+    requestHeaders["Content-Type"] = "application/json";
+  }
+
   const response = await apiClient.any<ApiResponse<R>>({
     method: getRequestMethod(method, hasFiles),
     data: processedData,
-    headers: {
-      ...headers,
-      "Content-Type": hasFiles ? "multipart/form-data" : "application/json",
-    },
+    headers: requestHeaders,
     params,
     withCredentials: true,
     ...props,

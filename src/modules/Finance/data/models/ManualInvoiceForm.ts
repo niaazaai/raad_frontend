@@ -5,7 +5,7 @@ export const OTHER_SERVICE_NAME = "Other";
 export const PRESET_SERVICE_NAMES = [
   "Books Gross Sale",
   "Exam Facility Fee",
-  "Online Payment Changes",
+  "Online Payment Charges",
   "Exchange Gain / (Loss)",
   "Online Payments Risk Allowance Gain/ (Loss)",
   "Other Operating Income",

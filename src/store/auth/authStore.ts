@@ -166,6 +166,7 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
   // Clearing before the POST races with hard navigations (NavUser / AuthWrapper)
   // and leaves the cookie alive — SessionBootstrap then re-auths on /login.
   logout: async () => {
+    sessionStorage.setItem("raad.skipLoginRedirect", "1");
     try {
       await callApi({
         url: API_ENDPOINTS.AUTH.LOGOUT,
