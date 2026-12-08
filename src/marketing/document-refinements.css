@@ -1,0 +1,237 @@
+/* Long reading passages use even edges; compact captions and cards keep their own alignment. */
+@media (min-width:761px) {
+  :is(.prose,.split-copy,.spaced-copy,.founder-prose,.faculty-biography,.staff-biography,.qualification-prose,.qualification-part-copy,.policy-prose,.paper-reading,.article-body,.section-heading,.story-learning-intro,.visit-grid,.contact-copy) p,
+  .page-hero-copy>p {
+    text-align:justify;
+    text-align-last:start;
+    hyphens:auto;
+  }
+}
+
+.founder-message .founder-prose > p {
+  margin: 0;
+  line-height: 1.6;
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
+}
+.founder-message .founder-prose > p + p { margin-block-start: .7em; }
+
+/* Centre the names, credentials and roles beneath the shared faculty portraits. */
+.person-card .person-info {padding:20px 18px 18px;text-align:center}
+.person-card .person-info :is(h3,p,.small-tag) {text-align:center;text-align-last:center}
+.site-footer .socials {display:grid;grid-template-columns:repeat(3,44px);gap:12px}
+
+/* Translucent, overlapping colour clouds reveal the photograph beneath the copy.
+   A stationary feather keeps the right half of the photo clear as the lights drift. */
+html .rotating-hero {background:linear-gradient(145deg,#064f9c,#25206b)}
+html .rotating-hero .page-hero-images {left:0}
+html[data-appearance] .rotating-hero .page-hero-shade {
+  background:
+    radial-gradient(ellipse at 12% 28%,#064f9c78 0%,#064f9c45 27%,#064f9c00 62%),
+    radial-gradient(ellipse at 30% 74%,#49009270 0%,#49009238 31%,#49009200 66%),
+    linear-gradient(90deg,#071e3da8 0%,#10244799 28%,#17203e80 42%,#17203e38 48%,transparent 50%);
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 36%,#000000d9 43%,#00000066 48%,transparent 50%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 36%,#000000d9 43%,#00000066 48%,transparent 50%);
+}
+html[data-appearance=dark] .rotating-hero {background:#102448}
+html[data-appearance=dark] .rotating-hero .page-hero-shade {
+  background:
+    radial-gradient(ellipse at 12% 28%,#064f9c59 0%,#064f9c2e 27%,#064f9c00 62%),
+    radial-gradient(ellipse at 30% 74%,#49009266 0%,#49009233 31%,#49009200 66%),
+    linear-gradient(90deg,#07162cc2 0%,#101b369e 28%,#171a3580 42%,#171a3538 48%,transparent 50%);
+}
+html .rotating-hero .page-hero-shade::after {display:none}
+html .rotating-hero .hero-brand-lights {
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000000eb 25%,#00000099 38%,#00000038 46%,transparent 50%);
+  mask-image:linear-gradient(90deg,#000 0%,#000000eb 25%,#00000099 38%,#00000038 46%,transparent 50%);
+}
+html[data-appearance] .rotating-hero .hero-brand-light {opacity:.42;filter:blur(24px)}
+html .rotating-hero .hero-brand-light-blue {
+  background:radial-gradient(ellipse at 23% 35%,#064f9cb3 0%,#064f9c59 28%,#064f9c00 64%);
+}
+html .rotating-hero .hero-brand-light-purple {
+  background:radial-gradient(ellipse at 30% 66%,#490092b8 0%,#49009259 31%,#49009200 66%);
+}
+html .rotating-hero :is(h1,.page-hero-copy>p,.faculty-heading>p,.staff-profile-heading>p,.student-profile-copy>p,.paper-hero-grid>div>p,.eyebrow) {text-shadow:0 2px 12px #03142e66}
+html .rotating-hero .page-hero-copy,html .rotating-hero.compact .page-hero-copy {width:44%;max-width:610px}
+html .rotating-hero :is(.faculty-hero-grid,.staff-profile-grid,.student-profile-grid,.paper-hero-grid) {
+  grid-template-columns:44% minmax(0,1fr);
+  gap:clamp(32px,5vw,76px);
+}
+html .rotating-hero.staff-profile-intro .staff-profile-heading {grid-column:1;grid-row:1}
+html .rotating-hero.staff-profile-intro .staff-portrait-frame {grid-column:2;grid-row:1}
+html .rotating-hero.help-intro {text-align:left}
+html .rotating-hero.help-intro .help-search {max-width:100%;margin-inline:0}
+html .rotating-hero.help-intro .help-popular {justify-content:flex-start;flex-wrap:wrap}
+html .rotating-hero .paper-exam-strip {padding:16px 20px;border-radius:10px;background:#102448e8;backdrop-filter:blur(8px)}
+
+@media (max-width:760px) {
+  /* Keep the clear upper photo and let it continue through the cloud layers below. */
+  html .rotating-hero {--page-hero-photo-height:clamp(250px,66vw,380px)}
+  html .rotating-hero .page-hero-images {inset:0;height:auto}
+  html[data-appearance] .rotating-hero .page-hero-shade {
+    background:
+      radial-gradient(ellipse at 12% 64%,#064f9c78 0%,#064f9c38 31%,#064f9c00 67%),
+      radial-gradient(ellipse at 86% 86%,#49009280 0%,#49009240 34%,#49009200 72%),
+      linear-gradient(180deg,transparent 0px,transparent calc(var(--page-hero-photo-height) - 35px),#0c234b91 calc(var(--page-hero-photo-height) + 45px),#091d40c4 100%);
+    -webkit-mask-image:linear-gradient(180deg,transparent 0px,transparent calc(var(--page-hero-photo-height) - 45px),#000 calc(var(--page-hero-photo-height) + 55px));
+    mask-image:linear-gradient(180deg,transparent 0px,transparent calc(var(--page-hero-photo-height) - 45px),#000 calc(var(--page-hero-photo-height) + 55px));
+  }
+  html[data-appearance=dark] .rotating-hero .page-hero-shade {
+    background:
+      radial-gradient(ellipse at 12% 64%,#064f9c59 0%,#064f9c2e 31%,#064f9c00 67%),
+      radial-gradient(ellipse at 86% 86%,#49009266 0%,#49009233 34%,#49009200 72%),
+      linear-gradient(180deg,transparent 0px,transparent calc(var(--page-hero-photo-height) - 35px),#07162ca8 calc(var(--page-hero-photo-height) + 45px),#07162cc9 100%);
+  }
+  html .rotating-hero .hero-brand-lights {
+    top:calc(var(--page-hero-photo-height) - 30px);
+    -webkit-mask-image:linear-gradient(180deg,transparent,#000 110px);
+    mask-image:linear-gradient(180deg,transparent,#000 110px);
+  }
+  html .rotating-hero .hero-brand-light-blue {background:radial-gradient(ellipse at 25% 46%,#064f9cb3 0%,#064f9c59 31%,#064f9c00 68%)}
+  html .rotating-hero .hero-brand-light-purple {background:radial-gradient(ellipse at 68% 70%,#490092b8 0%,#49009259 34%,#49009200 70%)}
+  html .rotating-hero .page-hero-content {padding-top:var(--page-hero-photo-height)}
+  html .rotating-hero .page-hero-layout,
+  html .rotating-hero:is(.help-intro,.student-directory-intro) .page-hero-content>.container {padding-block:32px 20px}
+  html .rotating-hero .page-hero-copy,html .rotating-hero.compact .page-hero-copy {width:100%;max-width:620px}
+  html .rotating-hero :is(.faculty-hero-grid,.staff-profile-grid,.student-profile-grid,.paper-hero-grid) {grid-template-columns:minmax(0,1fr);gap:30px;padding-top:32px}
+  html .rotating-hero.staff-profile-intro .staff-profile-heading {grid-column:1;grid-row:1}
+  html .rotating-hero.staff-profile-intro .staff-portrait-frame {grid-column:1;grid-row:2}
+  html .rotating-hero .paper-exam-strip {padding:8px 16px}
+  .person-card .person-info {padding:18px 12px}
+  .ecosystem-logo img {width:96px;height:96px}
+  .ecosystem-card .ecosystem-card-copy {margin-top:24px}
+}
+
+/* Show the complete supplied facility photos, including all three LMS devices. */
+.benefit-photo.benefit-photo-complete img {width:100%;height:auto;object-fit:contain}
+.staff-portrait-frame .portrait:is([src='/assets/team/ehsan-habibi.jpeg'],[src='/assets/team/abdul-khaliq-raufi.jpeg']),
+.person-image .portrait:is([src='/assets/team/ehsan-habibi.jpeg'],[src='/assets/team/abdul-khaliq-raufi.jpeg']),
+.staff-switcher img:is([src='/assets/team/ehsan-habibi.jpeg'],[src='/assets/team/abdul-khaliq-raufi.jpeg']) {aspect-ratio:4/5;object-fit:cover!important;object-position:50% 45%}
+
+/* Align the founders' portraits and the first line of every caption. */
+.story-founder-grid > a {display:flex;flex-direction:column;align-items:stretch}
+.story-founder-grid .portrait.original-portrait,
+.person-card .person-image .portrait[src^="/assets/faculty/"] {
+  display:block;width:100%;height:auto!important;max-height:none;aspect-ratio:4/5;
+  object-fit:cover!important;object-position:50% 34%;
+}
+.story-founder-grid > a > span {margin-block:1rem .35rem}
+.story-founder-grid > a > small {display:block;line-height:1.5}
+
+/* Each active student card keeps its quote below the photograph; the
+   neighbouring panels and controls retain the existing carousel layout. */
+.student-voices .testimonial-panels {height:auto!important;align-items:stretch!important}
+.student-voices .testimonial-panel {
+  height:auto!important;min-height:0;position:relative;
+  background:#10223a!important;color:#fff!important;
+}
+.student-voices .testimonial-panel[data-state=active] {display:flex!important;flex-direction:column;align-items:stretch;row-gap:0}
+.student-voices .student-voice-image {display:block;position:absolute;inset:0;overflow:hidden}
+.student-voices .student-voice-image img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.student-voices .testimonial-panel[data-state=active] .student-voice-image {position:relative;inset:auto;flex:1 0 auto;width:100%;min-height:clamp(13rem,23vw,19.5rem)}
+.student-voices .testimonial-panel[data-state=active] .student-voice-image img {object-position:50% 32%}
+.student-voices .testimonial-panel[data-state=active] .testimonial-shade {display:none}
+.student-voices .testimonial-panel[data-state=inactive] .testimonial-shade {
+  inset:auto 0 0;height:43%;pointer-events:none;
+  background:linear-gradient(125deg,#163651,#353157);
+  -webkit-mask-image:linear-gradient(0deg,#000 0%,rgb(0 0 0 / .86) 20%,rgb(0 0 0 / .35) 53%,transparent 100%);
+  mask-image:linear-gradient(0deg,#000 0%,rgb(0 0 0 / .86) 20%,rgb(0 0 0 / .35) 53%,transparent 100%);
+}
+.student-voices .testimonial-collapsed-name {right:.8rem;left:1rem;bottom:1.25rem;text-align:left}
+.student-voices .testimonial-panel[data-state=inactive] .testimonial-copy {display:none}
+.student-voices .testimonial-panel[data-state=active] .testimonial-copy {
+  position:relative;inset:auto;display:flex;align-items:flex-start;justify-content:center;gap:.6rem;
+  width:100%;min-height:10rem;padding:1.35rem clamp(1.15rem,2.2vw,1.85rem) 1.55rem;
+  opacity:1;transform:none;color:#fff;text-align:left;white-space:normal;
+  isolation:isolate;background:linear-gradient(105deg,#12375b,#423064);
+}
+/* Feather only the lower edge of the photograph. The quote stays on opaque ink. */
+.student-voices .testimonial-panel[data-state=active] .testimonial-copy::before {
+  --mist-rise:clamp(1.7rem,4vw,3.25rem);
+  content:"";position:absolute;inset:calc(0px - var(--mist-rise)) 0 0;z-index:-1;pointer-events:none;
+  background:#20365e url('/assets/student-voices/quote-mist.webp') center / 100% 100% no-repeat;
+  -webkit-mask-image:linear-gradient(to bottom,transparent,rgb(0 0 0 / .16) calc(var(--mist-rise) * .3),rgb(0 0 0 / .78) calc(var(--mist-rise) * .76),#000 var(--mist-rise));
+  mask-image:linear-gradient(to bottom,transparent,rgb(0 0 0 / .16) calc(var(--mist-rise) * .3),rgb(0 0 0 / .78) calc(var(--mist-rise) * .76),#000 var(--mist-rise));
+}
+.student-voices .testimonial-person {margin:0}
+.student-voices .testimonial-person strong {margin:0;color:#fff;font-size:clamp(1.2rem,1.6vw,1.45rem);line-height:1.2}
+.student-voices .testimonial-quote {max-width:62ch;color:#f5f8fd;font-size:1.04rem;line-height:1.53}
+.student-voices .student-voice-byline {font-size:.94rem;font-weight:650;color:#e4eafb}
+.student-voices .testimonial-avatars button {background:var(--surface);padding:3px;opacity:.85}
+.student-voices .testimonial-avatars button.active {opacity:1}
+.student-voices .testimonial-avatars img {display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%}
+.student-voices :is(.testimonial-panel,.testimonial-avatars button,.testimonial-controls button):focus-visible {outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:760px) {
+  .student-voices .testimonial-panel[data-state=inactive] {display:none!important}
+  .student-voices .testimonial-panel[data-state=active] {flex:1 1 100%!important}
+  .student-voices .testimonial-panel[data-state=active] .student-voice-image {min-height:clamp(11rem,53vw,18rem)}
+  .student-voices .testimonial-panel[data-state=active] .testimonial-copy {min-height:0;padding:1.1rem 1.15rem 1.3rem}
+  .student-voices .testimonial-quote {font-size:1rem;line-height:1.5}
+}
+
+/* The first inner slides use the same classroom and translucent clouds as the
+   photographic carousel. Only the unlabelled edge of the supplied art fades. */
+.page-hero-slide[data-first-art] {
+  background:#16324c url('/assets/optimized/v2/raad-classroom-learning-1432.webp') center 44% / cover no-repeat;
+}
+.hero-art-overlay {position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .22s ease-out}
+.hero-art-overlay[data-show=true] {opacity:1}
+.page-hero-carousel:has(> .hero-art-overlay[data-show=true]) {overflow:clip}
+.hero-art-overlay[data-show=true] ~ .page-hero-shade {opacity:.9}
+.hero-art-overlay .hero-art-window {
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;overflow:hidden;container-type:size;
+  --art-limit:var(--desktop-art-width,calc(var(--art-width) / 2));
+  -webkit-mask-image:var(--art-feather);mask-image:var(--art-feather);
+}
+.hero-art-overlay[data-kind=diagram] {--art-feather:linear-gradient(90deg,transparent 30%,rgb(0 0 0 / .08) 36%,rgb(0 0 0 / .4) 43%,rgb(0 0 0 / .82) 50%,#000 55%)}
+.hero-art-overlay[data-kind=photograph] {--desktop-art-width:54%;--art-feather:linear-gradient(90deg,transparent 45%,rgb(0 0 0 / .25) 47%,rgb(0 0 0 / .88) 50%,#000 53%)}
+/* Continue the actual top and bottom pixels into any spare space; the
+   high-resolution artwork above this layer is never blurred or stretched. */
+.hero-art-overlay .hero-art-window::before {
+  content:'';position:absolute;inset-block:0;right:0;width:min(var(--art-limit),calc(100cqh * var(--art-aspect)));
+  border-image-source:var(--art-edge);border-image-slice:1 0;border-image-width:50% 0;border-image-repeat:stretch;
+}
+.hero-art-overlay[data-kind=photograph] .hero-art-window::before {
+  border-image-slice:20% 0;filter:blur(16px) saturate(.8);transform:scale(1.07);transform-origin:right center;
+}
+html .hero-art-overlay .hero-art-window > img {position:relative;flex:0 0 auto;width:var(--art-limit);max-width:none;height:100%;object-fit:contain!important;object-position:right center;transform:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){.hero-art-overlay {transition:none}}
+@media(max-width:760px){
+  .page-hero-slide[data-first-art] {background-image:url('/assets/optimized/v2/raad-classroom-learning-960.webp')}
+  .hero-art-overlay[data-show=true] ~ .page-hero-shade {opacity:.97}
+  .hero-art-overlay .hero-art-window {
+    inset:0 0 auto;height:var(--page-hero-photo-height);width:100%;
+    --art-limit:var(--art-width);
+    --art-feather:linear-gradient(180deg,#000 calc(100% - 20px),transparent);
+  }
+}
+
+.founder-message article .founder-message-byline {margin:-.35rem 0 1.4rem;font-size:1rem;font-weight:650;color:var(--text)}
+
+/* Keep the portrait, not its narrow source ratio, in control of the frame. */
+html .faculty-photo-frame {aspect-ratio:4/5;max-width:26rem}
+html .faculty-photo-frame .portrait.original-portrait,
+html .staff-portrait-frame .portrait.original-portrait,
+html .founder-portrait .portrait.original-portrait,
+html .person-card .person-image .portrait.original-portrait {
+  display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/5;
+  object-fit:cover!important;object-position:50% 32%!important;
+}
+html .faculty-photo-frame .portrait.original-portrait {height:100%!important}
+.person-card .faculty-card-qualifications {color:var(--blue);font-weight:650}
+html[data-appearance=dark] .person-card .faculty-card-qualifications {color:#b7cbff}
+
+.site-nav [data-slot=navigation-menu-item].has-course-menu {position:relative!important}
+.site-nav .has-course-menu>.mega-content {left:50%!important;width:22rem!important;margin-left:-11rem!important}
+.has-course-menu .compact-course-menu {display:block;padding:1rem}
+.compact-course-menu .mega-course-links {display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem}
+.compact-course-menu .mega-link {min-height:0;padding:.8rem .95rem;align-items:flex-start}
+.compact-course-menu .mega-link small {padding-left:2.1rem;line-height:1.4}
+.campus-map {position:relative;isolation:isolate;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:8px;background:var(--surface-soft)}
+.visit-grid .campus-map :is(img,iframe) {display:block;width:100%;height:100%;border:0}
+.visit-grid .campus-map img {object-fit:cover}
+.campus-map button {position:absolute;bottom:1rem;left:1rem;display:inline-flex;align-items:center;gap:.55rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:6px;background:#fff;color:#133764;font:inherit;font-weight:650;cursor:pointer;box-shadow:0 2px 10px #071e3d22}
+.campus-directions {display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1.25rem}
+.campus-directions .text-link {margin:0}
