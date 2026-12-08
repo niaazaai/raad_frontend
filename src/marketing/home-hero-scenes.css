@@ -1,0 +1,72 @@
+/* Circular photographic navigation shared by all photographic heroes. */
+.hero-thumbnail-controls {position:relative;margin-top:32px;pointer-events:auto}
+.hero-thumbnails {display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.hero-thumbnails .hero-thumbnail {width:54px;height:54px;min-width:44px;min-height:44px;padding:3px;border:2px solid #ffffff50;border-radius:50%;background:#082855;opacity:.72;overflow:hidden;cursor:pointer;transition:opacity .2s,border-color .2s,box-shadow .2s}
+.hero-thumbnails .hero-thumbnail img {display:block;width:100%;height:100%;border-radius:50%;object-fit:cover!important;pointer-events:none}
+.hero-thumbnails .hero-thumbnail:hover {opacity:1;border-color:#fff}
+.hero-thumbnails .hero-thumbnail[aria-current=true] {opacity:1;border-color:#fff;box-shadow:0 0 0 3px #ffffff22}
+.hero-thumbnail:focus-visible {outline:3px solid #fff;outline-offset:4px}
+.hero-thumbnail-controls .hero-motion-access {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-thumbnail-controls .hero-motion-access:focus-visible {width:auto;height:auto;clip-path:none;left:0;bottom:calc(100% + 10px);padding:10px 16px;background:#fff;color:#064f9c;border-radius:5px;z-index:10;outline:3px solid #490092}
+.page-hero-controls .hero-thumbnail-controls {margin:0}
+.rotating-hero .page-hero-controls {gap:0}
+
+/* Restore the original full-photo composition and copy proportions. The grid
+   still reserves the tallest scene's space for the current transitions. */
+html .home-scene-hero .cinema-copy-stack {display:grid;grid-template-columns:minmax(0,1fr);width:55%;max-width:610px;min-height:450px;margin-block:auto}
+html .home-scene-hero .cinema-copy-inner {grid-area:1/1;width:100%;max-width:100%;min-height:0;margin:0;opacity:0;visibility:hidden;translate:none!important;transform:translateX(calc(var(--scene-direction,1)*-8px));transition:opacity 210ms ease,transform 240ms ease,visibility 0s 240ms;pointer-events:none}
+html .home-scene-hero .cinema-copy-inner[data-scene-active=true] {opacity:1;visibility:visible;transform:none;transition:opacity 120ms ease,visibility 0s;pointer-events:auto;z-index:2}
+html .home-scene-hero .cinema-copy-inner[inert] a {pointer-events:none}
+.home-scene-hero .hero-scene-actions {display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;margin-top:28px}
+html .home-scene-hero .hero-scene-actions :is(.button,.hero-secondary-link) {margin:0}
+.home-scene-hero .hero-scene-actions .button {min-height:48px}
+.home-scene-hero[data-scene=community] .hero-scene-actions .button {font-weight:800;box-shadow:0 8px 24px #001b4140}
+.home-scene-hero .hero-thumbnail-controls {max-width:610px;z-index:4}
+/* Embla continues to own dragging, swiping and selection. The photographs
+   crossfade independently, so the last-to-first transition has no track reset. */
+html .home-scene-hero .cinema-images {transform:none!important;overflow:hidden}
+.home-scene-hero .hero-scene-stack,.home-scene-hero .hero-scene-layer,.home-scene-hero .hero-scene-drift {position:absolute;inset:0}
+.home-scene-hero .hero-scene-stack {pointer-events:none}
+.home-scene-hero .hero-scene-layer {margin:0;overflow:hidden;opacity:0;visibility:hidden;transform:translate3d(calc(var(--scene-direction,1)*-9px),0,0);transition:opacity 920ms cubic-bezier(.22,1,.36,1),transform 1000ms cubic-bezier(.22,1,.36,1),visibility 0s 1000ms;z-index:0}
+.home-scene-hero .hero-scene-layer[data-scene-active=true] {opacity:1;visibility:visible;transform:none;transition-delay:0s;z-index:1}
+.home-scene-hero .hero-scene-drift {transform:scale(1.025);transform-origin:68% 44%}
+html .home-scene-hero .hero-scene-layer img {width:100%;height:100%;max-width:none;object-fit:cover!important;object-position:center 48%;background:#064f9c;filter:none;display:block;transform-origin:68% 44%}
+.home-scene-hero .cinema-images>[data-slot=carousel-content] {position:absolute;inset:0;z-index:3;cursor:grab;touch-action:pan-y pinch-zoom}
+.home-scene-hero .cinema-images>[data-slot=carousel-content]:active {cursor:grabbing}
+.home-scene-hero .hero-gesture-track {height:100%;margin-left:0!important}
+.home-scene-hero .hero-gesture-slide {height:100%;padding:0!important;pointer-events:auto}
+html .home-scene-hero[data-scene-motion=full] .hero-scene-layer .hero-scene-drift {animation-duration:20s;animation-timing-function:linear;animation-fill-mode:both;animation-iteration-count:infinite;animation-direction:alternate;animation-play-state:paused}
+html .home-scene-hero[data-scene-motion=full][data-running=true] .hero-scene-layer[data-scene-active=true] .hero-scene-drift {animation-play-state:running}
+.home-scene-hero [data-scene-number='1'] .hero-scene-drift {animation-name:raad-scene-depth}
+.home-scene-hero [data-scene-number='2'] .hero-scene-drift {animation-name:raad-scene-forward}
+.home-scene-hero [data-scene-number='3'] .hero-scene-drift {animation-name:raad-scene-precision}
+.home-scene-hero [data-scene-number='4'] .hero-scene-drift {animation-name:raad-scene-skills}
+.home-scene-hero [data-scene-number='5'] .hero-scene-drift {animation-name:raad-scene-achievement}
+.home-scene-hero [data-scene-number='6'] .hero-scene-drift {animation-name:raad-scene-community}
+.home-scene-hero[data-running=false] .hero-scene-drift {animation-play-state:paused!important}
+@keyframes raad-scene-depth {from{transform:scale(1.025) translateY(0)}to{transform:scale(1.035) translateY(-3px)}}
+@keyframes raad-scene-forward {from{transform:scale(1.025) translateX(3px)}to{transform:scale(1.025) translateX(-4px)}}
+@keyframes raad-scene-precision {from{transform:scale(1.025)}to{transform:scale(1.04)}}
+@keyframes raad-scene-skills {from{transform:scale(1.03) translateY(3px)}to{transform:scale(1.025) translateY(-3px)}}
+@keyframes raad-scene-achievement {from{transform:scale(1.015) translateY(1px)}to{transform:scale(1.035) translateY(-2px)}}
+@keyframes raad-scene-community {from{transform:scale(1.015) translateX(-2px)}to{transform:scale(1.02) translateX(2px)}}
+html .home-scene-hero[data-scene-motion=lite] .hero-scene-layer {transition-duration:280ms,0s,280ms;transform:none}
+html .home-scene-hero[data-scene-motion=lite] .hero-scene-drift {animation:none;transform:none}
+@media(min-width:1650px){html .home-scene-hero .cinema-copy-stack {min-height:500px}}
+@media(max-width:1150px){html .home-scene-hero .cinema-copy-stack {width:61%;max-width:570px}}
+@media(max-width:960px){html .home-scene-hero .cinema-copy-stack {width:68%}}
+@media(max-width:760px){
+ /* Inherit the original full-height photo, lower copy placement and feathered
+    blue/purple smoke from v3.css and motion/hero-theme.css on small screens. */
+ html .home-scene-hero .cinema-copy-stack {width:100%;max-width:530px;min-height:0;margin:0}
+ html .home-scene-hero .hero-scene-layer img {object-position:58% top}
+ .home-scene-hero .hero-thumbnail-controls {margin-top:26px}
+ .hero-thumbnails {gap:7px}
+ .hero-thumbnails .hero-thumbnail {width:46px;height:46px;padding:2px}
+ html .home-scene-hero .hero-scene-layer {transform:none;transition-duration:720ms,0s,720ms}
+}
+@media(prefers-reduced-motion:reduce){
+ html .home-scene-hero .hero-scene-layer,html .home-scene-hero .cinema-copy-inner {transition:none;transform:none}
+ html .home-scene-hero .hero-scene-drift {animation:none!important;transform:none}
+ .hero-thumbnail {transition:none!important}
+}
