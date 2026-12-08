@@ -1,0 +1,1037 @@
+{
+  "FA1": {
+    "tagline": "Learn the mechanics of bookkeeping.",
+    "intro": "Follow everyday sales, purchases, receipts, payments, payroll and petty cash from source documents through double-entry records to a trial balance. FA1 introduces the practical language and processes of accounting.",
+    "audience": "For learners building accounting foundations. FIA has no minimum academic entry requirements; choose a starting level that reflects your knowledge and experience.",
+    "study": [
+      "Start with source documents and practise the debit and credit effect of each transaction.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FA2",
+      "FA",
+      "FR",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Whole exam",
+          "marks": 100,
+          "description": "50 questions worth 2 marks each, including computational and non-computational content."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/fa1/fa1-syllabus-study-guide.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/fa1_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "MA1": {
+    "tagline": "Understand the information behind a decision.",
+    "intro": "MA1 introduces cost and management information: what managers need, how costs are classified and recorded, and how spreadsheets turn data into useful information. It develops the planning and control side of accounting alongside FA1.",
+    "audience": "For learners building accounting foundations. FIA has no minimum academic entry requirements; choose a starting level that reflects your knowledge and experience.",
+    "study": [
+      "Practise cost classification and build simple spreadsheets with checked formulas and cell references.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "MA2",
+      "MA",
+      "PM",
+      "APM"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Whole exam",
+          "marks": 100,
+          "description": "50 questions worth 2 marks each, including computational and non-computational content."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ma1/ma1-syllabus-study-guide.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma1_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "FA2": {
+    "tagline": "Turn records into financial statements.",
+    "intro": "FA2 takes double-entry bookkeeping further. Maintain records, make adjustments, reconcile balances and prepare financial statements for sole traders and partnerships, including work with incomplete records.",
+    "audience": "For learners building accounting foundations. FIA has no minimum academic entry requirements; choose a starting level that reflects your knowledge and experience. Raad does not offer this paper as a separate class; this guide explains its place in FIA.",
+    "study": [
+      "Refresh FA1 journals and ledgers, then practise depreciation, accruals and corrections within complete accounts.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FA1",
+      "FA",
+      "FR",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Whole exam",
+          "marks": 100,
+          "description": "50 questions worth 2 marks each, including computational and non-computational content."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/fa2/fa2-syllabus-study-guide.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/fa2_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "MA2": {
+    "tagline": "Use costs and finance to solve problems.",
+    "intro": "MA2 develops the information introduced in MA1 into practical costing, decision-making, investment appraisal and cash management. Learn to compare alternatives and plan the finances of a business.",
+    "audience": "For learners building accounting foundations. FIA has no minimum academic entry requirements; choose a starting level that reflects your knowledge and experience. Raad does not offer this paper as a separate class; this guide explains its place in FIA.",
+    "study": [
+      "Understand cost behaviour before studying costing systems, break-even analysis and cash budgets.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "MA1",
+      "MA",
+      "PM",
+      "FM"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Whole exam",
+          "marks": 100,
+          "description": "50 questions worth 2 marks each, including computational and non-computational content."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/foundation-level-study-resources/ma2/ma2-syllabus-study-guide.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma2_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "BT": {
+    "tagline": "Understand the business behind the numbers.",
+    "intro": "Business and Technology explains how organisations operate through people, structures, governance, technology and information. Understand the responsibilities of finance professionals within the wider business environment.",
+    "audience": "For eligible students entering ACCA and learners studying the corresponding FIA subject. Build confidence with the core concepts before progressing into Applied Skills.",
+    "study": [
+      "Cover all six syllabus areas and connect models, definitions and ethical principles to realistic organisations.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "LW",
+      "AA",
+      "SBL"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-knowledge",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 76,
+          "description": "46 objective-test questions: 16 worth 1 mark and 30 worth 2 marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 24,
+          "description": "6 multi-task questions worth 4 marks each, one from each main syllabus area."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f1/session-cbe-introduction/bt-essentials.html"
+      }
+    ]
+  },
+  "MA": {
+    "tagline": "Make management information useful.",
+    "intro": "Management Accounting combines costing, data analysis, budgeting, standard costing and performance measurement. Learn how financial and non-financial information helps managers plan, control operations and investigate results.",
+    "audience": "For eligible students entering ACCA and learners studying the corresponding FIA subject. Build confidence with the core concepts before progressing into Applied Skills.",
+    "study": [
+      "Practise costing, budgets and variances, then explain what the results mean for a manager.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "PM",
+      "FM",
+      "APM"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-knowledge",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 70,
+          "description": "35 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 multi-task questions worth 10 marks each: budgeting, standard costing and performance measurement."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/session-cbe-introduction/ma-essentials.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "FA": {
+    "tagline": "Prepare and understand financial statements.",
+    "intro": "Financial Accounting connects double entry with financial-statement preparation and interpretation. Study transactions, adjustments, reconciliations, introductory consolidation and the principles that make financial information useful.",
+    "audience": "For eligible students entering ACCA and learners studying the corresponding FIA subject. Build confidence with the core concepts before progressing into Applied Skills.",
+    "study": [
+      "Practise complete accounts and consolidation workings alongside individual transaction questions.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FR",
+      "AA",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-knowledge",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 70,
+          "description": "35 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "2 multi-task questions worth 15 marks each: accounts preparation and consolidation."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/technical-articles/fa-ffa-structure.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/fa_ffa_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "LW": {
+    "tagline": "Recognise the legal side of a decision.",
+    "intro": "Corporate and Business Law introduces the legal environment in which organisations operate. Recognise legal issues, apply relevant principles and identify when a business needs specialist advice.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Match your study materials to LW-ENG, LW-GLO or your registered variant before learning legal principles.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "AA",
+      "SBL"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "This syllabus overview describes LW-ENG. The 2-hour exam structure also applies to LW-GLO, but coverage differs. Raad’s teaching variant needs confirmation. This is exam information, not Afghan legal advice.",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 70,
+          "description": "20 one-mark and 25 two-mark questions."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "5 multi-task questions worth 6 marks each, applying legal knowledge to scenarios."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f4/acca-f4-syllabus-study-guide.html"
+      }
+    ]
+  },
+  "PM": {
+    "tagline": "Turn analysis into a recommendation.",
+    "intro": "Performance Management develops management accounting into decision support, planning and control. Apply costing, budgeting and performance techniques to numerical evidence and the wider business situation.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Refresh MA, then practise explaining the commercial and non-financial implications of your calculations.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "MA",
+      "APM"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 30,
+          "description": "15 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 scenarios, each with five 2-mark objective-test questions."
+        },
+        {
+          "section": "Section C",
+          "marks": 40,
+          "description": "2 constructed-response questions worth 20 marks each."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/session-cbe-introduction/performance-management-pm-essentials-on-one-page.html"
+      }
+    ]
+  },
+  "TX": {
+    "tagline": "Understand how taxation affects decisions.",
+    "intro": "Taxation develops knowledge of a selected tax system and its application to individuals and businesses. The UK overview covers compliance, tax calculations and the interaction of the main taxes.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Use the precise exam variant, Finance Act and tax tables for your sitting, and practise questions combining taxes.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "ATX"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "This is a TX-UK overview. Taxation has national variants, and UK exam content does not describe Afghan tax law. Confirm Raad’s teaching variant before selecting materials.",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "June 2026–June 2027",
+    "exam": {
+      "duration": "3 hours",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 30,
+          "description": "15 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 scenarios, each with five 2-mark objective-test questions."
+        },
+        {
+          "section": "Section C",
+          "marks": 40,
+          "description": "1 question worth 10 marks and 2 worth 15 marks each. The 15-mark questions focus on income tax and corporation tax."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "The UK syllabus described applies to June 2026–June 2027. Check the specified Finance Act and tax tables."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/an/en/student/exam-support-resources/fundamentals-exams-study-resources/f6/syllabus-study-guide/f6-syllabus-study-guide-united-kingdom-uk.html"
+      }
+    ]
+  },
+  "FR": {
+    "tagline": "Apply reporting standards with understanding.",
+    "intro": "Financial Reporting builds on FA. Apply the reporting framework and IFRS Accounting Standards to transactions, prepare single-entity and group statements, and interpret financial performance and position.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Explain the principle behind an accounting treatment and practise both financial statements and narrative interpretation.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FA",
+      "SBR",
+      "AA"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 30,
+          "description": "15 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 scenarios, each with five 2-mark objective-test questions."
+        },
+        {
+          "section": "Section C",
+          "marks": 40,
+          "description": "2 constructed-response questions worth 20 marks each."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f7/session-cbe-introduction/financial-reporting--fr--essentials-on-one-page.html"
+      }
+    ]
+  },
+  "AA": {
+    "tagline": "Understand how an audit reaches a conclusion.",
+    "intro": "Audit and Assurance introduces engagements from planning and risk assessment through evidence, review and reporting. Identify what could go wrong, evaluate controls and explain appropriate audit work.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Relate every audit risk and procedure to the entity and balance described; distinguish controls testing from substantive work.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FR",
+      "AAA",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 30,
+          "description": "3 objective-test cases, each with five 2-mark questions."
+        },
+        {
+          "section": "Section B",
+          "marks": 70,
+          "description": "3 compulsory scenario questions with multiple requirements: one 30-mark and two 20-mark questions."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f8/session-cbe-introduction/audit-and-assurance-aa-essentials-on-one-page.html"
+      }
+    ]
+  },
+  "FM": {
+    "tagline": "Understand investment, finance and risk.",
+    "intro": "Financial Management introduces decisions about investing, obtaining finance and distributing returns. Connect working capital, investment appraisal, business finance, valuation and financial risk.",
+    "audience": "For students progressing from Applied Knowledge or recognised exemptions, developing practical professional accounting skills.",
+    "study": [
+      "Identify relevant cash flows before calculating, then discuss assumptions, financing choices and business constraints.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "MA",
+      "AFM"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "applied-skills",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 30,
+          "description": "15 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 scenarios, each with five 2-mark objective-test questions."
+        },
+        {
+          "section": "Section C",
+          "marks": 40,
+          "description": "2 constructed-response questions worth 20 marks each."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/session-cbe-introduction/financial-management-fm--essentials-on-one-page.html"
+      }
+    ]
+  },
+  "SBL": {
+    "tagline": "Think and communicate as a business leader.",
+    "intro": "Strategic Business Leader is an integrated workplace case study. Analyse an organisation, assess strategic and ethical issues, and present practical recommendations to senior management and other stakeholders.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed.",
+    "study": [
+      "Understand the pre-seen organisation, then respond to the new exam exhibits in the requested professional format.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "BT",
+      "SBR",
+      "AFM",
+      "APM",
+      "ATX",
+      "AAA"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Integrated case study",
+          "marks": 100,
+          "description": "3 compulsory tasks containing 80 technical marks and 20 professional-skills marks in total."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "ACCA releases pre-seen material two weeks before the exam. The live exam supplies additional exhibits and tasks.",
+        "Professional marks assess analysis, commercial acumen, communication, evaluation and scepticism: 4 marks each."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-leader/technical-articles.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ]
+  },
+  "SBR": {
+    "tagline": "Explain complex reporting judgements.",
+    "intro": "Strategic Business Reporting develops decisions at a senior professional level. Apply principles to complex transactions, evaluate ethical issues and explain the implications of financial and non-financial information for stakeholders.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed.",
+    "study": [
+      "Refresh FR, practise written explanations and ethical analysis, and work with spreadsheet-based group questions.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FR",
+      "SBL",
+      "AAA"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "This guide describes SBR-INT. Confirm the appropriate variant, especially if you intend to pursue UK or Irish audit qualifications.",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 50,
+          "description": "2 questions worth 30 and 20 marks. Question 1 includes a preformatted spreadsheet for adjustments to a draft group statement."
+        },
+        {
+          "section": "Section B",
+          "marks": 50,
+          "description": "2 questions worth 25 marks each. There are 4 professional-skills marks within the total 100 marks."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/introduction/intro-to-strategic-business-reporting-sbr-essentials-on-one-page.html"
+      }
+    ]
+  },
+  "AFM": {
+    "tagline": "Advise on complex financial decisions.",
+    "intro": "Advanced Financial Management develops the role of a senior finance executive or adviser. Combine advanced investment appraisal, valuation, acquisitions and treasury techniques with risk analysis, ethical judgement and commercial advice.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed. This is one of four current Options; choose two overall according to your strengths and career direction.",
+    "study": [
+      "Refresh FM and make your assumptions explicit when turning advanced calculations into financial recommendations.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FM",
+      "SBL",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 50,
+          "description": "1 compulsory case or scenario: 40 technical and 10 professional-skills marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 50,
+          "description": "2 compulsory questions, each worth 20 technical and 5 professional-skills marks."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "The 20 professional-skills marks assess communication, analysis and evaluation, commercial acumen and scepticism."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p4/introduction.html"
+      }
+    ]
+  },
+  "APM": {
+    "tagline": "Evaluate performance at a strategic level.",
+    "intro": "Advanced Performance Management asks whether an organisation’s performance systems support its strategy. Evaluate value creation, performance improvement, reporting, technology and management information.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed. This is one of four current Options; choose two overall according to your strengths and career direction.",
+    "study": [
+      "Use the reorganised September 2026 syllabus and assess systems against the organisation’s actual objectives.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "PM",
+      "MA",
+      "SBL",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 50,
+          "description": "1 compulsory case or scenario: 40 technical and 10 professional-skills marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 50,
+          "description": "2 compulsory questions, each worth 20 technical and 5 professional-skills marks."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "The 20 professional-skills marks assess communication, analysis and evaluation, commercial acumen and scepticism."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p5/technical-articles/apm-approach.html"
+      }
+    ]
+  },
+  "ATX": {
+    "tagline": "Move from tax calculation to tax advice.",
+    "intro": "Advanced Taxation develops advice on the tax consequences of complex decisions. The UK overview covers interactions between taxes, lawful planning, client communication and professional ethics.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed. This is one of four current Options; choose two overall according to your strengths and career direction.",
+    "study": [
+      "Refresh the matching TX variant and practise explaining the tax consequences of alternative decisions to a client.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "TX",
+      "SBL",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "This is an ATX-UK overview. Use the corresponding TX-UK foundation and legislation for your sitting. Confirm Raad’s teaching variant.",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "June 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 50,
+          "description": "1 compulsory case or scenario: 40 technical and 10 professional-skills marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 50,
+          "description": "2 compulsory questions, each worth 20 technical and 5 professional-skills marks."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "The 20 professional-skills marks assess communication, analysis and evaluation, commercial acumen and scepticism.",
+        "The UK syllabus described applies to June 2026–June 2027. Check the specified Finance Act and tax tables."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/uk/en/student/exam-support-resources/professional-exams-study-resources/p6/syllabus-study-guide/p6-syllabus-and-study-guide-united-kingdom-uk.html"
+      }
+    ]
+  },
+  "AAA": {
+    "tagline": "Exercise judgement across assurance work.",
+    "intro": "Advanced Audit and Assurance develops the perspective of an audit manager or senior adviser. Evaluate risk, ethics, evidence, quality and reporting in complex engagements and wider assurance work.",
+    "audience": "For students progressing from Applied Skills into advanced professional study. Strong knowledge of the relevant earlier subjects is assumed. This is one of four current Options; choose two overall according to your strengths and career direction.",
+    "study": [
+      "Refresh AA and SBR. ACCA recommends passing SBR before AAA because advanced audit assumes substantial reporting knowledge.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "AA",
+      "FR",
+      "SBR"
+    ],
+    "progressionText": "The papers below show useful subject connections. Later papers develop greater technical depth, analysis and professional judgement; they are not a compulsory exam sequence.",
+    "variant": "This guide describes AAA-INT. UK/Irish audit-qualification routes have specific SBR and AAA variant requirements and additional conditions. Confirm your intended route before booking.",
+    "level": "strategic-professional",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "3 hours 15 minutes",
+      "delivery": "Session computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 50,
+          "description": "1 compulsory case or scenario: 40 technical and 10 professional-skills marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 50,
+          "description": "2 compulsory questions, each worth 20 technical and 5 professional-skills marks."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks.",
+        "The 20 professional-skills marks assess communication, analysis and evaluation, commercial acumen and scepticism."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p7/syllabus-study-guide/p7-international-int-syllabus-study-guide.html"
+      }
+    ]
+  },
+  "FBT": {
+    "tagline": "Understand the business behind the numbers.",
+    "intro": "FBT is the FIA counterpart of BT, sharing its syllabus and exam format while forming part of the Diploma in Accounting and Business pathway. Business and Technology explains how organisations operate through people, structures, governance, technology and information. Understand the responsibilities of finance professionals within the wider business environment.",
+    "audience": "For learners completing the FIA Diploma in Accounting and Business (RQF Level 4), including students progressing from introductory accounting study.",
+    "study": [
+      "Cover all six syllabus areas and connect models, definitions and ethical principles to realistic organisations.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "LW",
+      "AA",
+      "SBL"
+    ],
+    "progressionText": "Complete FBT, FMA and FFA with Foundations in Professionalism for the relevant diploma, subject to ACCA’s award conditions. Eligible students transferring to ACCA can receive exemptions from BT, MA and FA and progress into Applied Skills. A single pass does not complete the diploma.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 76,
+          "description": "46 objective-test questions: 16 worth 1 mark and 30 worth 2 marks."
+        },
+        {
+          "section": "Section B",
+          "marks": 24,
+          "description": "6 multi-task questions worth 4 marks each, one from each main syllabus area."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f1/session-cbe-introduction/bt-essentials.html"
+      }
+    ],
+    "sharedSubject": "BT"
+  },
+  "FMA": {
+    "tagline": "Make management information useful.",
+    "intro": "FMA is the FIA counterpart of MA, sharing its syllabus and exam format while forming part of the Diploma in Accounting and Business pathway. Management Accounting combines costing, data analysis, budgeting, standard costing and performance measurement. Learn how financial and non-financial information helps managers plan, control operations and investigate results.",
+    "audience": "For learners completing the FIA Diploma in Accounting and Business (RQF Level 4), including students progressing from introductory accounting study.",
+    "study": [
+      "Practise costing, budgets and variances, then explain what the results mean for a manager.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "PM",
+      "FM",
+      "APM"
+    ],
+    "progressionText": "Complete FBT, FMA and FFA with Foundations in Professionalism for the relevant diploma, subject to ACCA’s award conditions. Eligible students transferring to ACCA can receive exemptions from BT, MA and FA and progress into Applied Skills. A single pass does not complete the diploma.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 70,
+          "description": "35 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "3 multi-task questions worth 10 marks each: budgeting, standard costing and performance measurement."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/session-cbe-introduction/ma-essentials.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ],
+    "sharedSubject": "MA"
+  },
+  "FFA": {
+    "tagline": "Prepare and understand financial statements.",
+    "intro": "FFA is the FIA counterpart of FA, sharing its syllabus and exam format while forming part of the Diploma in Accounting and Business pathway. Financial Accounting connects double entry with financial-statement preparation and interpretation. Study transactions, adjustments, reconciliations, introductory consolidation and the principles that make financial information useful.",
+    "audience": "For learners completing the FIA Diploma in Accounting and Business (RQF Level 4), including students progressing from introductory accounting study.",
+    "study": [
+      "Practise complete accounts and consolidation workings alongside individual transaction questions.",
+      "Cover the entire current syllabus, practise exam-style questions and review feedback to identify gaps.",
+      "Allow time for understanding, application and timed revision. Practise the digital response tools required for your exam."
+    ],
+    "progression": [
+      "FR",
+      "AA",
+      "SBR"
+    ],
+    "progressionText": "Complete FBT, FMA and FFA with Foundations in Professionalism for the relevant diploma, subject to ACCA’s award conditions. Eligible students transferring to ACCA can receive exemptions from BT, MA and FA and progress into Applied Skills. A single pass does not complete the diploma.",
+    "variant": "",
+    "level": "fia",
+    "reviewed": "2026-09-14",
+    "period": "September 2026–June 2027",
+    "exam": {
+      "duration": "2 hours",
+      "delivery": "On-demand computer-based exam",
+      "sections": [
+        {
+          "section": "Section A",
+          "marks": 70,
+          "description": "35 objective-test questions worth 2 marks each."
+        },
+        {
+          "section": "Section B",
+          "marks": 30,
+          "description": "2 multi-task questions worth 15 marks each: accounts preparation and consolidation."
+        }
+      ],
+      "notes": [
+        "All questions are compulsory. The pass mark is 50%; the total available is 100 marks."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Official ACCA syllabus and exam guidance",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/technical-articles/fa-ffa-structure.html"
+      },
+      {
+        "label": "2026/27 syllabus and study guide (ACCA PDF)",
+        "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/fa_ffa_s26_j27_syllabus_and_study_guide.pdf"
+      }
+    ],
+    "sharedSubject": "FA"
+  }
+}
