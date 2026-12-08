@@ -1,0 +1,898 @@
+{
+  "/assets/v2/faizullah-zwak.jpeg": [
+    {
+      "src": "/assets/optimized/v2/faizullah-zwak-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/faizullah-zwak-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/faizullah-zwak-682.webp",
+      "width": 682
+    }
+  ],
+  "/assets/v2/khaleqdad-mohammadi.jpeg": [
+    {
+      "src": "/assets/optimized/v2/khaleqdad-mohammadi-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/khaleqdad-mohammadi-595.webp",
+      "width": 595
+    }
+  ],
+  "/assets/v2/raad-classroom-learning.jpeg": [
+    {
+      "src": "/assets/optimized/v2/raad-classroom-learning-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/raad-classroom-learning-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/raad-classroom-learning-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v2/raad-classroom-learning-1432.webp",
+      "width": 1432
+    }
+  ],
+  "/assets/v2/raad-focused-study.jpeg": [
+    {
+      "src": "/assets/optimized/v2/raad-focused-study-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/raad-focused-study-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/raad-focused-study-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v2/raad-focused-study-1429.webp",
+      "width": 1429
+    }
+  ],
+  "/assets/v2/raad-kabul-building.jpeg": [
+    {
+      "src": "/assets/optimized/v2/raad-kabul-building-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/raad-kabul-building-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/raad-kabul-building-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v2/raad-kabul-building-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v2/raad-student-community.jpeg": [
+    {
+      "src": "/assets/optimized/v2/raad-student-community-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/raad-student-community-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/raad-student-community-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v2/raad-student-community-1432.webp",
+      "width": 1432
+    }
+  ],
+  "/assets/v2/raad-study-room.jpeg": [
+    {
+      "src": "/assets/optimized/v2/raad-study-room-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/raad-study-room-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/raad-study-room-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v2/raad-study-room-1429.webp",
+      "width": 1429
+    }
+  ],
+  "/assets/v2/zahidullah-zyarmal.jpeg": [
+    {
+      "src": "/assets/optimized/v2/zahidullah-zyarmal-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v2/zahidullah-zyarmal-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v2/zahidullah-zyarmal-935.webp",
+      "width": 935
+    }
+  ],
+  "/assets/v3/musawer-naseri-podcast.jpeg": [
+    {
+      "src": "/assets/optimized/v3/musawer-naseri-podcast-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/musawer-naseri-podcast-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/musawer-naseri-podcast-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/musawer-naseri-podcast-1429.webp",
+      "width": 1429
+    }
+  ],
+  "/assets/v3/student-achievement-01.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-01-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-01-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-01-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-01-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-02.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-02-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-02-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-02-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-02-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-03.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-03-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-03-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-03-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-03-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-04.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-04-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-04-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-04-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-04-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-05.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-05-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-05-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-05-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-05-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-06.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-06-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-06-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-06-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-06-1432.webp",
+      "width": 1432
+    }
+  ],
+  "/assets/v3/student-achievement-07.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-07-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-07-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-07-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-07-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-08.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-08-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-08-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-08-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-08-1431.webp",
+      "width": 1431
+    }
+  ],
+  "/assets/v3/student-achievement-09.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-09-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-09-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-09-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-09-1431.webp",
+      "width": 1431
+    }
+  ],
+  "/assets/v3/student-achievement-10.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-10-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-10-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-10-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-10-1431.webp",
+      "width": 1431
+    }
+  ],
+  "/assets/v3/student-achievement-11.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-11-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-11-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-11-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-11-1431.webp",
+      "width": 1431
+    }
+  ],
+  "/assets/v3/student-achievement-12.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-12-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-12-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-12-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-12-1431.webp",
+      "width": 1431
+    }
+  ],
+  "/assets/v3/student-achievement-13.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-13-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-13-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-13-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-13-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-14.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-14-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-14-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-14-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-14-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-15.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-15-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-15-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-15-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-15-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-16.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-16-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-16-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-16-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-16-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-17.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-17-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-17-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-17-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-17-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v3/student-achievement-18.jpeg": [
+    {
+      "src": "/assets/optimized/v3/student-achievement-18-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-18-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-18-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v3/student-achievement-18-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/v4/nexa-robot.png": [
+    {
+      "src": "/assets/optimized/v4/nexa-robot-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v4/nexa-robot-626.webp",
+      "width": 626
+    }
+  ],
+  "/assets/v4/raad-community-gathering.jpeg": [
+    {
+      "src": "/assets/optimized/v4/raad-community-gathering-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v4/raad-community-gathering-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v4/raad-community-gathering-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v4/raad-community-gathering-1430.webp",
+      "width": 1430
+    }
+  ],
+  "/assets/v5/ahmad-masih-shirzai.png": [
+    {
+      "src": "/assets/optimized/v5/ahmad-masih-shirzai-320.webp",
+      "width": 320
+    },
+    {
+      "src": "/assets/optimized/v5/ahmad-masih-shirzai-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/v5/ahmad-masih-shirzai-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/optimized/v5/ahmad-masih-shirzai-991.webp",
+      "width": 991
+    }
+  ],
+  "/assets/faculty/ahmad-masih-shirzai.png": [
+    {
+      "src": "/assets/optimized/faculty/ahmad-masih-shirzai-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/ahmad-masih-shirzai-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/faculty/ahmad-masih-shirzai.png",
+      "width": 1122
+    }
+  ],
+  "/assets/faculty/bilal-mayar.png": [
+    {
+      "src": "/assets/optimized/faculty/bilal-mayar-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/bilal-mayar-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/faculty/bilal-mayar.png",
+      "width": 1122
+    }
+  ],
+  "/assets/faculty/ramin-khalili.png": [
+    {
+      "src": "/assets/optimized/faculty/ramin-khalili-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/ramin-khalili-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/faculty/ramin-khalili.png",
+      "width": 1122
+    }
+  ],
+  "/assets/faculty/abdul-musawer-naseri.png": [
+    {
+      "src": "/assets/optimized/faculty/abdul-musawer-naseri-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/abdul-musawer-naseri-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/faculty/abdul-musawer-naseri.png",
+      "width": 1086
+    }
+  ],
+  "/assets/faculty/mudaser-naseri.png": [
+    {
+      "src": "/assets/optimized/faculty/mudaser-naseri-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/mudaser-naseri-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/faculty/mudaser-naseri.png",
+      "width": 1122
+    }
+  ],
+  "/assets/student-voices/abdul-wali-naseri.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/abdul-wali-naseri-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/abdul-wali-naseri-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/abdul-wali-naseri.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/student-voices/hassibullah-farsaam.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/hassibullah-farsaam-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/hassibullah-farsaam-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/hassibullah-farsaam.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/student-voices/hilal-karimi.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/hilal-karimi-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/hilal-karimi-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/hilal-karimi.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/student-voices/ahmad-farzad-hussain-zada.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/ahmad-farzad-hussain-zada-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/ahmad-farzad-hussain-zada-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/ahmad-farzad-hussain-zada.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/student-voices/mustafa-safay.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/mustafa-safay-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/mustafa-safay-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/mustafa-safay.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/student-voices/rahman-aqa-haji-zada.jpeg": [
+    {
+      "src": "/assets/optimized/student-voices/rahman-aqa-haji-zada-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/student-voices/rahman-aqa-haji-zada-720.webp",
+      "width": 720
+    },
+    {
+      "src": "/assets/student-voices/rahman-aqa-haji-zada.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/why-raad/acca-2027-seminar.jpeg": [
+    {
+      "src": "/assets/optimized/why-raad/acca-2027-seminar-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/assets/optimized/why-raad/acca-2027-seminar-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/why-raad/acca-2027-seminar.jpeg",
+      "width": 1430
+    }
+  ],
+  "/assets/hero-updates/raad-classroom-session.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/raad-classroom-session-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/raad-classroom-session-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/raad-classroom-session-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/raad-classroom-session.jpeg",
+      "width": 1380
+    }
+  ],
+  "/assets/hero-updates/acca-2027-seminar.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/acca-2027-seminar-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-2027-seminar-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-2027-seminar-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/acca-2027-seminar.jpeg",
+      "width": 1380
+    }
+  ],
+  "/assets/hero-updates/fia-pathway.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/fia-pathway-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/fia-pathway-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/fia-pathway-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/fia-pathway.jpeg",
+      "width": 1379
+    }
+  ],
+  "/assets/hero-updates/acca-pathway.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/acca-pathway-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-pathway-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-pathway-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/acca-pathway.jpeg",
+      "width": 1378
+    }
+  ],
+  "/assets/hero-updates/acca-applied-knowledge.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-knowledge-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-knowledge-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-knowledge-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/acca-applied-knowledge.jpeg",
+      "width": 1378
+    }
+  ],
+  "/assets/hero-updates/acca-applied-skills.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-skills-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-skills-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-applied-skills-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/acca-applied-skills.jpeg",
+      "width": 1378
+    }
+  ],
+  "/assets/hero-updates/acca-strategic-professional.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/acca-strategic-professional-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-strategic-professional-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/acca-strategic-professional-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/acca-strategic-professional.jpeg",
+      "width": 1378
+    }
+  ],
+  "/assets/hero-updates/cia-pathway.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/cia-pathway-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-pathway-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-pathway-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/cia-pathway.jpeg",
+      "width": 1381
+    }
+  ],
+  "/assets/hero-updates/cia-part-1.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-1-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-1-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-1-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/cia-part-1.jpeg",
+      "width": 1162
+    }
+  ],
+  "/assets/hero-updates/cia-part-2.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-2-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-2-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-2-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/cia-part-2.jpeg",
+      "width": 1016
+    }
+  ],
+  "/assets/hero-updates/cia-part-3.jpeg": [
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-3-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-3-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/assets/optimized/hero-updates/cia-part-3-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/assets/hero-updates/cia-part-3.jpeg",
+      "width": 1084
+    }
+  ],
+  "/assets/faculty/abdul-ali-shirzai-speaking.jpeg": [
+    {
+      "src": "/assets/optimized/faculty/abdul-ali-shirzai-speaking-128.webp",
+      "width": 128
+    },
+    {
+      "src": "/assets/optimized/faculty/abdul-ali-shirzai-speaking-448.webp",
+      "width": 448
+    },
+    {
+      "src": "/assets/optimized/faculty/abdul-ali-shirzai-speaking-644.webp",
+      "width": 644
+    }
+  ]
+}
