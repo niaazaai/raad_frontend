@@ -1,0 +1,40 @@
+.home-blog {background:var(--surface-soft);border-top:1px solid var(--line)}
+.raad-blog-heading {display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:38px}
+.raad-blog-heading>div {max-width:680px}
+.raad-blog-heading h2 {font-size:clamp(2.4rem,4vw,3.4rem);line-height:1.1;margin-bottom:18px}
+.raad-blog-heading p {font-size:1.08rem;line-height:1.7;max-width:610px}
+.raad-blog-heading>.button {flex-shrink:0;margin-bottom:5px}
+.raad-blog-track {margin-left:-24px;align-items:stretch;padding-block:6px 16px}
+.raad-blog-slide {flex-basis:33.333333%;padding-left:24px;display:flex}
+.raad-blog-card {width:100%;min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;box-shadow:0 8px 24px #001b4109;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.raad-blog-card:hover {transform:translateY(-4px);border-color:var(--blue);box-shadow:var(--shadow)}
+.raad-blog-card-link {height:100%;display:flex;flex-direction:column;color:inherit}
+.raad-blog-card:focus-within {outline:3px solid var(--blue);outline-offset:-3px}
+.raad-blog-image {position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--surface-soft)}
+.raad-blog-image img {width:100%;height:100%;object-fit:cover;display:block}
+.raad-blog-image>span {position:absolute;left:18px;bottom:17px;background:var(--surface);color:var(--blue);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:.875rem;line-height:1.3;font-weight:700}
+.raad-blog-copy {padding:25px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.raad-blog-copy .raad-blog-date {font-size:.875rem;color:var(--text);line-height:1.5;margin:0 0 12px}
+.raad-blog-copy h3 {font-size:1.45rem;line-height:1.25;letter-spacing:-.02em;color:var(--ink);margin:0 0 15px;overflow-wrap:break-word}
+.raad-blog-copy .raad-blog-excerpt {font-size:1rem;line-height:1.65;margin:0 0 25px}
+.raad-blog-read {font-size:1rem;font-weight:700;color:var(--blue);margin-top:auto;padding-top:18px;border-top:1px solid var(--line);width:100%}
+.raad-blog-controls {display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.raad-blog-position {font-size:1rem;font-variant-numeric:tabular-nums;margin:0}
+.raad-blog-position strong {color:var(--blue)}
+.raad-blog-control-buttons {display:flex;gap:9px}
+.raad-blog-control-buttons button {display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--blue);cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.raad-blog-control-buttons button:hover {border-color:var(--blue);background:var(--surface-soft)}
+.raad-blog-control-buttons button:disabled {opacity:.45;cursor:default}
+.raad-blog-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}
+@media(max-width:1050px){.raad-blog-slide {flex-basis:50%}.raad-blog-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+ .raad-blog-heading {align-items:flex-start;flex-direction:column;gap:22px;margin-bottom:26px}
+ .raad-blog-heading h2 {font-size:2.4rem}
+ .raad-blog-heading p {font-size:1rem}
+ .raad-blog-slide {flex-basis:100%;padding-left:18px}
+ .raad-blog-track {margin-left:-18px}
+ .raad-blog-grid {grid-template-columns:1fr;gap:24px}
+ .raad-blog-copy {padding:23px}
+ .raad-blog-copy h3 {font-size:1.4rem}
+}
+@media(prefers-reduced-motion:reduce){.raad-blog-card,.raad-blog-control-buttons button {transition:none}.raad-blog-card:hover {transform:none}}
