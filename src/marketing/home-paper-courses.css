@@ -1,0 +1,55 @@
+.home-paper-courses {background:var(--surface-soft);border-block:1px solid var(--line)}
+.paper-courses-heading {max-width:760px;margin-bottom:38px}
+.paper-courses-heading h2 {font-size:clamp(2.25rem,3.4vw,3.25rem);line-height:1.15;margin-bottom:19px}
+.paper-courses-heading p {font-size:1.08rem;line-height:1.75}
+.home-paper-course-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.home-paper-course-card {overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:flex;flex-direction:column;box-shadow:0 7px 24px #064f9c08;transition:box-shadow .25s,border-color .25s}
+.home-paper-course-card:hover {border-color:var(--blue);box-shadow:var(--shadow)}
+.paper-course-cover {min-height:185px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:linear-gradient(125deg,#064f9c0f,#4900920a);color:var(--blue);border-bottom:1px solid var(--line)}
+.paper-course-cover strong {font-size:3.6rem;font-weight:800;line-height:1;letter-spacing:-.04em}
+.paper-course-cover span {font-size:.875rem;line-height:1.4}
+.paper-course-cover img {display:block;width:100%;aspect-ratio:5/3;object-fit:cover}
+.paper-course-body {padding:26px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.paper-course-level {font-size:.875rem;font-weight:650;color:var(--blue);margin-bottom:12px}
+.paper-course-body h3 {font-size:1.45rem;line-height:1.3;margin-bottom:15px;overflow-wrap:break-word}
+.paper-course-body>p {font-size:1rem;line-height:1.7;margin-bottom:25px}
+.paper-course-fee {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;width:100%;padding-block:18px;border-top:1px solid var(--line);margin-top:auto}
+.paper-course-fee>span {font-size:.875rem}
+.paper-course-fee>strong {font-size:1rem;color:var(--ink)}
+.paper-course-body>.button {width:100%;justify-content:center;min-height:46px}
+.paper-course-overview {border-bottom:1px solid var(--line)}
+.paper-course-overview-grid {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:70px;align-items:start}
+.paper-course-overview h2 {font-size:clamp(2rem,3.3vw,3rem);line-height:1.15;margin-bottom:22px}
+.paper-course-overview-grid>div>p {font-size:1.08rem;line-height:1.8;margin-bottom:18px}
+.paper-course-overview .text-link {margin-top:10px}
+.paper-course-enrolment {background:var(--surface-soft);border:1px solid var(--line);border-radius:10px;padding:30px}
+.paper-course-enrolment h3 {font-size:1.55rem;line-height:1.3;margin-bottom:18px}
+.paper-course-enrolment dl {margin-bottom:24px}
+.paper-course-enrolment dl>div {padding:14px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.paper-course-enrolment dt {font-size:.875rem;color:var(--text)}
+.paper-course-enrolment dd {font-size:1.05rem;font-weight:650;color:var(--ink);margin:0}
+.paper-course-enrolment .button {max-width:100%;white-space:normal}
+.paper-course-enrolment>p {font-size:.875rem;line-height:1.6;margin-top:18px}
+@media(max-width:1050px){.home-paper-course-grid {grid-template-columns:repeat(2,minmax(0,1fr))}.paper-course-overview-grid {gap:35px}}
+@media(max-width:700px){.paper-course-overview-grid {grid-template-columns:1fr}.paper-course-enrolment {padding:24px}}
+@media(max-width:560px){.home-paper-course-grid {grid-template-columns:1fr;gap:24px}.paper-course-body {padding:24px}.paper-course-cover {min-height:170px}}
+@media(prefers-reduced-motion:reduce){.home-paper-course-card {transition:none}}
+
+/* One frame per card; preserve every logo, title and illustration at its native proportions. */
+.paper-artwork {display:block;position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;isolation:isolate;background:linear-gradient(130deg,#edf1fb,#f7f6fc 56%,#eae5f5)}
+.paper-artwork>.paper-artwork-image {position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:contain;object-position:center}
+.paper-artwork.paper-artwork-fia {background:linear-gradient(145deg,#ebe9fa 0%,#faf9ff 47%,#efeff9 74%,#d7dbf1 100%)}
+.paper-artwork-fia>.paper-artwork-image {-webkit-mask-image:linear-gradient(90deg,transparent 63%,#000 78%),linear-gradient(180deg,transparent 65%,#000 79%);mask-image:linear-gradient(90deg,transparent 63%,#000 78%),linear-gradient(180deg,transparent 65%,#000 79%)}
+.paper-artwork>.paper-artwork-type {position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none}
+.paper-course-cover:has(.paper-artwork) {display:block;min-height:0}
+.paper-legacy-code {font:inherit;color:var(--text);font-weight:400}
+.level-paper-directory>a.level-paper-with-art {display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.level-paper-with-art>.paper-artwork {flex:none;border-bottom:1px solid var(--line)}
+.level-paper-card-caption {display:flex;align-items:flex-start;gap:14px;padding:18px;flex:1}
+.level-paper-card-caption>div {min-width:0}
+.rotating-hero .paper-hero-cover {width:100%;max-width:32rem;justify-self:center}
+@media(max-width:760px) {
+  .rotating-hero .paper-hero-cover {display:block;width:100%;max-width:28rem}
+  .level-paper-card-caption {padding:14px;gap:10px}
+}
+@media(max-width:560px) {.qualification-level-guide .level-paper-directory {grid-template-columns:1fr}}
