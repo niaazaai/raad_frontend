@@ -1,0 +1,106 @@
+/* Preserve the brand's written capitalization in labels as well as body copy. */
+.eyebrow,.photo-caption,.faculty-art-label {text-transform:none}
+.header-inner>.appearance-trigger {width:44px;height:44px;border-radius:50%;transition:background .2s,box-shadow .2s}
+.appearance-trigger:hover {background:var(--surface-soft);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 9%,transparent)}
+.appearance-trigger svg {animation:appearance-icon-enter .3s ease}
+@keyframes appearance-icon-enter {from{opacity:0;transform:rotate(-35deg) scale(.8)}to{opacity:1;transform:none}}
+
+/* Courses share the original wide mega-menu layout and glass treatment. */
+.mega-courses .mega-course-links {gap:12px 28px;align-content:stretch}
+.mega-courses .mega-link {justify-content:center;min-height:62px}
+.mega-courses .mega-link>span {gap:12px}
+.mega-courses .mega-link>span>svg:first-child {color:var(--menu-accent);width:21px;height:21px;flex:none;opacity:.9}
+.mega-courses .mega-feature .eyebrow,.mega-courses .mega-course-note .small-tag {color:var(--menu-accent)}
+.mega-courses .mega-course-note h3 {color:var(--menu-ink)}
+
+/* Opaque brand surfaces keep the original social marks visible in every mode. */
+.site-footer .socials a {width:44px;height:44px;background:#064f9c;border:1px solid #064f9c;box-shadow:0 3px 9px #064f9c20}
+.site-footer .socials a[title=Instagram] {background:#490092;border-color:#490092}
+.site-footer .socials img {filter:brightness(0) invert(1);opacity:1}
+.site-footer .socials a:hover {background:#073b73;border-color:#073b73;transform:translateY(-3px)}
+.site-footer .socials a[title=Instagram]:hover {background:#35006c;border-color:#35006c}
+html[data-appearance=dark] .site-footer .socials a {border-color:#9ec5f0;box-shadow:none}
+html[data-appearance=dark] .site-footer .socials a[title=Instagram] {border-color:#caaff4}
+.contact-copy .socials a {width:auto;height:auto;padding:10px 14px;background:var(--blue);border-color:var(--blue);border-radius:6px;gap:8px}
+
+/* Full-width photographic heroes with a stable, readable foreground. */
+html .rotating-hero,html .rotating-hero.compact {position:relative;isolation:isolate;overflow:hidden;padding:0;background:#082748;color:#fff}
+.page-hero-carousel {position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:center}
+.page-hero-images,.page-hero-shade {position:absolute;inset:0}
+.page-hero-images {z-index:0}
+.page-hero-images>[data-slot=carousel-content],.page-hero-track,.page-hero-slide {height:100%;width:100%}
+.page-hero-track {margin:0;display:flex}
+.page-hero-slide {padding:0;flex:0 0 100%;overflow:hidden}
+.page-hero-slide img {width:100%;height:100%;max-width:none;object-fit:cover;transform:scale(1.02)}
+.page-hero-slide[data-active=true] img {animation:page-hero-drift 18s ease-in-out infinite alternate}
+.rotating-hero[data-running=false] .page-hero-slide img {animation-play-state:paused}
+.page-hero-shade {z-index:1;background:linear-gradient(90deg,#061b35f5 0%,#082748e8 28%,#10244da6 58%,#061b3540 100%),linear-gradient(0deg,#061b35a3,transparent 35%);pointer-events:none}
+html[data-appearance=fusion] .page-hero-shade {background:linear-gradient(100deg,#063e7cf5,#113a75da 30%,#330d609c 62%,#061b3530),linear-gradient(0deg,#061b35a3,transparent 35%)}
+html[data-appearance=motion] .page-hero-shade {background:linear-gradient(108deg,#270e50f2,#173262e8 32%,#08274892 64%,#061b3530),linear-gradient(0deg,#061b35a3,transparent 35%)}
+.page-hero-content {position:relative;z-index:2;width:100%}
+.page-hero-layout {padding-block:70px 32px}
+.page-hero-copy {width:64%;max-width:760px}
+.rotating-hero h1 {font-size:clamp(2.65rem,4.4vw,4.4rem);line-height:1.07;letter-spacing:-.03em;text-wrap:balance;color:#fff;max-width:850px}
+.rotating-hero em {color:#c5dfff}
+.rotating-hero .eyebrow {color:#d2e4ff;font-size:.875rem;line-height:1.5}
+.rotating-hero p {color:#e7eef8;font-size:1.125rem;line-height:1.7}
+.page-hero-copy>p {margin-top:24px;max-width:610px}
+.rotating-hero .actions {margin-top:28px;gap:12px}
+.rotating-hero .button.primary {background:#fff;border-color:#fff;color:#064f9c}
+.rotating-hero .button.secondary {background:#09274755;border-color:#ffffff80;color:#fff;backdrop-filter:blur(8px)}
+.rotating-hero .button:hover {box-shadow:0 8px 24px #0002}
+.page-hero-controls {position:relative;z-index:3;display:flex;align-items:center;gap:20px;padding-block:20px 30px;color:#fff}
+.page-hero-dots {display:flex;gap:4px}
+.page-hero-controls button {display:inline-flex;align-items:center;justify-content:center;color:#fff;border:1px solid #ffffff55;background:#0b234c66;width:44px;height:44px;border-radius:50%;transition:background .2s,border-color .2s}
+.page-hero-controls button:hover {background:#ffffff26;border-color:#fff}
+.page-hero-controls button:focus-visible {outline:3px solid #fff;outline-offset:4px}
+.page-hero-controls button:disabled {opacity:.5;cursor:default}
+.page-hero-dots button {border:0;background:transparent;width:36px}
+.page-hero-dots button span {width:9px;height:9px;border-radius:50%;background:#ffffff65;transition:width .3s,background .3s}
+.page-hero-dots button[aria-current=true] span {width:28px;border-radius:5px;background:#fff}
+.page-hero-count {font-size:1rem;font-variant-numeric:tabular-nums;min-width:55px}
+.page-hero-count>span {opacity:.65;font-size:.875rem}
+.page-hero-buttons {display:flex;gap:8px;margin-left:8px}
+.rotating-hero.compact .page-hero-carousel {min-height:500px}
+.rotating-hero.compact .page-hero-copy {width:70%}
+.rotating-hero :is(.faculty-hero-grid,.staff-profile-grid,.student-profile-grid,.paper-hero-grid) {position:relative;padding-top:55px}
+.rotating-hero :is(.faculty-role,.faculty-credentials,.staff-role,.paper-heading-code,.paper-tagline) {color:#d9e8ff}
+.rotating-hero .faculty-art-label {color:#fff}
+.rotating-hero .staff-profile-intro {background:transparent}
+.rotating-hero .paper-exam-strip {border-color:#ffffff45}
+.rotating-hero .paper-exam-strip :is(dt,dd,svg) {color:#f1f6ff}
+.rotating-hero .paper-hero-photo figcaption {background:#ffffffec;color:#153657}
+.rotating-hero .paper-hero-photo figcaption strong {color:#153657}
+.rotating-hero .help-search {background:#fff;color:#132d50}
+.rotating-hero .help-search input {color:#132d50}
+.rotating-hero .help-popular button {color:#fff}
+.rotating-hero .help-popular>span {color:#dce9fb}
+.rotating-hero .student-profile-summary {border-color:#ffffff50}
+.rotating-hero .student-profile-summary :is(strong,span) {color:#fff}
+.rotating-hero .student-profile-copy>.button {background:#fff;color:#064f9c;border-color:#fff}
+.rotating-hero .article-meta {color:#d5e5ff}
+.rotating-hero.help-intro .page-hero-content>.container {padding-top:60px;padding-bottom:20px}
+.rotating-hero.student-directory-intro .page-hero-content>.container {padding-top:70px;padding-bottom:35px}
+@keyframes page-hero-drift {from{transform:scale(1.02)}to{transform:scale(1.085)}}
+@media(min-width:1600px){.page-hero-carousel{min-height:650px}.rotating-hero.compact .page-hero-carousel{min-height:570px}}
+@media(max-width:1100px){.page-hero-copy,.rotating-hero.compact .page-hero-copy{width:77%}.page-hero-shade{background:linear-gradient(90deg,#061b35f2,#082748d8 40%,#061b3570)}}
+@media(max-width:760px){
+  .page-hero-carousel,.rotating-hero.compact .page-hero-carousel{min-height:530px}
+  .page-hero-copy,.rotating-hero.compact .page-hero-copy{width:100%;max-width:620px}
+  .page-hero-layout{padding-block:55px 25px}
+  .rotating-hero h1{font-size:clamp(2.3rem,7.5vw,3.3rem);line-height:1.1}
+  .rotating-hero p{font-size:1rem;line-height:1.7}
+  .rotating-hero .eyebrow{font-size:.875rem;letter-spacing:.08em}
+  .page-hero-shade{background:linear-gradient(90deg,#061b35f0,#082748ba),linear-gradient(0deg,#061b35a3,transparent)}
+  html[data-appearance=motion] .page-hero-shade,html[data-appearance=fusion] .page-hero-shade{background:linear-gradient(110deg,#271044ed,#082748ce)}
+  .page-hero-controls{gap:12px;padding-bottom:28px}
+  .page-hero-buttons{gap:6px;margin-left:auto}
+  .page-hero-dots{gap:0}.page-hero-dots button{width:30px}
+  .rotating-hero :is(.faculty-hero-grid,.staff-profile-grid,.student-profile-grid,.paper-hero-grid){padding-top:40px}
+  .rotating-hero .paper-hero-photo{display:block;max-width:460px}
+  .rotating-hero .paper-hero-photo>img{aspect-ratio:16/9}
+  .page-hero-controls button{flex-shrink:0}
+}
+@media(max-width:420px){.rotating-hero .actions{align-items:stretch}.rotating-hero .actions .button{width:100%}.page-hero-controls{gap:8px}.page-hero-buttons button{width:40px;height:44px}}
+@media(prefers-reduced-motion:reduce){.page-hero-slide img,.appearance-trigger svg{animation:none!important;transform:none!important}.page-hero-controls *,.mega-courses .mega-link{transition:none!important}}
+html[data-motion=lite] .page-hero-slide img,html[data-page-visible=false] .page-hero-slide img {animation:none}
