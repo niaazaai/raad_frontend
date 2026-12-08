@@ -1,0 +1,130 @@
+{
+  "/courses": {
+    "title": "Professional Development Courses in Kabul | Raad",
+    "description": "Explore finance, accounting, technology and professional skills at Raad in Kabul. Compare learning areas and enquire about course suitability and availability."
+  },
+  "/courses/finance": {
+    "title": "Finance & Accounting Courses in Kabul | Raad",
+    "description": "Explore bookkeeping, financial statement analysis, budgeting and forecasting at Raad in Kabul. Ask about current course content and availability."
+  },
+  "/courses/soft-skills": {
+    "title": "Soft Skills Training in Kabul | Raad",
+    "description": "Explore communication, leadership, teamwork and personal effectiveness at Raad. Find practical soft skills subjects in Kabul and ask about availability."
+  },
+  "/courses/technical-skills": {
+    "title": "Technical Skills Courses in Kabul | Raad",
+    "description": "Compare Excel, QuickBooks, financial modelling and NGO reporting at Raad. Explore practical accounting workflows and ask about course details in Kabul."
+  },
+  "/courses/technology": {
+    "title": "Workplace Technology Courses in Kabul | Raad",
+    "description": "Explore Power BI reporting and everyday digital productivity at Raad. Compare workplace technology skills and enquire about current course arrangements."
+  },
+  "/courses/ai": {
+    "title": "AI Courses for Professionals in Afghanistan | Raad",
+    "description": "Explore supervised AI uses for drafting, research and accounting workflows at Raad. Learn about review and confidentiality, and enquire about availability."
+  },
+  "/courses/marketing": {
+    "title": "Marketing Courses in Kabul | Raad",
+    "description": "Explore digital marketing fundamentals and content planning at Raad in Kabul. Connect audiences, messages and measurement, and ask about availability."
+  },
+  "/courses/other-trainings": {
+    "title": "Career Readiness & Report Writing Courses | Raad",
+    "description": "Explore career readiness and professional report writing at Raad. Present experience honestly, organise evidence clearly and enquire about availability."
+  },
+  "/courses/soft-skills/effective-communication": {
+    "title": "Effective Communication Training in Kabul | Raad",
+    "description": "Explore clear emails, active listening, useful questions and audience awareness at Raad. Read the communication learning areas and enquire about availability."
+  },
+  "/courses/soft-skills/leadership-essentials": {
+    "title": "Leadership Essentials Training | Raad",
+    "description": "Explore shared goals, clear delegation, progress reviews and constructive feedback at Raad. Read the leadership learning areas and ask about availability."
+  },
+  "/courses/soft-skills/teamwork-and-collaboration": {
+    "title": "Teamwork & Collaboration Course | Raad",
+    "description": "Explore role clarity, shared planning, handovers and respectful disagreement at Raad. Find practical collaboration learning areas and enquire about availability."
+  },
+  "/courses/soft-skills/presentation-skills": {
+    "title": "Presentation Skills Training in Kabul | Raad",
+    "description": "Explore focused outlines, readable slides, rehearsal and audience questions at Raad. Plan clearer presentations and enquire about current course availability."
+  },
+  "/courses/soft-skills/time-management": {
+    "title": "Time Management Course for Professionals | Raad",
+    "description": "Explore realistic schedules, meaningful priorities, focused work and routine reviews at Raad. Read practical planning learning areas and ask about availability."
+  },
+  "/courses/soft-skills/problem-solving": {
+    "title": "Problem Solving Skills Course | Raad",
+    "description": "Explore defining problems, checking evidence, comparing options and explaining decisions at Raad. Read practical learning areas and enquire about availability."
+  },
+  "/courses/soft-skills/emotional-intelligence": {
+    "title": "Emotional Intelligence at Work Course | Raad",
+    "description": "Explore self-awareness, thoughtful responses, empathy and respectful feedback at Raad. Read the workplace learning areas and ask about course availability."
+  },
+  "/courses/soft-skills/personal-branding": {
+    "title": "Personal Branding for Professionals | Raad",
+    "description": "Explore honest professional introductions, evidence of strengths and consistent profiles at Raad. Read the learning areas and enquire about course availability."
+  },
+  "/courses/technical-skills/excel-for-data-analysis": {
+    "title": "Excel Training for Data Analysis & Finance | Raad",
+    "description": "Explore Excel training at Raad for organised data, formulas, PivotTables and financial schedules. Ask about current classes, curriculum and software requirements."
+  },
+  "/courses/technical-skills/quickbooks-fundamentals": {
+    "title": "QuickBooks Training in Kabul | Raad",
+    "description": "Explore QuickBooks training at Raad, covering bookkeeping workflows, invoices, bank reconciliation and reports. Ask about current classes and course details."
+  },
+  "/courses/technical-skills/financial-modelling-essentials": {
+    "title": "Financial Modelling Essentials Course | Raad",
+    "description": "Explore linked forecasts, cash flow, assumptions and model checks at Raad. Understand practical financial modelling learning areas and enquire about availability."
+  },
+  "/courses/technical-skills/ngo-financial-reporting": {
+    "title": "NGO Financial Reporting & Management Course | Raad",
+    "description": "Explore donor budgets, expenditure tracking and project reports at Raad. Understand NGO reporting learning areas and enquire about course availability."
+  },
+  "/courses/technology/power-bi-foundations": {
+    "title": "Power BI Training for Finance & Reporting | Raad",
+    "description": "Explore Power BI training at Raad for prepared data, basic models and financial dashboards. Ask about current classes, coverage and product requirements."
+  },
+  "/courses/technology/digital-productivity": {
+    "title": "Digital Productivity Skills Course | Raad",
+    "description": "Explore file organisation, shared documents, version awareness and repeatable workflows at Raad. Read digital productivity learning areas and ask about availability."
+  },
+  "/courses/ai/ai-for-professionals": {
+    "title": "AI for Professionals Course in Afghanistan | Raad",
+    "description": "Explore useful AI instructions, drafting, source checking and confidentiality at Raad. Read supervised workplace learning areas and enquire about availability."
+  },
+  "/courses/ai/ai-for-accounting-workflows": {
+    "title": "AI for Accounting Workflows Course | Raad",
+    "description": "Explore supervised AI support for accounting narratives, process notes and spreadsheet review at Raad. Understand checks and enquire about availability."
+  },
+  "/courses/marketing/digital-marketing-foundations": {
+    "title": "Digital Marketing Foundations Course in Kabul | Raad",
+    "description": "Explore audiences, campaign objectives, digital channels and useful measurement at Raad in Kabul. Read marketing learning areas and enquire about availability."
+  },
+  "/courses/marketing/content-planning": {
+    "title": "Content Planning Course for Marketing Teams | Raad",
+    "description": "Explore audience questions, content themes, calendars and review stages at Raad. Plan purposeful marketing communication and enquire about availability."
+  },
+  "/courses/other-trainings/career-readiness": {
+    "title": "Career Readiness Training in Afghanistan | Raad",
+    "description": "Explore focused CVs, honest interview examples and professional-development goals at Raad. Read career readiness learning areas and enquire about availability."
+  },
+  "/courses/other-trainings/professional-report-writing": {
+    "title": "Professional Report Writing Course | Raad",
+    "description": "Explore report structure, evidence, concise findings and practical recommendations at Raad. Read professional writing learning areas and ask about availability."
+  },
+  "/courses/finance/financial-statement-analysis": {
+    "title": "Financial Statement Analysis Course | Raad",
+    "description": "Explore financial statements, ratios, trends and the limits of interpretation at Raad. Read analysis learning areas and enquire about course availability."
+  },
+  "/courses/finance/budgeting-and-forecasting": {
+    "title": "Budgeting & Forecasting Course | Raad",
+    "description": "Explore operational budgets, cash forecasts, variance explanations and revised plans at Raad. Read the learning areas and enquire about course availability."
+  },
+  "/courses/finance/bookkeeping-and-accounting-fundamentals": {
+    "title": "Bookkeeping & Accounting Fundamentals | Raad",
+    "description": "Explore double entry, journals, ledgers, trial balances and basic financial statements at Raad. Read bookkeeping learning areas and ask about availability."
+  },
+  "/courses/languages": {
+    "title": "Language Courses and Enquiries in Kabul | Raad",
+    "description": "Contact Raad in Kabul about language study. Share your goals and current level, and ask which languages, classes and schedules are available."
+  }
+}
