@@ -1,0 +1,90 @@
+/* A compact card language shared by the student showcase and directory. */
+.success-section .section-heading {margin-bottom:20px}
+.showcase-shell {width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.showcase-carousel {outline-offset:4px}
+.showcase-track {margin-left:0!important;align-items:stretch;touch-action:pan-y pinch-zoom;padding-block:16px 28px}
+.showcase-slide {flex-basis:33.333333%!important;min-width:0;padding-inline:10px!important;display:flex}
+.showcase-card {
+  --card-scale:1;display:flex;flex-direction:column;min-width:0;width:100%;height:100%;overflow:hidden;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;text-decoration:none;
+  box-shadow:0 8px 20px #092b5010;transform:perspective(1200px) scale(var(--card-scale));transform-origin:center;
+  transition:transform 620ms var(--ease-cinematic),opacity 620ms ease,border-color 260ms ease;isolation:isolate;position:relative;
+}
+.showcase-card::after {content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--blue) 20%,transparent);opacity:0;transition:opacity 300ms ease}
+.showcase-card[data-active=false] {--card-scale:.96;opacity:.86}
+.showcase-card[data-active=true] {border-color:color-mix(in srgb,var(--blue) 35%,var(--line));box-shadow:0 12px 25px #064f9c13,0 3px 10px #49009209}
+.showcase-card[data-active=true]::after {opacity:1}
+.showcase-photo {position:relative;aspect-ratio:8/5;overflow:hidden;background:var(--surface-soft);flex:none}
+.showcase-photo img {width:100%;height:100%;display:block;object-fit:cover;transition:transform 420ms var(--ease-cinematic)}
+.showcase-card[href="/success-stories/khaleqdad-mohammadi"] .showcase-photo img {object-fit:contain;background:var(--surface-soft)}
+.showcase-photo::after {content:'';position:absolute;inset:0;pointer-events:none;background:#071c3b;opacity:0;transition:opacity 620ms ease}
+.showcase-card[data-active=false] .showcase-photo::after {opacity:.065}
+.showcase-category {position:absolute;z-index:1;left:14px;bottom:12px;padding:5px 10px;border-radius:5px;background:#fffffff0;color:#064F9C;font-size:.75rem;line-height:1.5;letter-spacing:.055em;font-weight:700;box-shadow:0 2px 8px #0b244812}
+.showcase-copy {padding:20px;display:flex;flex-direction:column;flex:1;gap:15px;min-width:0}
+.showcase-copy-body {transform:translateY(0);transition:transform 600ms var(--ease-cinematic)}
+.showcase-card[data-active=false] .showcase-copy-body {transform:translateY(4px)}
+.showcase-eyebrow {display:block;color:var(--text);font-size:.75rem;line-height:1.45;letter-spacing:.055em;font-weight:600;margin-bottom:9px}
+.showcase-copy :is(h2,h3) {font-size:1.375rem!important;font-weight:650;line-height:1.23!important;letter-spacing:-.018em;min-height:2.46em;margin:0 0 13px!important;color:var(--ink);overflow-wrap:anywhere;text-wrap:pretty}
+.showcase-description {font-size:.875rem!important;color:var(--text);line-height:1.45;margin:10px 0 0!important}
+.showcase-cta {display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:13px;margin-top:auto;font-size:1rem;font-weight:600;line-height:1.4;color:var(--blue);transition:transform 560ms var(--ease-cinematic) 80ms,opacity 560ms ease 80ms}
+.showcase-card[data-active=false] .showcase-cta {transform:translateY(3px);opacity:.85}
+.showcase-cta svg {flex:none;transition:transform 260ms var(--ease-cinematic)}
+.student-card-result {display:flex;gap:14px;align-items:center;min-height:44px}
+.student-card-result>strong {font-size:2.25rem;line-height:1;font-weight:600;letter-spacing:-.035em;color:var(--blue);flex:none}
+.student-card-result>strong>span {font-size:1.1rem;letter-spacing:0;margin-left:2px}
+.student-card-result>strong.student-card-result-word {font-size:1.8rem}
+.student-card-result>span {display:flex;flex-direction:column;gap:1px;color:var(--text);font-size:.875rem;line-height:1.4}
+.student-card-result .student-card-pass {display:inline-flex;align-items:center;gap:4px;color:var(--blue);font-weight:600}
+.student-card-community {color:var(--blue);font-size:1.125rem;margin:0}
+.showcase-controls {display:flex;align-items:center;gap:20px;padding:0 10px;min-width:0}
+.showcase-pagination {display:flex;align-items:center;flex:1;min-width:0;gap:0;max-width:490px}
+.showcase-pagination button {border:0;background:transparent;flex:1;min-width:0;min-height:44px;padding:0 4px;display:grid;align-items:center;cursor:pointer}
+.showcase-pagination-line {height:3px;display:block;border-radius:4px;overflow:hidden;background:var(--line)}
+.showcase-pagination-line>span {display:block;height:100%;background:linear-gradient(90deg,#064F9C,#490092);transform:scaleX(0);transform-origin:left}
+.showcase-pagination button[aria-current=true] .showcase-pagination-line {height:4px;background:color-mix(in srgb,var(--blue) 24%,var(--surface))}
+.showcase-pagination button:hover .showcase-pagination-line {background:color-mix(in srgb,var(--blue) 45%,var(--surface))}
+.showcase-counter {font-variant-numeric:tabular-nums;color:var(--ink);font-size:.9375rem;font-weight:600;margin-left:auto;white-space:nowrap}
+.showcase-counter>span {font-weight:400;color:var(--text)}
+.showcase-buttons {display:flex;gap:7px;flex:none}
+.showcase-buttons button {border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);width:44px;height:44px;display:grid;place-items:center;transition:background 220ms ease,border-color 220ms ease;cursor:pointer}
+.showcase-buttons button:hover {color:var(--blue);background:var(--surface-soft);border-color:var(--blue)}
+.showcase-buttons button:disabled {opacity:.5;cursor:default}
+.showcase-shell :focus-visible,.student-directory-grid .showcase-card:focus-visible {outline:3px solid var(--blue);outline-offset:3px}
+.showcase-card:focus-visible {outline-offset:-4px!important}
+.success-section .success-footnote {width:min(1140px,calc(100% - 84px));max-width:none;font-size:.8125rem!important;margin-top:18px}
+.student-directory-grid {gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.showcase-card[data-card-theme=light] {--surface:#fff;--surface-soft:#edf3fa;--ink:#132d50;--text:#465b74;--line:#d6e2ef;--blue:#064F9C}
+.showcase-card[data-card-theme=dark] {--surface:#141f30;--surface-soft:#1a2940;--ink:#edf3ff;--text:#b8c5d7;--line:#304057;--blue:#99c5ff}
+html:is([data-appearance=dark],[data-appearance=fusion],[data-appearance=motion]) .showcase-pagination-line>span {background:linear-gradient(90deg,#99c5ff,#c1a3ff)}
+@media(hover:hover) and (pointer:fine) and (min-width:1025px) {
+  .showcase-card:hover {translate:0 -5px;border-color:var(--blue);box-shadow:0 14px 28px #064f9c1c}
+  .showcase-card[data-depth-active=true] {transform:perspective(1200px) rotateX(var(--card-rx,0deg)) rotateY(var(--card-ry,0deg)) scale(var(--card-scale));transition-duration:260ms}
+  .showcase-card {transition:transform 620ms var(--ease-cinematic),translate 260ms var(--ease-cinematic),opacity 620ms ease,border-color 260ms ease}
+  .showcase-card:hover .showcase-photo img {transform:scale(1.04)}
+  .showcase-card:hover .showcase-cta svg {transform:translate(4px,-2px)}
+}
+@media(min-width:640px) and (max-width:1099px) {
+  .showcase-shell {width:calc(100% - 40px)}
+  .showcase-slide {flex-basis:48%!important;padding-inline:8px!important}
+  .showcase-copy {padding:18px}
+  .student-directory-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:639px) {
+  .showcase-shell {width:100%}
+  .showcase-track {padding-left:0}
+  .showcase-slide {flex-basis:90%!important;padding-inline:8px!important}
+  .showcase-copy {padding:19px}
+  .showcase-controls {margin-inline:20px;padding:0;gap:8px 18px;flex-wrap:wrap}
+  .showcase-pagination {flex-basis:100%;order:3;max-width:none;overflow-x:auto;scrollbar-width:none}
+  .showcase-pagination button {min-width:44px;min-height:44px;flex:1}
+  .showcase-pagination button:not([data-near=true]) {display:none}
+  .showcase-counter {margin-left:0;margin-right:auto}
+  .showcase-buttons {margin-right:clamp(0px,calc(100vw - 352px),64px)}
+  .success-section .success-footnote {width:calc(100% - 40px);margin-top:10px}
+  .student-directory-grid {grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce) {
+  html .showcase-card,html .showcase-photo img,html .showcase-copy-body,html .showcase-cta {transform:none!important;translate:none!important;scale:none!important}
+  html .showcase-card,html .showcase-photo::after {transition:opacity 150ms ease!important}
+  .showcase-pagination button[aria-current=true] .showcase-pagination-line>span {transform:scaleX(1)!important}
+}
