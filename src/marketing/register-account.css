@@ -1,0 +1,61 @@
+.register-account .account-switch {
+  margin-top: 22px;
+  font-size: 0.95rem;
+}
+
+.register-account .account-switch a {
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.register-account .enquiry-form label {
+  margin-bottom: 0;
+}
+
+.register-account .register-password {
+  position: relative;
+  display: block;
+}
+
+.register-account .register-password input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.register-account .register-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  min-height: 0;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.register-account .field-error {
+  color: #b42318;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.register-account .form-error {
+  margin-bottom: 4px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: #fdecec;
+  color: #b42318;
+}
+
+.register-account .form-error p {
+  color: inherit;
+}
+
+@media (max-width: 800px) {
+  .register-account .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
