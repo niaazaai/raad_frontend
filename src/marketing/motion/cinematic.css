@@ -1,0 +1,157 @@
+/* Motion only. Existing colours, surfaces, typography, spacing and layouts stay authoritative. */
+.raad-cinematic-intro {display:none;position:fixed;inset:0;z-index:var(--layer-route);pointer-events:none;overflow:hidden;background:var(--background);isolation:isolate}
+html[data-intro=playing] .raad-cinematic-intro {display:grid;place-items:center;animation:raad-intro-veil var(--intro-duration) var(--ease-cinematic) both}
+.intro-logo-stage {position:relative;z-index:2;perspective:1000px;animation:raad-logo-resolve var(--intro-duration) var(--ease-cinematic) both}
+.intro-logo-stage img {width:clamp(112px,14vw,180px);height:auto;object-fit:contain;filter:none}
+.intro-ambient {position:absolute;width:min(85vw,850px);height:min(65vh,650px);left:50%;top:50%;translate:-50% -50%;border-radius:50%;background:radial-gradient(ellipse at 35% 40%,#064f9c17,transparent 64%),radial-gradient(ellipse at 68% 60%,#49009214,transparent 63%);animation:raad-intro-ambient var(--intro-duration) ease-in-out both}
+.intro-light-pass {position:absolute;left:25%;top:20%;width:50%;height:60%;border-radius:50%;background:linear-gradient(110deg,transparent 30%,#064f9c12 46%,#49009212 54%,transparent 70%);filter:blur(18px);animation:raad-intro-light var(--intro-duration) var(--ease-cinematic) both}
+@keyframes raad-intro-veil {0%,62%{opacity:1;clip-path:inset(0 0 0 0)}100%{opacity:0;clip-path:inset(0 0 100% 0);visibility:hidden}}
+@keyframes raad-logo-resolve {0%{opacity:0;transform:translateY(8px) scale(.955);filter:blur(5px)}25%,62%{opacity:1;transform:translateY(0) scale(1);filter:blur(0px)}100%{opacity:0;transform:translateY(-6px) scale(1.025);filter:blur(0px)}}
+@keyframes raad-intro-ambient {0%{opacity:0;transform:scale(.94)}38%,70%{opacity:1}100%{opacity:0;transform:scale(1.06)}}
+@keyframes raad-intro-light {0%,16%{opacity:0;transform:translateX(-28%) rotate(-8deg)}35%,62%{opacity:1}100%{opacity:0;transform:translateX(30%) rotate(8deg)}}
+html[data-motion=lite] .intro-light-pass,html[data-motion=lite] .intro-ambient {display:none}
+html[data-motion=lite] .intro-logo-stage {animation:raad-short-logo var(--intro-duration) ease both}
+@keyframes raad-short-logo {0%{opacity:0}25%,65%{opacity:1}100%{opacity:0}}
+
+/* Temporary viewport veils never capture pointer events, scrolling or focus. */
+.cinematic-route-veil,.cinematic-theme-veil {position:fixed;inset:0;z-index:var(--layer-route);pointer-events:none!important;opacity:0;contain:layout paint;overflow:hidden}
+.cinematic-route-veil {background:linear-gradient(108deg,#064f9c70,#064f9c28 55%,#49009214);transform-origin:left center}
+.cinematic-route-veil>span {position:absolute;inset:-20%;pointer-events:none;opacity:calc(var(--motion-intensity)*.18);background:radial-gradient(ellipse at 18% 30%,#064f9c6b,transparent 60%),radial-gradient(ellipse at 78% 70%,#49009260,transparent 65%)}
+.cinematic-route-veil>span+span {rotate:180deg;translate:8% 12%;opacity:calc(var(--motion-intensity)*.08)}
+.cinematic-theme-veil {z-index:var(--layer-route)}
+html[data-theme-transition=true] :is(body,.site-header,.site-footer,.section-neutral,.page-intro,.home-about,.help-intro,.appearance-menu,.paper-panel,.enquiry-form,.entry-card,.course-card,.person-info,.admissions-band,.mega-content,.mobile-sheet,p,h1,h2,h3,a,button,input,textarea) {transition-property:background-color,color,border-color,box-shadow;transition-duration:var(--motion-theme);transition-timing-function:var(--ease-cinematic)}
+html[data-theme-transition=true] .ambient-layer>span {transition:color var(--motion-theme) var(--ease-cinematic),opacity var(--motion-theme) ease}
+
+html .cinema-hero[data-cinematic-hero=true] .cinema-copy-inner,
+html .cinema-hero[data-cinematic-hero=true] .cinema-copy-inner>* {animation:none!important}
+html .cinema-hero[data-cinematic-hero=true] .cinema-slide {transition:opacity var(--motion-normal) var(--ease-cinematic)}
+html .cinema-hero[data-cinematic-hero=true] .cinema-slide[data-active=false] {opacity:.7}
+html .cinema-hero[data-cinematic-hero=true] .cinema-slide[data-active=true] {opacity:1}
+.cinema-hero[data-scene-depth=true] .cinema-images {transform:perspective(1600px) rotateX(var(--hero-rx,0deg)) rotateY(var(--hero-ry,0deg));transform-origin:center;backface-visibility:hidden}
+.cinema-hero[data-scene-depth=true] .cinema-slide img {translate:calc(var(--hero-pointer-x,0px)*.65) calc(var(--hero-pointer-y,0px)*.55 + var(--hero-scroll,0px));scale:calc(1.025 + var(--hero-scrub,0)*.012)}
+.cinema-hero[data-scene-depth=true] .hero-depth {translate:calc(var(--hero-pointer-x,0px)*-1.15) calc(var(--hero-pointer-y,0px)*-.8 + var(--hero-scroll,0px)*.7)}
+.cinema-hero[data-scene-depth=true] .hero-atmosphere {translate:calc(var(--hero-pointer-x,0px)*-.35) calc(var(--hero-scroll,0px)*.35)}
+.cinema-hero[data-scene-depth=true] .cinema-copy-inner {translate:calc(var(--hero-pointer-x,0px)*.16) calc(var(--hero-pointer-y,0px)*.12)}
+[data-cinematic-media=true] {translate:0 var(--media-y,0px);scale:var(--media-scale,1);transform-origin:center}
+.page-atmosphere {--parallax-strength:var(--motion-intensity)}
+.page-atmosphere .ambient-blue {translate:0 calc(var(--scroll-drift)*var(--parallax-strength))}
+.page-atmosphere .ambient-purple {translate:0 calc(var(--scroll-drift)*var(--parallax-strength)*-.7)}
+.page-atmosphere .ambient-fold {translate:0 calc(var(--scroll-drift)*var(--parallax-strength)*.4)}
+
+/* Interactions change motion alone; all existing card/button styles are retained. */
+@media(hover:hover) and (pointer:fine){
+  :is(.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.qualification-level-card,.student-directory-card,.entry-card,.directory-choices>a,.story-founder-grid>a)[data-depth-active=true] {transform:perspective(var(--perspective-standard)) rotateX(var(--card-rx,0deg)) rotateY(var(--card-ry,0deg));transition:transform var(--motion-interaction) var(--ease-cinematic),translate var(--motion-fast) ease,box-shadow var(--motion-normal) ease}
+  .button:hover>svg,.account-signup:hover>svg {translate:3px -1px;transition:translate var(--motion-normal) var(--ease-cinematic)}
+  .site-nav .nav-link {text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;transition:text-decoration-color var(--motion-normal) ease,background-color var(--motion-normal) ease}
+  .site-nav .nav-link:hover {text-decoration-color:currentColor}
+}
+.button:active,.account-signin:active,.account-signup:active {scale:.977;transition:scale var(--motion-fast) ease}
+.button,.account-signin,.account-signup {transition:scale var(--motion-fast) ease,transform var(--motion-normal) var(--ease-cinematic),background-color var(--motion-normal) ease,box-shadow var(--motion-normal) ease}
+.site-nav .mega-content[data-state=open],.team-flyout-content[data-state=open] {animation:raad-menu-reveal var(--motion-menu) var(--ease-cinematic)!important}
+.site-nav .mega-content[data-state=closed],.team-flyout-content[data-state=closed] {animation:raad-menu-exit 200ms var(--ease-exit)!important}
+.mobile-sheet[data-state=open] {animation:raad-mobile-enter var(--motion-menu) var(--ease-cinematic)!important}
+.mobile-sheet[data-state=closed] {animation:raad-mobile-exit 240ms var(--ease-exit)!important}
+.mobile-sheet[data-state=open] .mobile-nav>a,.mobile-sheet[data-state=open] .mobile-nav>[data-slot=accordion] {animation:raad-nav-item var(--motion-menu) var(--ease-cinematic) backwards;animation-delay:var(--stagger-normal)}
+.mobile-sheet[data-state=open] .mobile-nav>:nth-child(2) {animation-delay:70ms}
+.mobile-sheet[data-state=open] .mobile-nav>:nth-child(3) {animation-delay:100ms}
+.mobile-sheet[data-state=open] .mobile-nav>:nth-child(4) {animation-delay:130ms}
+.mobile-sheet[data-state=open] .mobile-nav>:nth-child(5) {animation-delay:160ms}
+.mobile-nav [data-slot=accordion-content][data-state=open]>div>a {animation:raad-nav-item var(--motion-menu) var(--ease-cinematic) backwards}
+.mobile-nav [data-slot=accordion-content][data-state=open]>div>a:nth-child(2) {animation-delay:60ms}
+.mobile-nav [data-slot=accordion-content][data-state=open]>div>a:nth-child(3) {animation-delay:70ms}
+.mobile-nav [data-slot=accordion-content][data-state=open]>div>a:nth-child(n+4) {animation-delay:100ms}
+@keyframes raad-menu-reveal {from{opacity:0;transform:translateY(-6px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes raad-menu-exit {from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-5px)}}
+@keyframes raad-mobile-enter {from{opacity:.2;transform:translateX(24px);clip-path:inset(0 0 0 14%)}to{opacity:1;transform:translateX(0);clip-path:inset(0)}}
+@keyframes raad-mobile-exit {from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(20px)}}
+@keyframes raad-nav-item {from{opacity:.2;translate:12px 0}to{opacity:1;translate:0 0}}
+
+/* Native scrolling and existing sticky readers are preserved. No wheel interception. */
+html {scroll-behavior:smooth}
+html[data-motion=lite] [data-cinematic-media=true],html[data-motion=lite] .cinema-hero[data-scene-depth=true] .cinema-images {translate:none;scale:none;transform:none}
+html[data-motion=lite] .cinema-hero[data-scene-depth=true] :is(.cinema-slide img,.hero-depth,.hero-atmosphere,.cinema-copy-inner) {translate:none;scale:none}
+html[data-motion=lite] .cinematic-route-veil {display:none}
+html[data-page-visible=false] *,html[data-page-visible=false] *:before,html[data-page-visible=false] *:after {animation-play-state:paused!important}
+@media(max-width:900px),(pointer:coarse){
+  [data-depth-active=true] {transform:none!important}
+  .cinema-hero[data-scene-depth=true] .cinema-images {transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html {scroll-behavior:auto}
+  html .raad-cinematic-intro,html .cinematic-route-veil {display:none!important}
+  html *,html *:before,html *:after {animation:none!important;transition:none!important}
+  html [data-cinematic-media=true],html [data-depth-active=true],html .ambient-layer {transform:none!important;translate:none!important;scale:none!important}
+  html .cinema-hero[data-scene-depth=true] :is(.cinema-images,.cinema-slide img,.hero-depth,.hero-atmosphere,.cinema-copy-inner) {transform:none!important;translate:none!important;scale:none!important}
+}
+
+/* One restrained interaction vocabulary across every directory and detail page. */
+html {--hover-rise:-5px}
+.site-header {z-index:var(--layer-header);transition:background-color var(--motion-theme) ease,box-shadow var(--motion-interaction) ease}
+html[data-scrolled=true] .site-header {box-shadow:0 6px 26px #064f9c13}
+.site-nav .mega-content,.team-flyout-content {transform-origin:top center;z-index:var(--layer-dropdown)}
+.site-search-dialog,.mobile-sheet {z-index:var(--layer-modal)}
+.nexa-widget,.nexa-panel {z-index:var(--layer-assistant)}
+body:has(.mobile-sheet,.site-search-dialog) .nexa-widget {visibility:hidden}
+.cinematic-route-veil {inset:0 -12%}
+html[data-route-family=progression] .cinematic-route-veil {background:linear-gradient(100deg,#064f9c80,#064f9c25 60%,#49009210)}
+html[data-route-family=people] .cinematic-route-veil,
+html[data-route-family=editorial] .cinematic-route-veil {background:linear-gradient(180deg,#064f9c40,transparent)}
+html[data-route-family=support] .cinematic-route-veil,
+html[data-route-family=reading] .cinematic-route-veil {background:#064f9c12}
+:is(.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.qualification-level-card,.student-directory-card,.entry-card,.directory-choices>a,.story-founder-grid>a) {
+  transform-origin:center;transition:translate var(--motion-interaction) var(--ease-cinematic),scale var(--motion-interaction) var(--ease-cinematic),transform var(--motion-interaction) var(--ease-cinematic),box-shadow var(--motion-interaction) ease,border-color var(--motion-interaction) ease,background-color var(--motion-theme) ease;
+}
+:is(.person-image,.article-image,.student-directory-photo) {overflow:hidden}
+:is(.person-image,.article-image,.student-directory-photo)>img {transition:transform var(--motion-normal) var(--ease-cinematic)}
+:is(.button,.text-link,.hero-secondary-link,.card-bottom,.student-directory-card p,.success-story-link)>svg {transition:translate var(--motion-interaction) var(--ease-cinematic)}
+@media(hover:hover) and (pointer:fine) and (min-width:1025px) {
+  :is(.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.qualification-level-card,.student-directory-card,.directory-choices>a,.story-founder-grid>a):hover {
+    translate:0 -5px;scale:1.01;border-color:color-mix(in srgb,var(--blue) 40%,var(--line));box-shadow:0 16px 36px #064f9c15;
+  }
+  :is(.person-card,.article-card,.student-directory-card):hover :is(.person-image,.article-image,.student-directory-photo)>img {transform:scale(1.025)}
+  :is(.text-link,.hero-secondary-link):hover>svg,
+  :is(.pathway-card,.student-directory-card):hover :is(.card-bottom,p)>svg {translate:4px 0}
+}
+.motion-filter-grid {position:relative}
+.motion-filter-grid:empty {margin:0}
+.motion-filter-grid>[data-filter-ghost] {pointer-events:none!important}
+.motion-filter-grid[data-filter-animating]>:not([data-filter-ghost]) {position:relative;z-index:1;translate:none!important;scale:none!important}
+.filter-pills button,.student-paper-filters button {transition:background-color var(--motion-interaction),color var(--motion-interaction),border-color var(--motion-interaction),box-shadow var(--motion-interaction)}
+.filter-pills button:active,.student-paper-filters button:active {scale:.98}
+.paper-panel[data-state=active] {animation:raad-content-enter 380ms var(--ease-cinematic)}
+@keyframes raad-content-enter {from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes raad-counter-enter {from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.hero-counter,.page-hero-count {font-variant-numeric:tabular-nums;animation:raad-counter-enter var(--motion-interaction) var(--ease-cinematic)}
+html .page-hero-slide img {animation-duration:26s}
+@keyframes page-hero-drift {from{transform:scale(1.015)}to{transform:scale(1.035)}}
+.rotating-hero[data-scene-depth=true] .page-hero-images {translate:0 var(--hero-scroll,0px);scale:1.025}
+.rotating-hero[data-scene-depth=true] .page-hero-slide img {translate:calc(var(--hero-pointer-x,0px)*.35) calc(var(--hero-pointer-y,0px)*.3)}
+.enquiry-form :is(input,textarea,[data-slot=select-trigger]),.help-search,.student-search {transition:border-color var(--motion-fast),box-shadow var(--motion-fast),background-color var(--motion-theme)}
+.enquiry-form :is(input,textarea,[data-slot=select-trigger]):focus-visible {border-color:var(--blue);outline:2px solid color-mix(in srgb,var(--blue) 55%,transparent);outline-offset:2px;box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 8%,transparent)}
+.form-result,.form-error {animation:raad-content-enter 300ms var(--ease-cinematic)}
+/* Keep the existing assistant artwork; stop perpetual waving and bouncing. */
+html .nexa-robot,html .nexa-robot-hand {animation:none;will-change:auto}
+.nexa-launcher {transition:translate var(--motion-interaction),filter var(--motion-interaction)}
+@media(hover:hover) and (pointer:fine){.nexa-launcher:hover {translate:0 -3px}}
+.nexa-panel[data-state=open] {animation:raad-content-enter var(--motion-menu) var(--ease-cinematic)}
+.nexa-panel[data-state=closed] {animation:raad-menu-exit 160ms ease}
+@media(max-width:1024px),(pointer:coarse) {
+  html [data-depth-active=true] {transform:none!important}
+  html :is(.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.qualification-level-card,.student-directory-card):hover {translate:none;scale:none}
+  .cinema-hero[data-scene-depth=true] .cinema-copy-inner {translate:none}
+}
+@media(max-width:760px) {
+  html .cinema-hero .hero-atmosphere {animation-duration:40s}
+  .cinematic-route-veil {background:#064f9c16!important}
+  /* Reserve the assistant's corner so it cannot cover carousel controls. */
+  html .cinema-hero .hero-controls {width:calc(100% - 76px);flex-wrap:wrap;gap:8px 14px}
+  html .cinema-hero .hero-buttons {margin-left:0}
+  .page-hero-controls {padding-right:76px;flex-wrap:wrap}
+  .page-hero-buttons {margin-left:0}
+}
+html[data-motion=lite] .rotating-hero[data-scene-depth=true] :is(.page-hero-images,.page-hero-slide img) {translate:none;scale:none;transform:none}
+@media(prefers-reduced-motion:reduce) {
+  html :is(.pathway-card,.course-card,.person-card,.article-card,.category-card,.about-link-card,.level-card,.qualification-level-card,.student-directory-card,.entry-card,.directory-choices>a,.story-founder-grid>a),
+  html .rotating-hero[data-scene-depth=true] :is(.page-hero-images,.page-hero-slide img),html .nexa-launcher,
+  html :is(.person-image,.article-image,.student-directory-photo)>img {transform:none!important;translate:none!important;scale:none!important}
+}
