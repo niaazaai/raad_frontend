@@ -1,0 +1,4371 @@
+{
+  "FA1": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "How bookkeeping works",
+        "sourceParagraphs": [
+          41,
+          57
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FA1 begins with the transactions that happen in a business and follows those transactions through the accounting system."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn about common transactions such as sales, purchases, receipts, payments, payroll and petty cash. They also learn about documents such as sales invoices, purchase invoices, credit notes, debit notes, delivery notes and remittance advice."
+          },
+          {
+            "type": "paragraph",
+            "text": "The paper then introduces one of the most important concepts in accounting:"
+          },
+          {
+            "type": "heading",
+            "text": "Double-Entry Bookkeeping"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn that every accounting transaction has two sides. This introduces them to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Debit and credit",
+              "Assets",
+              "Liabilities",
+              "Capital",
+              "Income",
+              "Expenses",
+              "Journal entries",
+              "Ledger accounts"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Understanding debit and credit at FA1 creates the foundation for nearly every financial accounting paper students study later."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          58,
+          70
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The official syllabus is organised around ten major areas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Business transactions and documentation covers sales, purchases, receipts, payments, petty cash, payroll, discounts, sales tax and the documents used to record commercial transactions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Duality of transactions and double-entry bookkeeping introduces the accounting equation, debits, credits, journal entries and the elements of financial statements."
+          },
+          {
+            "type": "paragraph",
+            "text": "Banking system and transactions introduces banking procedures and documents associated with business banking."
+          },
+          {
+            "type": "paragraph",
+            "text": "Payroll introduces the accounting treatment of payroll transactions."
+          },
+          {
+            "type": "paragraph",
+            "text": "General ledger accounts teaches students how transactions move into ledger accounts. Cash and bank covers cash records, bank transactions and petty cash. Sales and credit transactions covers credit customers, receivables, sales returns, customer receipts, discounts and irrecoverable debts. Purchases and credit transactions covers suppliers, payables, purchase returns, supplier payments and discounts. Reconciliations teaches students how accounting records are compared with external records such as bank statements and supplier statements. Preparing the trial balance brings the accounting records together and introduces error identification, correction and suspense accounts."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          71,
+          88
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "After completing FA1, students should be able to understand how a business transaction moves from an original document into the accounting system."
+          },
+          {
+            "type": "paragraph",
+            "text": "They should be able to prepare basic accounting documents, understand and apply debit and credit rules, prepare ledger accounts, record sales and purchases, maintain cash and petty cash records, account for receivables and payables, perform basic reconciliations, prepare a trial balance and identify common bookkeeping errors."
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA identifies capabilities including describing business transactions, applying double-entry bookkeeping, processing payroll, preparing ledger accounts, recording cash, sales and purchases, performing reconciliations and preparing a trial balance."
+          },
+          {
+            "type": "heading",
+            "text": "How FA1 Improves a Student's Knowledge"
+          },
+          {
+            "type": "paragraph",
+            "text": "FA1 transforms accounting from something abstract into a practical system."
+          },
+          {
+            "type": "paragraph",
+            "text": "A student begins to understand why an invoice matters, why two entries are required for a transaction, why the bank statement may be different from the cash book, why customers appear as receivables, why suppliers appear as payables, and why accountants prepare a trial balance."
+          },
+          {
+            "type": "paragraph",
+            "text": "It develops:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Bookkeeping accuracy",
+              "Numerical confidence",
+              "Financial-document awareness",
+              "Debit and credit understanding",
+              "Attention to detail",
+              "Ability to identify accounting errors"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Understanding of accounting controls A secure grasp of transactions, ledgers and double entry gives you a useful base for later financial accounting study."
+          }
+        ]
+      }
+    ]
+  },
+  "MA1": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "How managers use information",
+        "sourceParagraphs": [
+          133,
+          142
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Financial accounting primarily records and reports what has happened financially. Management accounting is concerned with information managers use internally to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Plan",
+              "Control operations",
+              "Measure performance",
+              "Understand costs",
+              "Make decisions"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "MA1 is therefore the student's introduction to accounting as a management tool, rather than only a recording system."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          143,
+          186
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The MA1 syllabus has five major areas."
+          },
+          {
+            "type": "heading",
+            "text": "Nature and Purpose of Cost and Management Accounting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how organisations operate and how accounting information supports management. They study the difference between:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Financial accounting and management accounting",
+              "Data and information",
+              "Internal and external information",
+              "Primary and secondary information"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also learn about the qualities that make information useful."
+          },
+          {
+            "type": "heading",
+            "text": "Transaction Processing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how information enters and moves through accounting and costing systems. They also study coding systems used by organisations to classify transactions efficiently. This introduces concepts such as accounting codes and computerised accounting systems."
+          },
+          {
+            "type": "heading",
+            "text": "Cost Classification and Measurement"
+          },
+          {
+            "type": "paragraph",
+            "text": "One of the most important parts of MA1 is learning that costs can be classified in different ways. Students learn concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Direct costs",
+              "Indirect costs",
+              "Fixed costs",
+              "Variable costs",
+              "Semi-variable costs",
+              "Cost units",
+              "Cost centres",
+              "Profit centres",
+              "Investment centres"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Understanding cost behaviour is essential for later management accounting."
+          },
+          {
+            "type": "heading",
+            "text": "Accounting for Costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how businesses account for:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Materials",
+              "Labour",
+              "Other expenses",
+              "Production costs"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This introduces students to practical issues including inventory, labour remuneration and overhead costs."
+          },
+          {
+            "type": "heading",
+            "text": "Spreadsheets"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA1 also introduces spreadsheets as an accounting and management tool. Students learn spreadsheet concepts such as formulas, functions, cell references, worksheets and workbooks, formatting, sorting, filtering and charts."
+          },
+          {
+            "type": "paragraph",
+            "text": "The official syllabus includes common functions such as SUM, AVERAGE, ROUND and IF, as well as absolute and relative cell references, linking worksheets, protecting spreadsheets, charts, printing and common spreadsheet errors."
+          },
+          {
+            "type": "paragraph",
+            "text": "This means MA1 develops not only accounting knowledge but also useful digital skills."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          187,
+          213
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students develop the ability to understand why management needs information and how accounting information is collected, classified and communicated. They learn how to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Understand organisational information",
+              "Recognise good management information",
+              "Classify costs",
+              "Understand cost behaviour",
+              "Record material and labour costs",
+              "Understand overheads",
+              "Recognise different responsibility centres",
+              "Use spreadsheets",
+              "Interpret charts and accounting information"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The goal is to understand cost information, recognise transaction-processing systems, code data, account for costs and use spreadsheets confidently."
+          },
+          {
+            "type": "heading",
+            "text": "How MA1 Improves Student Knowledge"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA1 changes the way students look at accounting. Instead of seeing accounting only as journals, ledgers and transactions, they begin understanding how accounting information is used by managers. Students begin asking:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "How much does the product cost?",
+              "Which costs change when production increases?",
+              "How much labour was used?",
+              "How much material was consumed?",
+              "What information does management need?",
+              "Which department is responsible for a cost?",
+              "How can spreadsheets help analyse information?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These concepts prepare students for MA2 and later Management Accounting papers."
+          }
+        ]
+      }
+    ]
+  },
+  "FA2": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "From transactions to complete records",
+        "sourceParagraphs": [
+          244,
+          264
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students move beyond simply recording sales, purchases and payments. They begin dealing with more realistic accounting adjustments and financial-reporting issues. These include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Inventory",
+              "Non-current assets",
+              "Depreciation",
+              "Accruals",
+              "Prepayments",
+              "Receivables",
+              "Payables",
+              "Provisions",
+              "Capital",
+              "Finance costs",
+              "Errors",
+              "Reconciliations",
+              "Incomplete accounting records",
+              "Financial statements",
+              "Partnership accounts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          265,
+          357
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FA2 develops eight main capabilities. The topics below group these with practical explanations of important adjustments."
+          },
+          {
+            "type": "heading",
+            "text": "Accounting Principles, Concepts and Characteristics"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn the fundamental ideas underlying accounting. They begin understanding why accounting information is prepared in particular ways rather than simply memorising bookkeeping entries. This develops conceptual accounting knowledge."
+          },
+          {
+            "type": "heading",
+            "text": "Principles and Process of Double-Entry Bookkeeping"
+          },
+          {
+            "type": "paragraph",
+            "text": "FA2 develops the double-entry knowledge learned in FA1. Students study the elements of financial statements and the flow of accounting information from transaction records into financial statements."
+          },
+          {
+            "type": "heading",
+            "text": "Journal Entries and General Ledger Accounts"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students become more confident preparing:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Manual journal entries",
+              "Ledger accounts",
+              "Corrections",
+              "Adjustments"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This strengthens their ability to translate business events into accounting entries."
+          },
+          {
+            "type": "heading",
+            "text": "Recording Transactions and Events"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is one of the largest FA2 areas. Students study accounting for:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sales and purchases",
+              "Cash and bank",
+              "Inventory",
+              "Tangible non-current assets",
+              "Depreciation",
+              "Accrued expenses",
+              "Prepaid expenses",
+              "Accrued income",
+              "Deferred income",
+              "Receivables",
+              "Payables",
+              "Provisions",
+              "Capital",
+              "Finance costs"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These adjustments are extremely important because they introduce students to accrual accounting."
+          },
+          {
+            "type": "heading",
+            "text": "Non-Current Assets and Depreciation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn why assets such as machinery, equipment and property cannot normally be treated in the same way as everyday expenses. They learn concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Cost of non-current assets",
+              "Capital versus revenue expenditure",
+              "Depreciation",
+              "Disposals",
+              "Carrying amount"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These ideas become increasingly important in Financial Accounting and Financial Reporting."
+          },
+          {
+            "type": "heading",
+            "text": "Accruals and Prepayments"
+          },
+          {
+            "type": "paragraph",
+            "text": "FA2 teaches students that accounting profit is not based simply on when cash is received or paid. Expenses and income need to be recognised in the correct accounting period. This introduces students to the accrual basis of accounting, one of the central concepts in financial reporting."
+          },
+          {
+            "type": "heading",
+            "text": "Reconciliations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how to reconcile accounting records and investigate differences. FA2 specifically includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Bank reconciliation",
+              "Payables reconciliation"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This develops both technical accounting knowledge and error-detection skills."
+          },
+          {
+            "type": "heading",
+            "text": "Trial Balance and Correction of Errors"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn to prepare trial balances and deal with accounting errors. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Suspense accounts",
+              "Journal corrections",
+              "Updating ledger accounts",
+              "Correcting the trial balance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Understanding how corrections affect the financial statements."
+          },
+          {
+            "type": "heading",
+            "text": "Preparing Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "One of the biggest differences between FA1 and FA2 is that FA2 requires students to begin preparing financial statements. Students learn how to prepare the:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Statement of Profit or Loss"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Statement of Financial Position",
+              "for a sole trader"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "FA2 also introduces incomplete records, including using mark-ups, margins, ledger accounts and the accounting equation to determine missing information."
+          },
+          {
+            "type": "heading",
+            "text": "Partnership Accounting"
+          },
+          {
+            "type": "paragraph",
+            "text": "FA2 also introduces partnership accounting. Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Partnership agreements",
+              "Partners' salaries",
+              "Interest on capital",
+              "Interest on drawings",
+              "Profit-sharing",
+              "Capital accounts",
+              "Current accounts",
+              "Partnership financial statements",
+              "Admission of a new partner",
+              "Basic treatment of goodwill"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This exposes students to accounting structures beyond a sole trader."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          358,
+          377
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students should be able to maintain a substantially more complete set of financial records."
+          },
+          {
+            "type": "paragraph",
+            "text": "They should understand accounting principles, apply double-entry bookkeeping, prepare journal entries, record accounting adjustments, calculate depreciation, perform reconciliations, correct errors, prepare a trial balance and prepare basic financial statements."
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA also expects candidates to understand and prepare accounting records for partnerships."
+          },
+          {
+            "type": "heading",
+            "text": "How FA2 Improves Student Knowledge"
+          },
+          {
+            "type": "paragraph",
+            "text": "FA2 develops the student's financial-accounting thinking. Students move from:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Recording transactions → Adjusting accounts → Correcting accounts → Preparing financial statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin understanding the relationship between:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Revenue and profit",
+              "Assets and expenses",
+              "Receivables and income",
+              "Payables and expenses",
+              "Cash and accrual accounting",
+              "Depreciation and asset values",
+              "Ledger balances and financial statements"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This provides an essential foundation for FFA/FA – Financial Accounting."
+          }
+        ]
+      }
+    ]
+  },
+  "MA2": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "The decisions this paper helps you make",
+        "sourceParagraphs": [
+          398,
+          411
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "MA2 answers questions such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "How much does it actually cost to produce a product?",
+              "How should overheads be allocated?",
+              "What is the difference between marginal and absorption costing?",
+              "How many units must the business sell to break even?",
+              "What happens to profit when sales volume changes?",
+              "Should a company manufacture a component internally or buy it?",
+              "Which product should be produced when resources are limited?",
+              "Is an investment financially worthwhile?",
+              "How much cash will the company need next month?",
+              "What should a business do with surplus cash?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These are practical management questions."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          412,
+          528
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "MA2 brings together five main areas: management information, cost recording, costing techniques, decision-making and cash management."
+          },
+          {
+            "type": "heading",
+            "text": "Management Information"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how information supports:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Planning",
+              "Control",
+              "Decision-making"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They examine financial and non-financial information and learn about responsibility for costs, profits and investments. Students also develop their knowledge of cost accounting systems, cost classifications, cost units and coding systems."
+          },
+          {
+            "type": "heading",
+            "text": "Cost Recording"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students develop more detailed knowledge of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Materials",
+              "Labour",
+              "Other expenses"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This includes understanding how costs flow through a cost accounting system."
+          },
+          {
+            "type": "heading",
+            "text": "Costing Techniques"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA2 introduces several important costing systems."
+          },
+          {
+            "type": "heading",
+            "text": "Absorption Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how production overheads are absorbed into products. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Overhead allocation",
+              "Overhead apportionment",
+              "Service cost-centre reapportionment",
+              "Overhead absorption rates",
+              "Under-absorption",
+              "Over-absorption"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Marginal Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn the distinction between:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Variable costs",
+              "Fixed costs",
+              "Contribution",
+              "Profit"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also learn how marginal costing differs from absorption costing. These concepts become essential later in Management Accounting and Performance Management."
+          },
+          {
+            "type": "heading",
+            "text": "Job and Batch Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how costs are accumulated when a business produces individual jobs or batches. Examples could include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Construction work",
+              "Printing",
+              "Custom manufacturing",
+              "Special customer orders"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Process Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn costing techniques for continuous production environments. This introduces concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Input",
+              "Output",
+              "Normal loss",
+              "Abnormal loss",
+              "Abnormal gain",
+              "Process costs"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These concepts become significantly more advanced later in FMA/MA."
+          },
+          {
+            "type": "heading",
+            "text": "Service Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how cost units can be developed for services rather than physical products. Examples might include cost per passenger kilometre, patient day, hotel room night or similar service-based units."
+          },
+          {
+            "type": "heading",
+            "text": "Decision-Making"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin learning how management accountants support actual business decisions. The syllabus includes:"
+          },
+          {
+            "type": "heading",
+            "text": "Cost–Volume–Profit Analysis"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Contribution",
+              "Break-even point",
+              "Margin of safety",
+              "Target profit",
+              "Break-even charts",
+              "Profit-volume charts"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This allows students to understand the relationship between costs, sales volume and profit."
+          },
+          {
+            "type": "heading",
+            "text": "Short-Term Decision-Making"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn about:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Limiting factors",
+              "Resource constraints",
+              "Optimal production",
+              "Make-or-buy decisions",
+              "Relevant costs"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These techniques help businesses make decisions when resources are limited."
+          },
+          {
+            "type": "heading",
+            "text": "Investment Appraisal"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA2 introduces students to finance concepts that many beginners find very interesting. Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Simple interest",
+              "Compound interest",
+              "Nominal and effective interest",
+              "Discounting",
+              "Present value",
+              "Net Present Value — NPV",
+              "Internal Rate of Return — IRR",
+              "Payback",
+              "Discounted payback",
+              "Annuities",
+              "Perpetuities"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also learn how to interpret investment-appraisal results when deciding whether an investment is financially viable. This is the student's first substantial introduction to the time value of money."
+          },
+          {
+            "type": "heading",
+            "text": "Cash Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA2 also teaches students that profitable businesses can still fail if they do not manage cash properly. Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Cash",
+              "Cash flows",
+              "Cash receipts",
+              "Cash payments",
+              "Liquidity",
+              "Treasury functions",
+              "Cash forecasts",
+              "Cash budgets",
+              "Cash monitoring",
+              "Short-term investment",
+              "Short-term financing"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The syllabus includes preparing and interpreting cash budgets and understanding how cash management affects business survival."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          529,
+          550
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "After MA2, students should be able to understand and record costs, apply basic costing techniques, calculate product and service costs, analyse contribution and break-even information, support short-term business decisions, perform introductory investment appraisal and understand cash-management principles."
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA summarises the main capabilities as understanding cost classification, recording costs, applying cost-accounting techniques, supporting management decisions and understanding cash management."
+          },
+          {
+            "type": "heading",
+            "text": "How MA2 Improves Student Knowledge"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA2 takes students from understanding costs to using costs to make decisions. That is the major difference between MA1 and MA2. MA1 may teach a student:"
+          },
+          {
+            "type": "paragraph",
+            "text": "“This is a variable cost.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA2 asks:"
+          },
+          {
+            "type": "paragraph",
+            "text": "“If this cost is variable, how will it affect contribution, break-even and the decision management should make?” This develops:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Analytical thinking",
+              "Problem-solving",
+              "Business decision-making",
+              "Cost management",
+              "Financial planning",
+              "Cash-flow awareness",
+              "Investment evaluation",
+              "Management-reporting skills"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These skills create a strong foundation for FMA/MA – Management Accounting."
+          }
+        ]
+      }
+    ]
+  },
+  "BT": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Understanding the organisation",
+        "sourceParagraphs": [
+          617,
+          635
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagine joining a large organisation as an accountant."
+          },
+          {
+            "type": "paragraph",
+            "text": "Understanding debits and credits alone would not be enough. You would also need to understand:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Why the organisation exists",
+              "Who owns it",
+              "Who manages it",
+              "Who its stakeholders are",
+              "How departments interact",
+              "How managers make decisions",
+              "Why governments and economic conditions affect the company",
+              "How technology changes business",
+              "Why organisations need internal controls",
+              "How employees are motivated",
+              "How teams behave",
+              "Why corporate governance matters",
+              "What professional ethics require from you"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          636,
+          732
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BT covers a broad business syllabus. Build understanding across every area."
+          },
+          {
+            "type": "heading",
+            "text": "The Business Organisation and Its External Environment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students first examine what organisations are and why they exist. This includes commercial businesses, public-sector organisations, not-for-profit organisations, NGOs and cooperatives. Students then study stakeholders—the individuals and groups that have an interest in the organisation. Examples include shareholders, employees, customers, suppliers, government, lenders and the wider community. BT introduces stakeholder power and interest and concepts such as the Mendelow matrix."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also examine the external forces affecting businesses, including political, legal, economic, social, demographic, technological, environmental, sustainability and competitive influences."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Inflation can affect costs",
+              "Interest-rate changes can affect financing",
+              "New technology can change accounting systems",
+              "Environmental regulation can change business strategy"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A new competitor can affect profitability. BT teaches students to see accounting within this wider environment."
+          },
+          {
+            "type": "heading",
+            "text": "Organisational Structure, Culture, Governance and Sustainability"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine how businesses are organised internally. They learn about different organisational structures and how authority and responsibility flow through an organisation. Important concepts include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Formal and informal organisations",
+              "Organisational structures",
+              "Centralisation and decentralisation",
+              "Organisational culture",
+              "Corporate governance",
+              "Sustainable business practices"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Corporate Governance"
+          },
+          {
+            "type": "paragraph",
+            "text": "Governance becomes increasingly important throughout ACCA."
+          },
+          {
+            "type": "paragraph",
+            "text": "BT introduces students to questions such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Who should control a company?",
+              "What responsibilities do directors have?",
+              "Why should ownership and management be monitored?",
+              "Why are internal controls important?",
+              "How should organisations balance the interests of different stakeholders?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These foundations later become important in papers such as AA, SBL and AAA."
+          },
+          {
+            "type": "heading",
+            "text": "Business Functions, Regulation and Technology"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students explore the main functions within an organisation and how they interact. These may include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Accounting and finance",
+              "Human resources",
+              "Marketing",
+              "Procurement",
+              "Production and operations",
+              "Information technology"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also examine the accounting and finance function itself."
+          },
+          {
+            "type": "paragraph",
+            "text": "The syllabus covers financial information, financial systems, regulation, financial crime, internal controls and the increasing influence of technology on business."
+          },
+          {
+            "type": "heading",
+            "text": "Technology in BT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modern accountants work with digital systems rather than only paper ledgers. BT therefore introduces students to the role of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Information systems",
+              "Digital technologies",
+              "Data",
+              "Automation",
+              "Financial systems",
+              "Technology-enabled controls"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The objective is not to turn students into programmers. It is to help future accountants understand how technology changes organisations and the finance function."
+          },
+          {
+            "type": "heading",
+            "text": "Leadership and Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "BT introduces the human side of business. Students study the difference between leadership, management and supervision and explore how individuals and teams behave within organisations. Topics include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Leadership",
+              "Management",
+              "Individual behaviour",
+              "Group behaviour",
+              "Team formation",
+              "Team development",
+              "Motivation",
+              "Training",
+              "Learning",
+              "Performance appraisal"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This is highly relevant because professional accountants often progress into positions involving teams, departments and management responsibility."
+          },
+          {
+            "type": "heading",
+            "text": "Personal Effectiveness and Communication"
+          },
+          {
+            "type": "paragraph",
+            "text": "An accountant must be technically competent, but technical knowledge alone does not make someone effective professionally. BT therefore introduces:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Time management",
+              "Personal effectiveness",
+              "Competence",
+              "Personal development",
+              "Conflict",
+              "Conflict resolution",
+              "Business communication"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin learning how professionals communicate and operate effectively within organisations."
+          },
+          {
+            "type": "heading",
+            "text": "Professional Ethics"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ethics is one of the central themes of ACCA."
+          },
+          {
+            "type": "paragraph",
+            "text": "BT introduces the fundamental principles of professional ethical behaviour and examines the role of professional and regulatory organisations in promoting appropriate conduct."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin thinking about situations where professional accountants may face pressure, conflicts of interest or ethical dilemmas. This creates a foundation that continues throughout the ACCA Qualification."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge, skills and interests",
+        "sourceParagraphs": [
+          733,
+          759
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A student who completes BT should have a much stronger understanding of how modern organisations operate. They begin developing:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Business awareness",
+              "Organisational understanding",
+              "Corporate governance awareness",
+              "Ethical judgement",
+              "Communication skills",
+              "Leadership awareness",
+              "Understanding of stakeholder relationships",
+              "Technology awareness",
+              "Internal-control awareness",
+              "Professional behaviour"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Who Will Usually Enjoy BT?"
+          },
+          {
+            "type": "paragraph",
+            "text": "BT often suits students who enjoy:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Business concepts",
+              "Management",
+              "Leadership",
+              "Economics",
+              "Technology",
+              "Human behaviour",
+              "Organisational theory",
+              "Ethical discussions"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "There are calculations in some areas, but BT is predominantly a knowledge, understanding and application paper."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "How to prepare",
+        "sourceParagraphs": [
+          770,
+          780
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cover the whole syllabus, including less familiar topics. Relate concepts and models to realistic organisations. Strong BT preparation therefore requires:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Understanding terminology",
+              "Learning models and frameworks",
+              "Practising scenario questions",
+              "Connecting theory to real organisations",
+              "Practising objective-test questions extensively"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "MA": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Using numbers to support decisions",
+        "sourceParagraphs": [
+          799,
+          814
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Financial accounting primarily communicates financial performance and position."
+          },
+          {
+            "type": "paragraph",
+            "text": "Management accounting provides information inside the organisation to assist managers. For example, management may want to know:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "How much does a product cost?",
+              "How much should we produce?",
+              "Which costs are fixed?",
+              "Which costs are variable?",
+              "Are employees working efficiently?",
+              "Did material cost more than expected?",
+              "Why is actual profit different from budgeted profit?",
+              "Which department is performing better?",
+              "How much should we budget for next year?",
+              "Should we invest in a particular asset?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "MA provides the tools to begin answering these questions."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          815,
+          934
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "The Nature, Source and Purpose of Management Information"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students first learn what management accounting is and why managers need information. The syllabus includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Accounting for management",
+              "Sources of data",
+              "Cost classification",
+              "Presentation of information"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This teaches students that useful management information can come from both financial and non-financial sources."
+          },
+          {
+            "type": "heading",
+            "text": "Data Analysis and Statistical Techniques"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is one major development beyond foundation-level management accounting. Students study techniques that help accountants analyse and forecast information. The syllabus includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sampling methods",
+              "Analytical techniques used in budgeting and forecasting",
+              "Summarising data",
+              "Analysing data",
+              "Spreadsheets"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students may work with averages, trends, relationships between variables and forecasting techniques. This introduces the idea that modern management accountants are also data users and analysts."
+          },
+          {
+            "type": "heading",
+            "text": "Cost Accounting Techniques"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is one of the core areas of MA. Students study how costs are measured and assigned to products and services. Important areas include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Materials",
+              "Labour",
+              "Production overhead",
+              "Absorption costing",
+              "Marginal costing",
+              "Cost-accounting methods",
+              "Alternative costing principles"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Absorption Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how fixed production overhead is absorbed into units of production. This includes concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Overhead absorption rates",
+              "Machine-hour rates",
+              "Labour-hour rates",
+              "Under-absorption",
+              "Over-absorption"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Marginal Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn to separate:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Variable costs",
+              "Fixed costs",
+              "Contribution",
+              "Profit"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Contribution becomes extremely important because it is used in short-term management decisions."
+          },
+          {
+            "type": "heading",
+            "text": "Costing Methods"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students encounter costing methods appropriate to different production environments. These can include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Job costing",
+              "Batch costing",
+              "Process costing",
+              "Service costing"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn that there is no single costing system suitable for every organisation."
+          },
+          {
+            "type": "heading",
+            "text": "Budgeting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Budgeting is one of the largest and most important MA topics. Students learn why organisations prepare budgets and how different functional budgets combine into an overall financial plan. The syllabus includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Nature and purpose of budgeting",
+              "Budget preparation",
+              "Flexible budgets",
+              "Asset budgeting and investment appraisal",
+              "Budgetary control",
+              "Reporting",
+              "Behavioural aspects of budgeting"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "What Students Learn From Budgeting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students may prepare or work with budgets for:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sales",
+              "Production",
+              "Materials",
+              "Labour",
+              "Overheads",
+              "Cash"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They then begin comparing budgets with actual results. This creates the foundation for planning and control."
+          },
+          {
+            "type": "heading",
+            "text": "Investment Appraisal"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA also introduces students to evaluating investments. A business may need to decide whether an investment will generate sufficient financial benefit. Students begin working with relevant investment-appraisal techniques within the level required by the syllabus. This develops financial decision-making skills that are later expanded substantially in Financial Management (FM)."
+          },
+          {
+            "type": "heading",
+            "text": "Standard Costing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Standard costing asks:"
+          },
+          {
+            "type": "paragraph",
+            "text": "What should something have cost, and why was the actual result different?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Businesses can establish standards for:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Materials",
+              "Labour",
+              "Overhead",
+              "Sales"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students then compare actual performance with standards and calculate variances."
+          },
+          {
+            "type": "paragraph",
+            "text": "The current syllabus specifically covers standard-costing systems, variance calculation and analysis, and reconciliation of budgeted and actual profit."
+          },
+          {
+            "type": "heading",
+            "text": "Variance Analysis"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin analysing differences such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Material price differences",
+              "Material usage differences",
+              "Labour rate differences",
+              "Labour efficiency differences",
+              "Sales-related differences"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Instead of simply calculating whether something was higher or lower than expected, students begin thinking about why performance changed. This is one of the first places where accounting becomes a tool for managerial investigation."
+          },
+          {
+            "type": "heading",
+            "text": "Performance Measurement"
+          },
+          {
+            "type": "paragraph",
+            "text": "The final major area examines how organisations measure performance. The syllabus covers:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Performance measurement principles",
+              "Applications of performance measurement",
+              "Cost reduction and value enhancement",
+              "Monitoring performance",
+              "Performance reporting"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin using financial and operational measures to evaluate how well parts of an organisation are performing."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          935,
+          960
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Before MA, a student may look at a cost and ask:"
+          },
+          {
+            "type": "paragraph",
+            "text": "“Where should I record this?”"
+          },
+          {
+            "type": "paragraph",
+            "text": "After MA, the student begins asking:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "“Why did this cost occur?”",
+              "“How will it change if production increases?”",
+              "“Was the cost higher than expected?”",
+              "“Who is responsible for the variance?”",
+              "“How will this affect management's decision?”"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Skills Developed Through MA"
+          },
+          {
+            "type": "paragraph",
+            "text": "MA builds strong analytical skills. Students develop:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Cost analysis",
+              "Budget preparation",
+              "Numerical analysis",
+              "Spreadsheet awareness",
+              "Forecasting",
+              "Variance analysis",
+              "Performance measurement",
+              "Problem-solving",
+              "Interpretation of management information",
+              "Decision-support skills"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These capabilities are useful well beyond the exam."
+          }
+        ]
+      }
+    ]
+  },
+  "FA": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "The purpose of financial accounting",
+        "sourceParagraphs": [
+          991,
+          1002
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Financial accounting provides structured information about:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "What the business owns",
+              "What the business owes",
+              "How much revenue it generated",
+              "How much it spent",
+              "How much profit or loss it made",
+              "How much cash moved through the business",
+              "How much equity belongs to owners"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This information is eventually presented through formal financial statements. FA teaches students how those statements are constructed and interpreted."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          1003,
+          1167
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "The Context and Purpose of Financial Reporting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn why businesses prepare financial statements and who uses them. Different users may include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Investors",
+              "Lenders",
+              "Suppliers",
+              "Management",
+              "Employees",
+              "Government",
+              "Customers"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also begin understanding the regulatory environment surrounding financial reporting."
+          },
+          {
+            "type": "heading",
+            "text": "Accounting Principles, Concepts and Qualitative Characteristics"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Accounting is not simply arithmetic",
+              "Financial information must be useful"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students therefore study the characteristics and concepts that influence how accounting information is prepared and presented. They begin understanding issues such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Relevance",
+              "Faithful representation",
+              "Comparability",
+              "Understandability",
+              "Recognition",
+              "Measurement"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This helps students understand why accounting treatments are used rather than simply memorising entries."
+          },
+          {
+            "type": "heading",
+            "text": "Double-Entry Bookkeeping and Accounting Systems"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students develop their understanding of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Debits",
+              "Credits",
+              "Ledger accounts",
+              "Journal entries",
+              "Accounting systems"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "FA assumes students can move beyond simple transactions and apply double entry across increasingly complex scenarios."
+          },
+          {
+            "type": "heading",
+            "text": "Recording Transactions and Events"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is a major technical section. The current syllabus covers areas including:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sales and purchases",
+              "Cash",
+              "Inventory",
+              "Tangible non-current assets",
+              "Depreciation",
+              "Intangible assets",
+              "Amortisation",
+              "Accruals",
+              "Prepayments",
+              "Accrued income",
+              "Deferred income",
+              "Receivables",
+              "Payables",
+              "Provisions and contingencies",
+              "Capital structure",
+              "Finance costs"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This is where students begin seeing how accounting concepts affect financial statements."
+          },
+          {
+            "type": "heading",
+            "text": "Non-Current Assets"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine assets used by businesses over multiple accounting periods. They learn about:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Asset cost",
+              "Capital expenditure",
+              "Depreciation",
+              "Disposal",
+              "Carrying amount",
+              "Intangible assets",
+              "Amortisation"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These topics later become substantially more sophisticated in Financial Reporting (FR)."
+          },
+          {
+            "type": "heading",
+            "text": "Accrual Accounting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Profit is not the same thing as cash."
+          },
+          {
+            "type": "paragraph",
+            "text": "Revenue and expenses must be recognised in the appropriate accounting period. Students therefore become comfortable with:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Accrued expenses",
+              "Prepayments",
+              "Accrued income",
+              "Deferred income"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This strengthens their understanding of the accrual basis of accounting."
+          },
+          {
+            "type": "heading",
+            "text": "Reconciliations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn to verify and correct accounting records using reconciliations. The current syllabus specifically includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Bank reconciliations",
+              "Payables-account reconciliations"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Reconciliation develops accuracy and investigative thinking—both extremely important accounting skills."
+          },
+          {
+            "type": "heading",
+            "text": "Trial Balance and Correction of Errors"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students work with:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Trial balances",
+              "Accounting errors",
+              "Suspense accounts",
+              "Journal corrections"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They learn that a trial balance can balance and still contain errors, and that accountants need systematic methods for finding and correcting mistakes."
+          },
+          {
+            "type": "heading",
+            "text": "Preparing Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is the central practical outcome of FA. Students learn to prepare financial statements such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Statement of Profit or Loss",
+              "Statement of Financial Position",
+              "Statement of Cash Flows"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The current syllabus also includes disclosure matters, events after the reporting period and incomplete records."
+          },
+          {
+            "type": "heading",
+            "text": "Statement of Profit or Loss"
+          },
+          {
+            "type": "paragraph",
+            "text": "This statement answers:"
+          },
+          {
+            "type": "paragraph",
+            "text": "How did the business perform during the accounting period?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students work with:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Revenue",
+              "Cost of sales",
+              "Gross profit",
+              "Expenses",
+              "Finance costs",
+              "Profit"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Statement of Financial Position"
+          },
+          {
+            "type": "paragraph",
+            "text": "This statement answers:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students work with:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Non-current assets",
+              "Current assets",
+              "Equity",
+              "Current liabilities",
+              "Non-current liabilities"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Statement of Cash Flows"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also begin understanding how cash moved during the period. This is especially important because a business can report accounting profit while simultaneously experiencing cash-flow difficulties."
+          },
+          {
+            "type": "heading",
+            "text": "Basic Consolidated Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students are introduced to group accounting."
+          },
+          {
+            "type": "paragraph",
+            "text": "Instead of looking at them only as separate legal entities, financial reporting may require them to be presented as a group. FA introduces:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Parent companies",
+              "Subsidiaries",
+              "Associates",
+              "Group financial statements",
+              "Basic consolidation adjustments"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For many students, this is their first exposure to one of professional financial reporting's most important areas."
+          },
+          {
+            "type": "heading",
+            "text": "Consolidation Concepts Students Begin Learning"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students start working with concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Goodwill",
+              "Non-controlling interest",
+              "Pre-acquisition reserves",
+              "Post-acquisition reserves",
+              "Intra-group transactions",
+              "Unrealised profit",
+              "Group retained earnings",
+              "Investment in associates"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "At FA level these concepts are introductory, but they become significantly more advanced in FR and eventually SBR."
+          },
+          {
+            "type": "heading",
+            "text": "I. Interpretation of Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "Accountants must also understand what the numbers mean."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students therefore begin analysing financial statements using ratios and other techniques. They may consider areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Profitability",
+              "Liquidity",
+              "Efficiency",
+              "Financial position",
+              "Performance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This begins the transition from preparing accounting information to interpreting it."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Reporting standards and examinable documents",
+        "sourceParagraphs": [
+          1168,
+          1173
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FA introduces students to relevant financial-reporting requirements at an introductory level. ACCA separately publishes examinable documents specifying which financial-reporting material is examinable for each syllabus year."
+          },
+          {
+            "type": "paragraph",
+            "text": "Check the examinable documents for your sitting. Revenue requirements are introduced within the FA syllabus; do not assume that every standard examined in FR or SBR is also examined in FA."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1174,
+          1188
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FA develops some of the most important technical skills in accountancy:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Double-entry accounting",
+              "Financial-statement preparation",
+              "Accounting adjustments",
+              "Error correction",
+              "Reconciliations",
+              "Financial-reporting principles",
+              "Basic IFRS awareness",
+              "Basic consolidation",
+              "Ratio analysis",
+              "Financial interpretation",
+              "Attention to detail"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These skills form the technical foundation for much of a student's future ACCA study."
+          }
+        ]
+      }
+    ]
+  },
+  "LW": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "The legal side of business",
+        "sourceParagraphs": [
+          1320,
+          1328
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Almost every business decision has a legal dimension."
+          },
+          {
+            "type": "paragraph",
+            "text": "A company signs contracts."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Employees have legal rights",
+              "Companies issue shares",
+              "Directors have duties"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Businesses may become insolvent. Fraud and financial crime can create serious legal consequences. LW gives accountants the ability to understand this legal environment."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "English variant: syllabus areas",
+        "sourceParagraphs": [
+          1343,
+          1386
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "The Legal System"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the court system",
+              "sources of law",
+              "legislation",
+              "case law",
+              "the basic structure of the legal system"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "The Law of Obligations"
+          },
+          {
+            "type": "paragraph",
+            "text": "This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "contract law",
+              "tort law"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn when agreements become legally enforceable, what happens when contracts are breached, and how civil liability can arise."
+          },
+          {
+            "type": "heading",
+            "text": "Employment Law"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "employment contracts",
+              "employee rights",
+              "dismissal",
+              "redundancy"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Formation of Business Organisations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn about different business structures, including:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "sole traders",
+              "partnerships",
+              "companies",
+              "agency relationships"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Company Capital and Financing"
+          },
+          {
+            "type": "paragraph",
+            "text": "This area introduces:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "share capital",
+              "loan capital",
+              "company financing",
+              "the legal rules affecting capital"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Management and Administration of Companies"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn about:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "directors",
+              "company officers",
+              "meetings",
+              "corporate decision-making",
+              "regulation"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Insolvency"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn what happens when a company can no longer meet its obligations."
+          },
+          {
+            "type": "heading",
+            "text": "Corporate Fraud and Criminal Behaviour"
+          },
+          {
+            "type": "paragraph",
+            "text": "The final part of the syllabus considers fraudulent and criminal conduct in business."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1387,
+          1396
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "LW helps students develop:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "legal awareness",
+              "business judgement",
+              "contract awareness",
+              "understanding of corporate structures",
+              "knowledge of directors’ responsibilities",
+              "awareness of fraud and insolvency",
+              "the ability to recognise when professional legal advice is needed"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This is especially useful for accountants working with contracts, companies, employees, governance and commercial transactions."
+          }
+        ]
+      }
+    ]
+  },
+  "PM": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "From information to action",
+        "sourceParagraphs": [
+          1425,
+          1435
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A management accountant should not simply report numbers. They should be able to answer questions such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Why are costs increasing?",
+              "Which product should we prioritise?",
+              "Should we manufacture internally or outsource?",
+              "What selling price should we charge?",
+              "Why did actual performance differ from budget?",
+              "Is one division performing better than another?",
+              "How should management measure success?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "PM develops the techniques needed to answer these questions."
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          1436,
+          1481
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Management Information and Technology"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modern performance management depends heavily on information. Students consider:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "management information systems",
+              "digital technology",
+              "data",
+              "information quality",
+              "big data",
+              "data analytics"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA specifically emphasises the role that information systems and technology play in measuring and managing organisational performance."
+          },
+          {
+            "type": "heading",
+            "text": "Specialist Cost and Management Accounting Techniques"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students build on MA knowledge and study more sophisticated costing approaches."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students must understand the implications of the results for management."
+          },
+          {
+            "type": "heading",
+            "text": "Decision-Making Techniques"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn techniques used in real business decisions, including areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "relevant costing",
+              "limiting factors",
+              "pricing",
+              "make-or-buy decisions",
+              "decisions under risk and uncertainty"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A major objective is to help management use scarce resources efficiently."
+          },
+          {
+            "type": "heading",
+            "text": "Budgeting and Control"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "budgeting techniques",
+              "planning",
+              "flexible budgeting",
+              "quantitative analysis",
+              "behavioural issues",
+              "the limitations of traditional budgets"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also study standard costing and variance analysis. The purpose is not simply to calculate variances, but to understand:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "why they occurred",
+              "who may be responsible",
+              "what management should do next"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Performance Measurement"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine financial and non-financial performance. This can include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "profitability",
+              "efficiency",
+              "quality",
+              "customer measures",
+              "divisional performance",
+              "broader organisational performance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also begin considering the difficulty of controlling decentralised or divisionalised organisations."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1482,
+          1492
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "MA introduces how management accounting information is produced. PM develops how it is used to interpret results, evaluate alternatives and recommend action."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students become better at:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "interpreting information",
+              "making recommendations",
+              "evaluating alternatives",
+              "identifying operational problems",
+              "linking calculations to business decisions"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "TX": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "UK variant: syllabus areas",
+        "sourceParagraphs": [
+          1530,
+          1575
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "This is an educational overview of TX-UK. Use the syllabus, tax tables and Finance Act specified for your sitting; it does not describe Afghan tax law."
+          },
+          {
+            "type": "heading",
+            "text": "The UK Tax System and Administration"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the purpose of taxation",
+              "direct and indirect taxes",
+              "the structure of the tax system",
+              "tax authorities",
+              "tax administration",
+              "filing obligations",
+              "payment dates",
+              "penalties",
+              "compliance",
+              "professional ethics"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The syllabus also distinguishes tax avoidance from tax evasion."
+          },
+          {
+            "type": "heading",
+            "text": "Income Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how income tax applies to individuals. This may include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "employment income",
+              "self-employment",
+              "property income",
+              "investment income",
+              "pensions",
+              "personal allowances"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "National Insurance Contributions"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study NIC consequences for individuals and employment."
+          },
+          {
+            "type": "heading",
+            "text": "Capital Gains Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how gains arising from disposals of assets may be taxed and how exemptions and reliefs operate."
+          },
+          {
+            "type": "heading",
+            "text": "Inheritance Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study taxation relating to lifetime transfers and estates."
+          },
+          {
+            "type": "heading",
+            "text": "Corporation Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how companies calculate taxable profits and corporation-tax liabilities."
+          },
+          {
+            "type": "heading",
+            "text": "Value Added Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students develop knowledge of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "VAT registration",
+              "taxable supplies",
+              "input and output VAT",
+              "VAT liabilities",
+              "relevant administrative rules"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Tax Planning and Professional Judgement"
+          },
+          {
+            "type": "paragraph",
+            "text": "TX is not purely a calculation paper."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students increasingly need to understand the effect of different decisions and provide basic advice. ACCA notes that higher-skill TX-UK questions can combine multiple taxes or multiple syllabus areas."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1576,
+          1585
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students begin seeing business decisions through a tax perspective. For example:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Should a person operate as an employee or self-employed individual?",
+              "Should profits be retained or distributed?",
+              "What are the tax consequences of selling an asset?",
+              "When must a return be filed?",
+              "What happens if tax obligations are not met?",
+              "How can legitimate tax planning affect a decision?"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "FR": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          1609,
+          1665
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Conceptual and Regulatory Framework"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study the foundations behind financial reporting. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the Conceptual Framework",
+              "recognition",
+              "measurement",
+              "qualitative characteristics",
+              "IFRS regulation",
+              "the IASB",
+              "the wider regulatory environment"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The current syllabus also includes awareness of the role of the International Sustainability Standards Board."
+          },
+          {
+            "type": "heading",
+            "text": "Accounting for Transactions Under IFRS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students apply relevant accounting standards to a variety of transactions. Read these topics with the current examinable documents, which define the standards and depth assessed:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "non-current assets",
+              "impairment",
+              "intangibles",
+              "inventory",
+              "revenue",
+              "leases",
+              "financial instruments",
+              "provisions",
+              "taxation",
+              "government grants",
+              "events affecting financial statements"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Single-Entity Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students prepare and adjust the financial statements of individual entities. They need to understand how accounting standards affect:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "profit",
+              "assets",
+              "liabilities",
+              "equity",
+              "disclosures"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Business Combinations and Consolidation"
+          },
+          {
+            "type": "paragraph",
+            "text": "FR introduces much deeper group accounting than FA. Students learn concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "parent companies",
+              "subsidiaries",
+              "associates",
+              "goodwill",
+              "non-controlling interests",
+              "pre- and post-acquisition reserves",
+              "intra-group transactions",
+              "unrealised profits",
+              "consolidated financial statements"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA identifies business combinations and consolidated financial statements as an important part of the FR exam."
+          },
+          {
+            "type": "heading",
+            "text": "Analysis and Interpretation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students analyse financial statements rather than merely prepare them. This involves ratios and interpretation relating to areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "profitability",
+              "liquidity",
+              "efficiency",
+              "financial position",
+              "business performance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students must explain what the numbers mean and recognise limitations in financial analysis."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1666,
+          1679
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FR develops understanding of why accounting treatments are required, how IFRS affects the statements and how users interpret the results."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students develop:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "IFRS application skills",
+              "financial-statement preparation",
+              "group-accounting skills",
+              "analysis",
+              "professional judgement",
+              "technical financial-reporting knowledge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "AA": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          1710,
+          1764
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ACCA structures AA around five major technical areas."
+          },
+          {
+            "type": "heading",
+            "text": "Audit Framework and Regulation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the purpose of audit",
+              "assurance engagements",
+              "external audit",
+              "internal audit",
+              "corporate governance",
+              "professional ethics",
+              "auditor independence",
+              "auditor regulation",
+              "quality management"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students also begin working with International Standards on Auditing. ACCA specifically includes corporate governance, ethics and professional conduct within the scope of AA."
+          },
+          {
+            "type": "heading",
+            "text": "Planning and Risk Assessment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before auditors test transactions, they must understand the entity and identify where material misstatements could arise. Students therefore learn:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "audit planning",
+              "understanding the entity",
+              "materiality",
+              "audit risk",
+              "business risk",
+              "fraud considerations",
+              "risk of material misstatement"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Internal Control"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how organisations establish controls to protect assets and produce reliable information. They study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "control systems",
+              "control deficiencies",
+              "IT controls",
+              "tests of controls",
+              "recommendations for improvement"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Explain the control weakness, its consequence and a practical recommendation for the organisation described."
+          },
+          {
+            "type": "heading",
+            "text": "Audit Evidence"
+          },
+          {
+            "type": "paragraph",
+            "text": "An auditor must obtain sufficient appropriate evidence. Students learn about:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "audit procedures",
+              "substantive testing",
+              "sampling",
+              "external confirmations",
+              "analytical procedures",
+              "documentation",
+              "evidence obtained from different sources"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA expects students to understand the work and evidence required to meet audit objectives and the application of ISAs."
+          },
+          {
+            "type": "heading",
+            "text": "Review and Reporting"
+          },
+          {
+            "type": "paragraph",
+            "text": "The audit eventually leads to a conclusion. Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "subsequent events",
+              "going concern",
+              "written representations",
+              "final review",
+              "auditor reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1765,
+          1781
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AA develops:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "professional scepticism",
+              "risk awareness",
+              "internal-control evaluation",
+              "audit planning",
+              "evidence evaluation",
+              "professional ethics",
+              "written communication",
+              "analytical thinking"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This is highly useful not only for external audit but also for:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "internal audit",
+              "risk",
+              "compliance",
+              "finance",
+              "governance",
+              "controls"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "FM": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          1811,
+          1889
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Financial Management Function"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the role of the finance manager",
+              "financial objectives",
+              "corporate objectives",
+              "stakeholder interests",
+              "how finance supports business strategy"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Financial Management Environment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Businesses do not make financial decisions in isolation. Students therefore study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "economic conditions",
+              "interest rates",
+              "financial markets",
+              "financial institutions",
+              "money markets",
+              "external influences on financial decisions"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Working Capital Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "Working capital concerns short-term business finance."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study management of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "inventory",
+              "receivables",
+              "payables",
+              "cash",
+              "short-term funding",
+              "liquidity",
+              "against"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Investment Appraisal"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is one of the largest FM areas. Students evaluate long-term investments using techniques such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Net Present Value",
+              "Internal Rate of Return",
+              "Payback",
+              "discounted cash flow",
+              "relevant cash-flow analysis"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also consider:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "inflation",
+              "taxation",
+              "risk",
+              "capital rationing",
+              "asset replacement",
+              "lease-versus-buy decisions"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Business Finance"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study where businesses obtain money. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "equity finance",
+              "debt finance",
+              "retained earnings",
+              "short- and long-term finance",
+              "cost of capital",
+              "capital structure",
+              "financing of smaller businesses"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students begin understanding concepts such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "WACC",
+              "cost of equity",
+              "cost of debt",
+              "gearing"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Business Valuation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn why businesses and financial securities need to be valued. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "share valuation",
+              "debt valuation",
+              "relevant valuation models"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "They also examine concepts linked to market efficiency."
+          },
+          {
+            "type": "heading",
+            "text": "Risk Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "Businesses face financial risk. FM introduces students to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "foreign-exchange risk",
+              "interest-rate risk",
+              "hedging",
+              "methods of reducing financial exposure"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students are expected to understand practical approaches to financial risk management."
+          },
+          {
+            "type": "heading",
+            "text": "Employability and Technology Skills"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modern finance professionals must be able to use technology effectively. Practise using the exam workspace, spreadsheets and word-processing tools to prepare clear answers."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          1890,
+          1907
+        ],
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "why one source of finance may be better than another",
+              "how investment projects are evaluated",
+              "how interest and exchange rates affect companies",
+              "how cash should be managed",
+              "how companies are valued",
+              "how financial risk can be controlled"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "FM develops:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "corporate-finance knowledge",
+              "financial modelling",
+              "investment analysis",
+              "valuation",
+              "cash-flow analysis",
+              "risk management",
+              "commercial judgement",
+              "decision-making"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "SBL": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Working through a business case",
+        "sourceParagraphs": [
+          2020,
+          2041
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagine that you are working as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "a finance director",
+              "a senior consultant",
+              "a business adviser",
+              "a chief financial officer",
+              "a strategy adviser",
+              "a senior manager"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "You may receive information about an organisation facing problems such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "weak corporate governance",
+              "new competitors",
+              "cybersecurity threats",
+              "poor internal control",
+              "strategic uncertainty",
+              "technological disruption",
+              "financial pressure",
+              "risk-management failures",
+              "resistance to organisational change"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          2042,
+          2153
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Eight technical areas connect through the business case. Professional and digital skills run throughout the examination."
+          },
+          {
+            "type": "heading",
+            "text": "Leadership"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "leadership qualities",
+              "responsible leadership",
+              "leadership styles",
+              "organisational culture",
+              "professionalism",
+              "ethical behaviour",
+              "acting in the public interest"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Evaluate how leaders behave in the organisation described and recommend practical improvements."
+          },
+          {
+            "type": "heading",
+            "text": "Governance"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students develop a sophisticated understanding of corporate governance. Areas include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "agency relationships",
+              "stakeholders",
+              "corporate responsibility",
+              "governance systems",
+              "boards of directors",
+              "board committees",
+              "reporting to stakeholders",
+              "governance in different types of organisations"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students may need to evaluate whether an organisation's governance arrangements are effective and recommend improvements."
+          },
+          {
+            "type": "heading",
+            "text": "Strategy"
+          },
+          {
+            "type": "paragraph",
+            "text": "Strategy is central to SBL."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students consider:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "strategic position",
+              "external environment",
+              "competition",
+              "resources and capabilities",
+              "strategic choices",
+              "business models",
+              "implementation"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students may use strategic models, but ACCA expects them to apply the model to the scenario rather than simply reproduce memorised theory."
+          },
+          {
+            "type": "heading",
+            "text": "Risk"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine strategic and operational risks and how those risks should be managed. Topics include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "risk identification",
+              "risk assessment",
+              "risk appetite",
+              "risk registers",
+              "risk monitoring",
+              "risk mitigation",
+              "risk culture",
+              "organisational approaches to risk management"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The syllabus expects students to evaluate risk in relation to the actual organisation rather than treating risk as a generic checklist."
+          },
+          {
+            "type": "heading",
+            "text": "Technology and Data Analytics"
+          },
+          {
+            "type": "paragraph",
+            "text": "This has become an increasingly important SBL area. The current syllabus includes subjects such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "cloud technology",
+              "mobile and smart technologies",
+              "big data",
+              "data analytics",
+              "artificial intelligence",
+              "machine learning",
+              "robotics",
+              "e-business",
+              "cybersecurity",
+              "information-system controls"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students are expected to understand both:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the opportunities technology creates",
+              "the strategic, control, ethical and security risks it creates"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "For example, an organisation may want to introduce AI. An SBL student might need to evaluate:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the expected benefits",
+              "data requirements",
+              "implementation risks",
+              "ethical implications",
+              "cybersecurity concerns",
+              "staff impact",
+              "whether the project supports corporate strategy"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Organisational Control and Audit"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine the systems an organisation uses to maintain control. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "internal control",
+              "management control",
+              "internal audit",
+              "compliance",
+              "assurance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The current syllabus includes evaluation of internal-control systems and whether information provided to management is adequate for managing risk and control."
+          },
+          {
+            "type": "heading",
+            "text": "Finance in Planning and Decision-Making"
+          },
+          {
+            "type": "paragraph",
+            "text": "SBL is not intended to duplicate Financial Management, but senior leaders need financial understanding. Students use financial information when:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "evaluating strategy",
+              "analysing business performance",
+              "making investment decisions",
+              "considering funding",
+              "assessing strategic alternatives"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The emphasis is on the business implication of financial information."
+          },
+          {
+            "type": "heading",
+            "text": "Enabling Success and Change Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "A strategy may look excellent on paper but fail during implementation. SBL therefore examines matters such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "organisational change",
+              "project management",
+              "talent",
+              "business processes",
+              "innovation",
+              "barriers to successful implementation"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn that successful strategy requires people, systems and organisational structures capable of delivering it."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Professional skills",
+        "sourceParagraphs": [
+          2154,
+          2165
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "There are 20 professional-skills marks. ACCA assesses five skills:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Analysis",
+              "Commercial acumen",
+              "Communication",
+              "Evaluation",
+              "Scepticism"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Each is worth four marks."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "Knowledge and practical skills",
+        "sourceParagraphs": [
+          2176,
+          2189
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students develop:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "strategic thinking",
+              "leadership judgement",
+              "commercial awareness",
+              "risk awareness",
+              "ethical reasoning",
+              "business analysis",
+              "professional communication",
+              "technology awareness",
+              "governance knowledge",
+              "decision-making"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "SBR": {
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Explaining your professional judgement",
+        "sourceParagraphs": [
+          2198,
+          2210
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "SBR rewards clear written explanations as well as calculations."
+          },
+          {
+            "type": "paragraph",
+            "text": "Explain the relevant principle, apply it to the facts and discuss the implications for users of financial statements."
+          },
+          {
+            "type": "paragraph",
+            "text": "Consider questions such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Why should an item be recognised?",
+              "Does a transaction meet the definition of an asset?",
+              "Has management applied an accounting standard appropriately?",
+              "What are the ethical implications?",
+              "How does the accounting treatment affect investors?"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "syllabus",
+        "title": "International variant: syllabus areas",
+        "sourceParagraphs": [
+          2211,
+          2279
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The principal areas include:"
+          },
+          {
+            "type": "heading",
+            "text": "Fundamental Ethical and Professional Principles"
+          },
+          {
+            "type": "paragraph",
+            "text": "SBR recognises that financial reporting involves judgement. Students examine:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "ethical behaviour",
+              "professional conduct",
+              "management bias",
+              "financial-reporting manipulation",
+              "responsibilities of professional accountants"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The current syllabus specifically requires candidates to evaluate ethical and professional behaviour in the preparation of corporate reports."
+          },
+          {
+            "type": "heading",
+            "text": "Financial Reporting Framework"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine the Conceptual Framework for Financial Reporting in depth. They study ideas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "recognition",
+              "derecognition",
+              "measurement",
+              "materiality",
+              "presentation",
+              "disclosure",
+              "qualitative characteristics",
+              "the definitions of assets, liabilities, income and expenses"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This helps students deal with difficult transactions where simply memorising an IFRS rule is not enough."
+          },
+          {
+            "type": "heading",
+            "text": "Reporting Financial Performance"
+          },
+          {
+            "type": "paragraph",
+            "text": "SBR covers complex accounting treatments across a wide range of IFRS Accounting Standards. Current syllabus areas include subjects such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "revenue",
+              "non-current assets",
+              "financial instruments",
+              "leases",
+              "employee benefits",
+              "income taxes",
+              "provisions",
+              "events after the reporting period",
+              "share-based payment",
+              "fair-value measurement",
+              "other reporting issues"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Group Financial Statements"
+          },
+          {
+            "type": "paragraph",
+            "text": "SBR develops consolidation far beyond FA and FR. Students work with areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "subsidiaries",
+              "associates",
+              "joint arrangements",
+              "business combinations",
+              "foreign operations",
+              "changes in group structure",
+              "group cash-flow statements",
+              "complex consolidation issues"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Professional judgement becomes particularly important in deciding how relationships and transactions should be reported."
+          },
+          {
+            "type": "heading",
+            "text": "Interpretation for Different Stakeholders"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students must understand what financial and non-financial information means to different users. For example:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "investors",
+              "lenders",
+              "management",
+              "regulators",
+              "other stakeholders"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The same information can have different implications depending on the user's perspective."
+          },
+          {
+            "type": "heading",
+            "text": "Current and Future Developments in Reporting"
+          },
+          {
+            "type": "paragraph",
+            "text": "SBR also examines emerging and changing financial-reporting issues."
+          },
+          {
+            "type": "paragraph",
+            "text": "ACCA expects awareness of developments in regulation and corporate reporting."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Knowledge, skills and career relevance",
+        "sourceParagraphs": [
+          2290,
+          2307
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Students develop:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "advanced IFRS knowledge",
+              "professional judgement",
+              "ethical judgement",
+              "advanced group accounting",
+              "stakeholder analysis",
+              "financial analysis",
+              "written technical communication",
+              "the ability to explain complex reporting issues"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "SBR is particularly relevant to careers in:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "financial reporting",
+              "accounting advisory",
+              "audit",
+              "finance leadership",
+              "group accounting",
+              "technical accounting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "AFM": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          2330,
+          2389
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Role of the Senior Financial Adviser"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students consider the responsibilities of senior finance professionals in multinational organisations. Topics include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "financial strategy",
+              "stakeholder responsibilities",
+              "ESG and ethical matters",
+              "international trade and finance",
+              "multinational financial planning",
+              "dividend policy",
+              "transfer pricing"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Advanced Investment Appraisal"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students build considerably on FM. Areas include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "advanced discounted cash flow",
+              "adjusted present value",
+              "international investment",
+              "financing effects",
+              "free cash flow",
+              "real-options approaches"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Go beyond the NPV calculation to assess:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "whether assumptions are reasonable",
+              "what risk exists",
+              "how financing changes the decision",
+              "whether management should proceed"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Acquisitions and Mergers"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students analyse business combinations from a finance perspective. Topics include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "why organisations pursue acquisitions",
+              "company valuation",
+              "merger benefits",
+              "regulatory considerations",
+              "purchase consideration",
+              "financing acquisitions"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Corporate Reconstruction and Reorganisation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students learn how organisations may restructure when financial or strategic circumstances change. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "financial reconstruction",
+              "business reorganisation"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Treasury and Advanced Risk Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is another major AFM area. Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "treasury management",
+              "foreign-exchange exposure",
+              "interest-rate exposure",
+              "financial derivatives used for hedging"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students may encounter instruments and techniques involving:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "forwards",
+              "futures",
+              "options",
+              "swaps",
+              "other risk-management approaches"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Who should choose AFM?",
+        "sourceParagraphs": [
+          2411,
+          2421
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AFM is particularly suitable for students interested in:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "corporate finance",
+              "investment",
+              "treasury",
+              "business valuation",
+              "mergers and acquisitions",
+              "financial consulting",
+              "senior finance-management positions"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students should have strong FM knowledge, because ACCA explicitly identifies FM as AFM's underpinning knowledge."
+          }
+        ]
+      }
+    ]
+  },
+  "APM": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "Syllabus areas",
+        "sourceParagraphs": [
+          2431,
+          2469
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Strategic Management and Value Creation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students assess how management accounting supports strategic objectives. They consider:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "strategy",
+              "value creation",
+              "financial and non-financial factors",
+              "external and internal influences",
+              "sustainability"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Performance Optimisation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students evaluate methods for improving organisational performance. This may include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "budgeting approaches",
+              "reward systems",
+              "performance-improvement methods",
+              "performance optimisation across different types of organisations"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "APM scenarios can involve commercial companies, not-for-profit organisations, public-sector organisations, regulated entities and multinationals."
+          },
+          {
+            "type": "heading",
+            "text": "Performance Reporting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students evaluate whether reports actually provide management with useful information. They may need to assess:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "KPIs",
+              "report design",
+              "data visualisation",
+              "relevance",
+              "accuracy",
+              "whether reported measures support strategy"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Technology and Information Systems"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine how:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "information systems",
+              "data analytics",
+              "technology",
+              "digital information",
+              "support performance management"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Professional skills"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apply communication, analysis and evaluation, commercial acumen and scepticism to the case. Professional marks reward how you apply your knowledge."
+          },
+          {
+            "type": "heading",
+            "text": "Employability and technology skills"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use exhibits and response tools confidently. Present answers professionally with the relevant spreadsheet and written-answer functions."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Moving from calculation to evaluation",
+        "sourceParagraphs": [
+          2470,
+          2477
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Expect to interpret evidence, evaluate a system against the organisation’s strategy and make justified recommendations."
+          },
+          {
+            "type": "list",
+            "items": [
+              "interpretation",
+              "evaluation",
+              "strategic implications",
+              "recommendations"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Who should choose APM?",
+        "sourceParagraphs": [
+          2494,
+          2505
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "APM is particularly suitable for students interested in:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "management accounting",
+              "business analysis",
+              "performance management",
+              "strategy",
+              "consultancy",
+              "business partnering",
+              "planning",
+              "senior management"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students who enjoyed PM and prefer analysis and business discussion may find APM particularly relevant."
+          }
+        ]
+      }
+    ]
+  },
+  "ATX": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "UK variant: syllabus areas",
+        "sourceParagraphs": [
+          2529,
+          2563
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ATX-UK builds directly on TX-UK."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students are expected to retain their TX knowledge and then apply it at a higher level. The syllabus extends areas such as:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "income tax",
+              "corporation tax",
+              "capital gains tax",
+              "inheritance tax",
+              "introduces further areas including stamp taxes"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students must also understand interactions between taxes. For example, one transaction may simultaneously affect:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "capital gains tax",
+              "inheritance tax",
+              "income tax",
+              "corporation tax"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Tax Planning"
+          },
+          {
+            "type": "paragraph",
+            "text": "A key distinction between TX and ATX is tax advice. Students must identify legitimate measures that may:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "minimise tax",
+              "defer tax",
+              "use available reliefs",
+              "improve the tax efficiency of a transaction"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Ethics in Tax"
+          },
+          {
+            "type": "paragraph",
+            "text": "Professional ethics is directly examined. ATX-UK Section A includes an ethical component, and relevant areas can involve:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "conflicts of interest",
+              "disclosure",
+              "money laundering",
+              "tax irregularities",
+              "tax avoidance",
+              "tax evasion"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Who should choose ATX?",
+        "sourceParagraphs": [
+          2578,
+          2588
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ATX is especially relevant for students pursuing careers in:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "tax advisory",
+              "tax compliance",
+              "tax planning",
+              "accounting practice",
+              "corporate tax",
+              "personal taxation",
+              "specialist tax consultancy"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Students need strong knowledge from their corresponding TX variant."
+          }
+        ]
+      }
+    ]
+  },
+  "AAA": {
+    "sections": [
+      {
+        "id": "syllabus",
+        "title": "International variant: syllabus areas",
+        "sourceParagraphs": [
+          2615,
+          2678
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The current AAA syllabus covers several major areas."
+          },
+          {
+            "type": "heading",
+            "text": "Regulatory Environment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students examine:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "audit regulation",
+              "legal and professional frameworks",
+              "money laundering",
+              "compliance with laws and regulations"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Professional and Ethical Considerations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students apply professional ethics to complex engagements. This includes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "fundamental ethical principles",
+              "independence",
+              "threats and safeguards",
+              "fraud",
+              "professional liability",
+              "conflicts"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Quality Management"
+          },
+          {
+            "type": "paragraph",
+            "text": "Audit firms need systems that maintain engagement quality."
+          },
+          {
+            "type": "paragraph",
+            "text": "Students study:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "firm-level quality management",
+              "engagement-level quality",
+              "client acceptance",
+              "professional appointments",
+              "tendering",
+              "fees",
+              "related matters"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Planning and Conducting Audits"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is one of the largest AAA areas. Students analyse:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "materiality",
+              "risk of material misstatement",
+              "audit planning",
+              "evidence",
+              "testing",
+              "audit procedures",
+              "use of experts",
+              "group audits",
+              "the work of others"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Completion, Review and Reporting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students evaluate:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "going concern",
+              "subsequent events",
+              "final review",
+              "auditor's reports",
+              "communication with management and those charged with governance"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Other Assurance Assignments"
+          },
+          {
+            "type": "paragraph",
+            "text": "AAA goes beyond statutory financial-statement audits. The syllabus includes other assurance and related engagements and has expanded to include areas such as assurance over sustainability information."
+          },
+          {
+            "type": "heading",
+            "text": "Current Issues and Developments"
+          },
+          {
+            "type": "paragraph",
+            "text": "Students must be aware that auditing changes. Current issues can involve:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "professional regulation",
+              "technology",
+              "ethics",
+              "and developments affecting the assurance profession"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Build your reporting knowledge first",
+        "sourceParagraphs": [
+          2679,
+          2683
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "ACCA recommends attempting and passing SBR before AAA because the advanced audit paper assumes substantial financial-reporting knowledge."
+          },
+          {
+            "type": "paragraph",
+            "text": "A student cannot audit complex financial reporting effectively without understanding the reporting standards being audited."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Who should choose AAA?",
+        "sourceParagraphs": [
+          2696,
+          2707
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AAA is particularly relevant for students interested in:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "external audit",
+              "internal audit",
+              "assurance",
+              "risk",
+              "governance",
+              "controls",
+              "professional practice",
+              "audit leadership"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
