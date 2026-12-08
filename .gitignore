@@ -39,5 +39,8 @@ coverage
 .DS_Store
 Thumbs.db
 
-# Misc
-*.log
+# Public media (not versioned)
+public/uploads/*
+public/resources/*
+public/assets/*
+public/fonts/*
