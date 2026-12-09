@@ -12,6 +12,7 @@ import { useAuthStore } from "@/store";
 import { cn } from "@/lib/utils";
 import { getSafeRedirectPath } from "@/lib/authRedirect";
 import { gateForPath } from "@/routes/routeGate";
+import { useAppSurface } from "@/lib/appSurface";
 
 function pathAfterLogin(user: User | null | undefined, rawRedirect: string | null): string {
   const home = getDashboardPath(user?.type ?? "student");
@@ -71,6 +72,7 @@ const LogoRaysPanel = () => (
 );
 
 const LoginPage = () => {
+  useAppSurface("lms");
   const navigate = useNavigate();
   const location = useLocation();
   const [searchParams] = useSearchParams();
@@ -132,7 +134,13 @@ const LoginPage = () => {
         authFormLightScope
       )}
     >
-      <div className="w-full max-w-4xl">
+      <div className="w-full max-w-4xl space-y-3">
+        <Link
+          to="/"
+          className="inline-flex items-center gap-1 text-sm font-medium text-primary underline-offset-2 hover:underline"
+        >
+          ← Back to Raad website
+        </Link>
         <Card className="overflow-hidden p-0 shadow-sm">
           <CardContent className="grid p-0 md:grid-cols-2">
             <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6 p-6 md:p-8">

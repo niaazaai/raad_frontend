@@ -12,7 +12,6 @@ const VerifyEmailPage = lazy(() => import("@/pages/auth/VerifyEmail"));
 const VerifyEmailSuccessPage = lazy(() => import("@/pages/auth/VerifyEmailSuccess"));
 const VerifyEmailExpiredPage = lazy(() => import("@/pages/auth/VerifyEmailExpired"));
 
-const ExploreCoursesPage = lazy(() => import("@/pages/ExploreCoursesPage"));
 const CourseViewPage = lazy(() => import("@/modules/Course/features/CourseViewPage/CourseViewPage"));
 const MarketingSiteLayout = lazy(() => import("@/marketing/MarketingSiteLayout"));
 const MarketingHome = lazy(() => import("@/marketing/MarketingHome"));
@@ -90,14 +89,7 @@ const AppRoutes = () => {
       />
 
       {/* LMS public catalog (dynamic) — outside marketing chrome */}
-      <Route
-        path="/explore-courses"
-        element={
-          <Suspense fallback={<PageLoader />}>
-            <ExploreCoursesPage />
-          </Suspense>
-        }
-      />
+      <Route path="/explore-courses" element={<Navigate to="/courses/finance" replace />} />
       <Route
         path="/course/courses/:courseId/view"
         element={

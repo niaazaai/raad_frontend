@@ -15,7 +15,7 @@ const WebsiteFooter = () => {
   const quickLinks = [
     { label: t("nav.home"), href: "/" },
     { label: t("nav.about"), href: "/about" },
-    { label: t("nav.programs"), href: "/explore-courses" },
+    { label: t("nav.programs"), href: "/courses/finance" },
     { label: t("nav.qualifications"), href: "/#qualifications" },
     { label: t("nav.contact"), href: "/contact" },
   ];

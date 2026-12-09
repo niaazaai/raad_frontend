@@ -4,7 +4,7 @@ export const homepageHero = {
   description: 'Empowering ambitious professionals with focused expertise, practical preparation, and the support needed to pursue globally recognized accounting, finance, audit, and business qualifications.',
 };
 export const homepageHeroSlides = [
-  {...homepageHero,primaryLabel:'Explore ACCA Qualifications',primaryHref:'/qualifications',secondaryLabel:'Why Choose Raad',secondaryHref:'/about/our-story-mission'},
+  {...homepageHero,primaryLabel:'Explore ACCA Courses',primaryHref:'/courses/finance',secondaryLabel:'Why Choose Raad',secondaryHref:'/about/our-story-mission'},
   {slogan:'Learning with purpose',title:'Your Future Starts Here',description:'Discover professional qualifications and practical learning designed to prepare you for real opportunities.',primaryLabel:'Explore Qualifications',primaryHref:'/qualifications',secondaryLabel:'Plan Your Next Step',secondaryHref:'/contact'},
   {slogan:'Quality at every stage',title:'Excellence in Every Step',description:'At RAAD, quality education, experienced instructors, and student success are at the heart of everything we do.',primaryLabel:'Meet Our Lecturers',primaryHref:'/about/faculty',secondaryLabel:'Explore Student Success',secondaryHref:'/success-stories'},
   {slogan:'Knowledge you can apply',title:'Skills for the Real World',description:'Develop practical English, accounting, business, and digital skills that help you succeed beyond the classroom.',primaryLabel:'Explore Our Courses',primaryHref:'/courses',secondaryLabel:'Discuss Your Goals',secondaryHref:'/contact'},

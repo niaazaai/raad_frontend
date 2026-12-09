@@ -27,6 +27,8 @@ import {
   type LessonPlaybackPayload,
 } from "@/modules/Course/features/CourseViewPage/useLessonPlayback";
 import { cn } from "@/lib/utils";
+import { enrollmentProfileComplete } from "@/lib/studentEnrollmentProfile";
+import { useAppSurface } from "@/lib/appSurface";
 import LearnLessonTabs from "./LearnLessonTabs";
 import UnitOrderModal from "./UnitOrderModal";
 
@@ -54,18 +56,8 @@ interface StudentSelfProfile {
   first_name: string | null;
   last_name: string | null;
   phone_number: string | null;
-  national_id: string | null;
   email: string | null;
-}
-
-function profileAlreadySaved(profile: StudentSelfProfile | null, emailFallback?: string | null): boolean {
-  if (!profile) return false;
-  const filled = (value: string | null | undefined) => Boolean(value && value.trim());
-  return filled(profile.first_name)
-    && filled(profile.last_name)
-    && filled(profile.phone_number)
-    && filled(profile.national_id)
-    && filled(profile.email || emailFallback);
+  student_code?: string | null;
 }
 
 function plainText(value: string | null | undefined): string {
@@ -139,6 +131,7 @@ function PlaylistLesson({
 }
 
 const CoursePlayerPage = () => {
+  useAppSurface("lms");
   const navigate = useNavigate();
   const { user } = useAuth();
   const { t } = useTranslation();
@@ -155,7 +148,8 @@ const CoursePlayerPage = () => {
     method: RequestMethod.GET,
     options: { enabled: Boolean(isStudent && user?.id) },
   });
-  const profileReady = !isStudent || profileAlreadySaved(profileQuery.data?.data ?? null, user?.email);
+  const studentProfile = profileQuery.data?.data ?? null;
+  const profileReady = !isStudent || enrollmentProfileComplete(studentProfile, user?.email);
 
   useEffect(() => {
     if (!isStudent || !profileQuery.isFetched || profileQuery.isLoading) return;
@@ -164,6 +158,19 @@ const CoursePlayerPage = () => {
 
   const learnQuery = useCourseLearn(validId, { enabled: validId != null && profileReady });
   const payload = useMemo(() => getCourseLearnFromResponse(learnQuery.data), [learnQuery.data]);
+  const watermarkLabel = useMemo(() => {
+    if (!user) return undefined;
+    const fullName = [studentProfile?.first_name, studentProfile?.last_name]
+      .filter((part) => part && part.trim())
+      .join(" ")
+      .trim();
+    const displayName = fullName || user.name || "Student";
+    const studentId =
+      studentProfile?.student_code ||
+      (payload?.student_code ? String(payload.student_code) : "") ||
+      String(user.id);
+    return `${displayName}\nStudent ID ${studentId}`;
+  }, [payload?.student_code, studentProfile, user]);
   const recordWatch = useRecordLessonWatch();
 
   const lessons = useMemo(() => payload?.lessons ?? [], [payload]);
@@ -520,11 +527,7 @@ const CoursePlayerPage = () => {
                 src={src}
                 playbackType={pType}
                 playerToken={playbackPayload?.session ?? undefined}
-                watermarkText={
-                  user
-                    ? `${user.name} · ID ${payload.student_code || user.id}`
-                    : "Raad - dedicated home of ACCA and CIA in Afghanistan"
-                }
+                watermarkText={watermarkLabel ?? "Raad - dedicated home of ACCA and CIA in Afghanistan"}
                 onEnded={handleLessonEnded}
                 onEngaged={handleEngaged}
                 onProgress={handleProgress}

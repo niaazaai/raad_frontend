@@ -18,18 +18,19 @@ export function CataloguePage({category}:{category?:string}){
  const copy=cat?categoryCopy[cat.slug as Exclude<keyof typeof categoryCopy,'hub'>]:categoryCopy.hub;
  const categoryBody=cat&&cat.slug!=='languages'?categoryCopy[cat.slug as Exclude<keyof typeof categoryCopy,'hub'|'languages'>]:null;
  const action=cat?.slug==='languages'?categoryCopy.languages.cta:categoryBody?.cta||'Talk to Raad';
+ const isFinance=category==='finance';
  return <>
-  <Intro eyebrow="PROFESSIONAL DEVELOPMENT" title={copy.heading} text={copy.hero} image={assets.hall}>
-   <Button href="#catalogue">{category==='finance'?'Explore Finance Courses':'Explore the catalogue'}</Button>
-  </Intro>
+  {!isFinance&&<Intro eyebrow="PROFESSIONAL DEVELOPMENT" title={copy.heading} text={copy.hero} image={assets.hall}>
+   <Button href="#catalogue">Explore the catalogue</Button>
+  </Intro>}
   {!cat&&<section className="section section-tight"><div className="container"><div className="category-grid">{categories.map(item=><Link key={item.slug} className="category-card" href={'/courses/'+item.slug}><Icon name={item.icon}/><div><h3>{item.name}</h3><p>{item.intro}</p></div><ArrowUpRight size={20}/></Link>)}</div></div></section>}
-  <section className="section section-neutral" id="catalogue"><div className="container">
-   <div className="prose course-catalogue-introduction"><span className="eyebrow">{cat?cat.name:'EXPLORE ALL SUBJECTS'}</span><h2>{copy.overviewHeading}</h2>
+  <section className={isFinance?'section section-neutral section-tight':'section section-neutral'} id="catalogue"><div className="container">
+   {!isFinance&&<div className="prose course-catalogue-introduction"><span className="eyebrow">{cat?cat.name:'EXPLORE ALL SUBJECTS'}</span><h2>{copy.overviewHeading}</h2>
     {copy.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}
     {categoryBody&&<><h3>Who These Courses Are For</h3><p>{categoryBody.audience}</p><h3>Practical Outcomes to Explore</h3><ul>{categoryBody.outcomes.map(outcome=><li key={outcome}>{outcome}</li>)}</ul><p>{categoryBody.guidance}</p></>}
     {cat&&categoryLinks[cat.slug]?.map(link=><p key={link.href}><Link href={link.href}>{link.label}</Link></p>)}
-   </div>
-   {category==='finance' ? <LiveCourseCatalogue /> : <CourseSearch initialCategory={category||'all'} items={courses}/>}
+   </div>}
+   {isFinance ? <LiveCourseCatalogue /> : <CourseSearch initialCategory={category||'all'} items={courses}/>}
   </div></section>
   <CTA title={cat?'Discuss your next step in '+cat.name.toLowerCase():'What would you like to learn next?'} text={courseLogistics} buttonLabel={action}/>
  </>;

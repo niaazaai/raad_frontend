@@ -10,7 +10,7 @@ import {SuccessCarousel} from './site-students';
 import {TestimonialShowcase} from './site-testimonials';
 import {SuccessStoriesPage,StudentPage} from './student-pages';
 import {students,studentPath} from './content/student-data';
-import {HomePaperCourses} from './home-paper-courses';
+import {HomeLiveCourses} from './home-live-courses';
 import {HomeBlog,BlogGrid} from './site-blog';
 import {HomeEcosystem} from './site-ecosystem';
 import {HomeEnquiry} from './home-enquiry';
@@ -39,7 +39,7 @@ const homePathways=[
 function PathwayCards({home=false}:{home?:boolean}){return <div className={'pathway-grid'+(home?' home-pathways':'')}>{(home?homePathways:pathways).map((p,i)=><Link key={p.id} href={'/qualifications/'+p.id} className={'pathway-card pathway-'+p.id}><div className="card-top"><Icon name={p.icon}/><span>0{i+1}</span></div><h3>{p.name}{home&&'fullName' in p&&<span className="home-pathway-name"> – {String(p.fullName)}</span>}</h3><span className="pathway-subtitle">{p.subtitle}</span><p>{p.text}</p><div className="card-bottom"><span>{p.meta}</span><ArrowUpRight size={21}/></div></Link>)}</div>}
 function OutcomeList({items}:{items:string[]}){return <ul className="check-list">{items.map(t=><li key={t}><Check size={17}/><span>{t}</span></li>)}</ul>}
 
-export function HomePage(){return <main id="main-content" className="home-page"><PageSchema path="/"/><HeroSlider/><HomeAbout/><HomePaperCourses/>
+export function HomePage(){return <main id="main-content" className="home-page"><PageSchema path="/"/><HeroSlider/><HomeAbout/><HomeLiveCourses/>
 <section className="section"><div className="container"><SectionHeading eyebrow="ACCA, FIA & CIA QUALIFICATIONS" title="Choose Your ACCA, FIA or CIA Qualification" text={<>A clear path to your professional future.<br/>Start with FIA foundations, progress toward the ACCA professional qualification or develop specialist expertise through the CIA certification. Explore each pathway and find the right starting point for your accounting, finance or internal audit career.</>} link={{href:'/qualifications',label:'Compare ACCA, FIA & CIA Pathways'}}/><PathwayCards home/></div></section>
 <SuccessCarousel/>
 <section className="section faculty-section"><div className="container"><SectionHeading eyebrow="ACCA & CIA FACULTY" title="Meet our Qualified Faculty" text="Learn from experienced lecturers and professionals who bring accounting, finance, audit and ACCA expertise into the classroom, with a strong focus on understanding, exam technique and professional development." link={{href:'/about/faculty',label:'Meet Our ACCA & CIA Faculty'}}/><div className="people-grid">{faculty.map(p=><PersonCard key={p.slug} person={p} qualificationsFirst/>)}</div></div></section>

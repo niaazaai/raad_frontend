@@ -50,6 +50,7 @@ import {
 } from "@/components/ui";
 import { RichTextEditor } from "@/components/ui/rich-text-editor";
 import { cn } from "@/lib/utils";
+import { subscriptionCanBeApproved } from "@/modules/Course/utils/subscriptionApproval";
 import { API_V1_BASE } from "@/services/apiClient";
 
 type FormValues = Record<string, string | boolean>;
@@ -1040,7 +1041,7 @@ const CourseEntityFormDrawer = ({
                 ) : null}
               </div>
 
-              {String(detail.subscription_status ?? "") === "pending" ? (
+              {subscriptionCanBeApproved(detail) ? (
                 <Button
                   type="button"
                   className="mt-4 w-full"

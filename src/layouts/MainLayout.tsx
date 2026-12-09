@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { useAppSurface } from "@/lib/appSurface";
 import { Outlet } from "react-router-dom";
 import { useLayoutStore } from "@/store";
 import { useLocaleStore, applyAdminLocale } from "@/store/locale/localeStore";
@@ -7,6 +8,7 @@ import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 
 const MainLayout = () => {
+  useAppSurface("lms");
   const { sidebarCollapsed, setSidebarCollapsed } = useLayoutStore();
   const locale = useLocaleStore((s) => s.locale);
 

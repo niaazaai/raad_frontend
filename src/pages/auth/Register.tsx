@@ -90,6 +90,11 @@ const RegisterPage = () => {
     <main id="main-content" className="register-account">
       <section className="page-intro compact">
         <div className="container">
+          <p className="actions" style={{ marginTop: 0 }}>
+            <Link className="text-link" to="/">
+              Back to Raad website
+            </Link>
+          </p>
           <span className="eyebrow">Student account</span>
           <h1>
             Create your <em>Raad</em> account.

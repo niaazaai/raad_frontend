@@ -33,6 +33,9 @@ import { useAuth } from "@/features/auth";
 import { AuthStatus } from "@/data/enums";
 import { sanitizeHtml } from "@/lib/sanitizeHtml";
 import { cn } from "@/lib/utils";
+import { AF_PHONE_HINT, AF_PHONE_REGEX, keepPhoneChars } from "@/lib/afPhone";
+import { useAppSurface } from "@/lib/appSurface";
+import { enrollmentProfileComplete } from "@/lib/studentEnrollmentProfile";
 import { RequestMethod } from "@/data/constants/methods";
 import { useMutationApi, useQueryApi } from "@/hooks";
 import {
@@ -77,56 +80,17 @@ function looksLikeHtml(text: string): boolean {
   return /<[a-z][\s\S]*>/i.test(text);
 }
 
-const GENDER_OPTIONS = [
-  { value: "male", label: "Male" },
-  { value: "female", label: "Female" },
-  { value: "other", label: "Other" },
-] as const;
-
-const ACADEMIC_BACKGROUND_OPTIONS = [
-  { value: "grade_12", label: "12th Grade" },
-  { value: "undergraduate", label: "Undergraduate" },
-  { value: "bachelor", label: "Bachelor" },
-  { value: "master", label: "Master" },
-  { value: "doctorate", label: "Doctorate" },
-  { value: "other", label: "Other" },
-] as const;
-
-const enrollmentFieldClass = "h-8 rounded-lg px-3 text-sm shadow-none";
-const enrollmentSelectClass =
-  "h-8 w-full rounded-lg border border-input bg-white px-3 text-sm text-[#071437] outline-none [color-scheme:light] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [&_option]:bg-white [&_option]:text-[#071437]";
-
-/** Afghanistan mobile: +93, then 7 and eight more digits. Example +93701234567. */
-const AF_MOBILE = /^\+937\d{8}$/;
-
-function keepPhoneChars(value: string): string {
-  const cleaned = value.replace(/[^\d+]/g, "");
-  const digits = cleaned.replace(/\+/g, "");
-  return `${cleaned.startsWith("+") ? "+" : ""}${digits}`;
-}
+const enrollmentFieldClass = "h-10 rounded-lg px-3 text-sm shadow-none";
 
 const EnrollmentSchema = z.object({
   first_name: z.string().trim().min(1, "First name is required"),
   last_name: z.string().trim().min(1, "Last name is required"),
-  father_name: z.string().optional(),
-  gender: z.string().optional(),
-  date_of_birth: z.string().optional(),
   phone_number: z
     .string()
     .trim()
     .min(1, "Phone number is required")
-    .regex(AF_MOBILE, "Enter an Afghanistan mobile number, like +93701234567."),
-  whatsapp_number: z
-    .string()
-    .optional()
-    .refine((value) => {
-      const phone = (value ?? "").trim();
-      return phone === "" || AF_MOBILE.test(phone);
-    }, { message: "Enter an Afghanistan WhatsApp number, like +93701234567." }),
-  national_id: z.string().trim().min(1, "National ID is required"),
-  academic_background: z.string().optional(),
+    .regex(AF_PHONE_REGEX, AF_PHONE_HINT),
   email: z.string().trim().email("Valid email is required"),
-  acca_id: z.string().optional(),
 });
 
 interface StudentSelfProfile {
@@ -146,19 +110,10 @@ interface StudentSelfProfile {
   academic_background: string | null;
 }
 
-function profileAlreadySaved(profile: StudentSelfProfile | null, emailFallback?: string | null): boolean {
-  if (!profile) return false;
-  const filled = (value: string | null | undefined) => Boolean(value && value.trim());
-  return filled(profile.first_name)
-    && filled(profile.last_name)
-    && filled(profile.phone_number)
-    && filled(profile.national_id)
-    && filled(profile.email || emailFallback);
-}
-
 type EnrollmentData = z.infer<typeof EnrollmentSchema>;
 
 const CourseViewPage = () => {
+  useAppSurface("lms");
   const { t } = useTranslation();
   const navigate = useNavigate();
   const { user, status, isAuthenticated, fetchUser } = useAuth();
@@ -232,7 +187,7 @@ const CourseViewPage = () => {
     [latestQuery.data, validId],
   );
 
-  const backHref = isAuthenticated ? "/course/courses" : "/explore-courses";
+  const backHref = isAuthenticated ? "/course/courses" : "/courses/finance";
   const isSignedIn = isAuthenticated;
   const authPending = status === AuthStatus.IDLE || status === AuthStatus.LOADING;
 
@@ -240,9 +195,17 @@ const CourseViewPage = () => {
   const [authRequiredModalOpen, setAuthRequiredModalOpen] = useState(false);
   const [selectedPlanId, setSelectedPlanId] = useState<number | null>(null);
   const [voucherFile, setVoucherFile] = useState<File | null>(null);
-  const [profileImageFile, setProfileImageFile] = useState<File | null>(null);
-  const [nationalIdFile, setNationalIdFile] = useState<File | null>(null);
   const [showSuccess, setShowSuccess] = useState(false);
+
+  const selectedPlan = useMemo(
+    () => plans.find((plan) => plan.id === selectedPlanId) ?? null,
+    [plans, selectedPlanId],
+  );
+  const selectedPlanIsFree = useMemo(() => {
+    if (course?.is_free) return true;
+    if (!selectedPlan) return false;
+    return Number(selectedPlan.price || 0) <= 0;
+  }, [course?.is_free, selectedPlan]);
 
   useEffect(() => {
     setSelectedPlanId((prev) => {
@@ -276,15 +239,8 @@ const CourseViewPage = () => {
     return {
       first_name: studentProfile?.first_name || nameParts[0] || "",
       last_name: studentProfile?.last_name || nameParts.slice(1).join(" ") || "",
-      father_name: studentProfile?.father_name || "",
-      gender: studentProfile?.gender || "",
-      date_of_birth: studentProfile?.date_of_birth?.slice(0, 10) || "",
       email: studentProfile?.email || user?.email || "",
       phone_number: studentProfile?.phone_number || "",
-      whatsapp_number: studentProfile?.whatsapp_number || "",
-      national_id: studentProfile?.national_id || "",
-      academic_background: studentProfile?.academic_background || "",
-      acca_id: studentProfile?.acca_id || "",
     };
   }, [studentProfile, user]);
 
@@ -299,12 +255,9 @@ const CourseViewPage = () => {
   }, [user, studentProfile, defaultFormValues, enrollmentForm]);
 
   const profilePending = Boolean(isSignedIn && profileQuery.isLoading);
-  const profileReady = profileAlreadySaved(studentProfile, user?.email);
+  const profileReady = enrollmentProfileComplete(studentProfile, user?.email);
 
-  const updateProfileMutation = useMutationApi<StudentSelfProfile, EnrollmentData & {
-    profile_image_file?: File | null;
-    national_id_attachment_file?: File | null;
-  }>({
+  const updateProfileMutation = useMutationApi<StudentSelfProfile, EnrollmentData>({
     url: "/me/student-profile",
     method: RequestMethod.PUT,
     hasFiles: true,
@@ -917,31 +870,23 @@ const CourseViewPage = () => {
                         <p className="mb-4 flex items-center gap-2 text-sm font-medium text-foreground">
                           <User className="h-4 w-4" /> Student Information
                         </p>
-                        <form onSubmit={enrollmentForm.handleSubmit(() => {})} className="grid grid-cols-1 gap-3 md:grid-cols-4">
+                        <form onSubmit={enrollmentForm.handleSubmit(() => {})} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                           <div className="space-y-1.5">
-                            <Label htmlFor="first_name">First Name <span className="text-destructive">*</span></Label>
+                            <Label htmlFor="first_name">First name <span className="text-destructive">*</span></Label>
                             <Input id="first_name" {...enrollmentForm.register("first_name")} className={enrollmentFieldClass} placeholder="First name" />
                             {enrollmentForm.formState.errors.first_name && (
                               <p className="text-xs text-destructive">{enrollmentForm.formState.errors.first_name.message}</p>
                             )}
                           </div>
                           <div className="space-y-1.5">
-                            <Label htmlFor="last_name">Last Name <span className="text-destructive">*</span></Label>
+                            <Label htmlFor="last_name">Last name <span className="text-destructive">*</span></Label>
                             <Input id="last_name" {...enrollmentForm.register("last_name")} className={enrollmentFieldClass} placeholder="Last name" />
                             {enrollmentForm.formState.errors.last_name && (
                               <p className="text-xs text-destructive">{enrollmentForm.formState.errors.last_name.message}</p>
                             )}
                           </div>
                           <div className="space-y-1.5">
-                            <Label htmlFor="father_name">Father name</Label>
-                            <Input id="father_name" {...enrollmentForm.register("father_name")} className={enrollmentFieldClass} placeholder="Father name" />
-                          </div>
-                          <div className="space-y-1.5">
-                            <Label htmlFor="date_of_birth">Date of Birth</Label>
-                            <Input id="date_of_birth" type="date" {...enrollmentForm.register("date_of_birth")} className={enrollmentFieldClass} />
-                          </div>
-                          <div className="space-y-1.5">
-                            <Label htmlFor="phone_number">Phone Number <span className="text-destructive">*</span></Label>
+                            <Label htmlFor="phone_number">Phone <span className="text-destructive">*</span></Label>
                             <Controller
                               name="phone_number"
                               control={enrollmentForm.control}
@@ -952,7 +897,7 @@ const CourseViewPage = () => {
                                   inputMode="tel"
                                   autoComplete="tel"
                                   className={enrollmentFieldClass}
-                                  placeholder="+93701234567"
+                                  placeholder="0701234567 or +93701234567"
                                   value={field.value}
                                   onBlur={field.onBlur}
                                   onChange={(event) => field.onChange(keepPhoneChars(event.target.value))}
@@ -964,110 +909,31 @@ const CourseViewPage = () => {
                             )}
                           </div>
                           <div className="space-y-1.5">
-                            <Label htmlFor="whatsapp_number">WhatsApp number</Label>
-                            <Controller
-                              name="whatsapp_number"
-                              control={enrollmentForm.control}
-                              render={({ field }) => (
-                                <Input
-                                  id="whatsapp_number"
-                                  type="tel"
-                                  inputMode="tel"
-                                  autoComplete="tel"
-                                  className={enrollmentFieldClass}
-                                  placeholder="+93701234567"
-                                  value={field.value ?? ""}
-                                  onBlur={field.onBlur}
-                                  onChange={(event) => field.onChange(keepPhoneChars(event.target.value))}
-                                />
-                              )}
-                            />
-                            {enrollmentForm.formState.errors.whatsapp_number && (
-                              <p className="text-xs text-destructive">{enrollmentForm.formState.errors.whatsapp_number.message}</p>
-                            )}
-                          </div>
-                          <div className="space-y-1.5">
-                            <Label htmlFor="national_id">National ID / Passport <span className="text-destructive">*</span></Label>
-                            <Input id="national_id" {...enrollmentForm.register("national_id")} className={enrollmentFieldClass} placeholder="1234567890" />
-                            {enrollmentForm.formState.errors.national_id && (
-                              <p className="text-xs text-destructive">{enrollmentForm.formState.errors.national_id.message}</p>
-                            )}
-                          </div>
-                          <div className="space-y-1.5">
-                            <Label htmlFor="gender">Gender</Label>
-                            <select id="gender" {...enrollmentForm.register("gender")} className={enrollmentSelectClass}>
-                              <option value="">Select</option>
-                              {GENDER_OPTIONS.map((option) => (
-                                <option key={option.value} value={option.value}>{option.label}</option>
-                              ))}
-                            </select>
-                          </div>
-                          <div className="space-y-1.5 md:col-span-2">
-                            <Label htmlFor="email">Email Address <span className="text-destructive">*</span></Label>
+                            <Label htmlFor="email">Email <span className="text-destructive">*</span></Label>
                             <Input id="email" type="email" {...enrollmentForm.register("email")} className={enrollmentFieldClass} placeholder="your@email.com" />
                             {enrollmentForm.formState.errors.email && (
                               <p className="text-xs text-destructive">{enrollmentForm.formState.errors.email.message}</p>
                             )}
                           </div>
-                          <div className="grid grid-cols-1 gap-3 md:col-span-2 md:grid-cols-3">
-                            <div className="space-y-1.5 md:col-span-2">
-                              <Label htmlFor="acca_id">ACCA ID</Label>
-                              <Input id="acca_id" {...enrollmentForm.register("acca_id")} className={enrollmentFieldClass} placeholder="If any" />
-                            </div>
-                            <div className="space-y-1.5">
-                              <Label htmlFor="academic_background">Academic Background</Label>
-                              <select id="academic_background" {...enrollmentForm.register("academic_background")} className={enrollmentSelectClass}>
-                                <option value="">Select</option>
-                                {ACADEMIC_BACKGROUND_OPTIONS.map((option) => (
-                                  <option key={option.value} value={option.value}>{option.label}</option>
-                                ))}
-                              </select>
-                            </div>
-                          </div>
                         </form>
                       </div>
                       ) : null}
 
-                      <div className={cn("grid grid-cols-1 gap-3", profileReady ? "md:grid-cols-1" : "md:grid-cols-3")}>
-                        <ImageDropzone
-                          dense
-                          zoneClassName="rounded-lg"
-                          accept="image/*,application/pdf"
-                          label={t("coursePlayer.paymentVoucher")}
-                          hint="JPG, PNG, or PDF · max 10 MB"
-                          value={voucherFile}
-                          onSelect={setVoucherFile}
-                          previewMode="wide"
-                          mediaPreview="file"
-                        />
-                        {!profileReady ? (
-                          <>
-                            <ImageDropzone
-                              dense
-                              zoneClassName="rounded-lg"
-                              accept="image/jpeg,image/png,image/webp,image/gif"
-                              label="Profile picture"
-                              hint="JPG, PNG, or WebP"
-                              value={profileImageFile}
-                              onSelect={setProfileImageFile}
-                              previewMode="square"
-                              initialPreviewUrl={studentProfile?.profile_image_url}
-                            />
-                            <ImageDropzone
-                              dense
-                              zoneClassName="rounded-lg"
-                              accept="image/jpeg,image/png,image/webp,application/pdf"
-                              label="National ID attachment"
-                              hint="Image or PDF"
-                              value={nationalIdFile}
-                              onSelect={setNationalIdFile}
-                              previewMode="square"
-                              mediaPreview="file"
-                              initialPreviewUrl={studentProfile?.national_id_attachment_url}
-                            />
-                          </>
-                        ) : null}
-                      </div>
+                      <ImageDropzone
+                        dense
+                        zoneClassName="rounded-lg"
+                        accept="image/*,application/pdf"
+                        label={`${t("coursePlayer.paymentVoucher")} (optional)`}
+                        hint={
+                          selectedPlanIsFree
+                            ? "Optional for free plans · JPG, PNG, or PDF · max 10 MB"
+                            : "Optional · JPG, PNG, or PDF · max 10 MB"
+                        }
+                        value={voucherFile}
+                        onSelect={setVoucherFile}
+                        previewMode="wide"
+                        mediaPreview="file"
+                      />
 
                       <Button
                         type="button"
@@ -1101,11 +967,7 @@ const CourseViewPage = () => {
                           try {
                             // Persist the full Student Information form into `students`
                             // before the subscription (creates the row when missing).
-                            const studentProfileInput = {
-                              ...enrollmentForm.getValues(),
-                              profile_image_file: profileImageFile,
-                              national_id_attachment_file: nationalIdFile,
-                            };
+                            const studentProfileInput = enrollmentForm.getValues();
                             if (!profileReady) {
                               await updateProfileMutation.mutateAsync(studentProfileInput);
                             }
@@ -1154,8 +1016,6 @@ const CourseViewPage = () => {
                     setShowSuccess(false);
                     setSelectedPlanId(null);
                             setVoucherFile(null);
-                            setProfileImageFile(null);
-                            setNationalIdFile(null);
                             enrollmentForm.reset();
                   }}
                   className="min-w-[200px]"
@@ -1173,8 +1033,6 @@ const CourseViewPage = () => {
                 setShowSuccess(false);
                 setSelectedPlanId(null);
                 setVoucherFile(null);
-                setProfileImageFile(null);
-                setNationalIdFile(null);
                 enrollmentForm.reset(defaultFormValues);
               }}>
                 Cancel

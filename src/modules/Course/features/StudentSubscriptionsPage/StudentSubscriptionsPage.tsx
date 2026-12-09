@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState, type ReactNode } from "react";
 import type { UseMutateFunction } from "@tanstack/react-query";
 import type { ColumnDef } from "@tanstack/react-table";
-import { Ban, Clock, XCircle } from "lucide-react";
+import { Ban, CheckCircle, Clock, XCircle } from "lucide-react";
 import { toast } from "sonner";
 import {
   Button,
@@ -46,11 +46,13 @@ import { useCourseI18n } from "../../hooks/useCourseI18n";
 import { useCourseOverviewStats } from "../../hooks/useCourseOverviewStats";
 import {
   getCourseListFromResponse,
+  useApproveStudentSubscription,
   useCancelStudentSubscription,
   useCourseEntityList,
   useDeactivateStudentSubscription,
   useDeleteCourseEntity,
 } from "../../hooks/useCourseEntity";
+import { subscriptionRowCanBeApproved } from "../../utils/subscriptionApproval";
 import CourseEntityFormDrawer, {
   type CourseEntityDrawerMode,
 } from "../CourseEntityFormDrawer/CourseEntityFormDrawer";
@@ -71,6 +73,8 @@ interface SubscriptionRow {
   plan_name: string | null;
   subscription_status: string | null;
   subscription_status_label: string | null;
+  payment_status: string | null;
+  approved_by: number | null;
   purchase_date: string | null;
 }
 
@@ -127,6 +131,8 @@ function SubscriptionsList({ filters }: { filters: SubFilters }) {
   const { mutate: removeMutate, mutateAsync: removeAsync } = useDeleteCourseEntity(SLUG);
   const { mutateAsync: deactivateSubscription, isPending: deactivating } =
     useDeactivateStudentSubscription();
+  const { mutateAsync: approveSubscription, isPending: approving } =
+    useApproveStudentSubscription();
   const { mutateAsync: cancelSubscription, isPending: cancelling } =
     useCancelStudentSubscription();
   const confirmDelete = useConfirmDelete();
@@ -212,6 +218,27 @@ function SubscriptionsList({ filters }: { filters: SubFilters }) {
     return `#${row.id}`;
   }, []);
 
+  const onApprove = useCallback(
+    async (row: SubscriptionRow) => {
+      if (approving) return;
+      const ok = await confirm({
+        title: t("course.approveSubscriptionTitle"),
+        message: t("course.approveSubscriptionMessage"),
+        confirmText: t("course.approveNow"),
+        cancelText: t("common.cancel"),
+        variant: "success",
+      });
+      if (!ok) return;
+      try {
+        await approveSubscription(row.id);
+        toast.success("Subscription approved and activated.");
+      } catch (error: unknown) {
+        toast.error(error instanceof Error ? error.message : t("course.updateFailed"));
+      }
+    },
+    [approveSubscription, approving, confirm, t],
+  );
+
   const onDeactivate = useCallback(
     async (row: SubscriptionRow) => {
       if (deactivating) return;
@@ -245,6 +272,7 @@ function SubscriptionsList({ filters }: { filters: SubFilters }) {
     const planLabel = columnHeader("plan_name", SLUG);
     const statusLabel = columnHeader("subscription_status", SLUG);
     const purchaseLabel = columnHeader("purchase_date", SLUG);
+    const approveLabel = t("course.approveNow");
     const deactivateLabel = t("course.deactivate");
     const cancelLabel = t("course.cancelSubscription");
 
@@ -390,6 +418,17 @@ function SubscriptionsList({ filters }: { filters: SubFilters }) {
             permission: string;
             onSelect: () => void;
           }[] = [];
+          if (canUpdate && subscriptionRowCanBeApproved(row)) {
+            leading.push({
+              id: "approve",
+              label: approveLabel,
+              icon: <CheckCircle className="size-4" aria-hidden="true" />,
+              permission: updatePermission,
+              onSelect: () => {
+                void onApprove(row);
+              },
+            });
+          }
           if (canUpdate && (status === "active" || status === "pending")) {
             leading.push({
               id: "deactivate",
@@ -427,6 +466,7 @@ function SubscriptionsList({ filters }: { filters: SubFilters }) {
     filters,
     gridT,
     nameOf,
+    onApprove,
     onDeactivate,
     openEdit,
     planOptions,

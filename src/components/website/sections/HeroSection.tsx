@@ -98,7 +98,7 @@ const HeroSection = () => {
                   : "bg-primary text-primary-foreground hover:bg-primary-active",
               )}
             >
-              <a href="/explore-courses" className="inline-flex items-center gap-2">
+              <a href="/courses/finance" className="inline-flex items-center gap-2">
                 {t("hero.explorePrograms")}
                 <AnimatedArrowRight size={18} className={isDark ? "text-primary" : "text-primary-foreground"} />
               </a>

@@ -118,7 +118,8 @@ const LessonVideoPlayer = ({
   const [wmPosIdx, setWmPosIdx] = useState(0);
   const [centerIcon, setCenterIcon] = useState<"play" | "pause" | null>(null);
   const [playbackSpeed, setPlaybackSpeed] = useState<SpeedOption>(1);
-  const [volumeSliderVisible, setVolumeSliderVisible] = useState(false);
+  const [volumePopoverOpen, setVolumePopoverOpen] = useState(false);
+  const volumeControlRef = useRef<HTMLDivElement>(null);
   const [isBuffering, setIsBuffering] = useState(false);
   const [hoverTime, setHoverTime] = useState<number | null>(null);
   const [hoverX, setHoverX] = useState(0);
@@ -457,6 +458,18 @@ const LessonVideoPlayer = ({
     video.muted = !video.muted;
   }, []);
 
+  useEffect(() => {
+    if (!volumePopoverOpen) return;
+    const onPointerDown = (event: MouseEvent) => {
+      const root = volumeControlRef.current;
+      if (root && event.target instanceof Node && !root.contains(event.target)) {
+        setVolumePopoverOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    return () => document.removeEventListener("mousedown", onPointerDown);
+  }, [volumePopoverOpen]);
+
   const toggleFullscreen = useCallback(() => {
     const video = videoRef.current as (HTMLVideoElement & {
       webkitEnterFullscreen?: () => void;
@@ -610,7 +623,7 @@ const LessonVideoPlayer = ({
       ? "Auto"
       : (hlsLevels.find((l) => l.index === currentLevel)?.label ?? "Auto");
 
-  const anyMenuOpen = qualityMenuOpen || speedMenuOpen || shortcutsOpen;
+  const anyMenuOpen = qualityMenuOpen || speedMenuOpen || shortcutsOpen || volumePopoverOpen;
 
   const volumePct = Math.round(volume * 100);
   const VolumeIcon = muted || volume === 0 ? SoundOff : volume < 0.5 ? SoundLow : SoundHigh;
@@ -631,7 +644,6 @@ const LessonVideoPlayer = ({
       onMouseEnter={showControls}
       onMouseLeave={() => {
         if (!anyMenuOpen) setControlsVisible(false);
-        setVolumeSliderVisible(false);
         setHoverTime(null);
       }}
       onContextMenu={(e) => e.preventDefault()}
@@ -680,11 +692,14 @@ const LessonVideoPlayer = ({
       {watermarkText ? (
         <div
           className="pointer-events-none absolute z-20 transition-all duration-1000"
-          style={{ opacity: 0.85, ...wmPos }}
+          style={{ opacity: 1, ...wmPos }}
         >
           <span
-            className="block select-none whitespace-pre text-sm font-semibold leading-relaxed text-white"
-            style={{ textShadow: "0 0 2px #000, 0 0 4px #000, 0 1px 2px #fff" }}
+            className="block select-none whitespace-pre rounded-md border border-white/35 bg-black/55 px-3 py-1.5 text-base font-bold leading-snug tracking-tight text-white backdrop-blur-[2px]"
+            style={{
+              textShadow:
+                "0 0 2px #000, 0 0 6px #000, 0 0 12px rgba(0,0,0,0.85), 0 1px 0 #fff",
+            }}
           >
             {watermarkText}
           </span>
@@ -797,12 +812,8 @@ const LessonVideoPlayer = ({
           <div className="flex-1" />
 
           {/* Volume control */}
-          <div
-            className="relative flex items-center"
-            onMouseEnter={() => setVolumeSliderVisible(true)}
-            onMouseLeave={() => setVolumeSliderVisible(false)}
-          >
-            {volumeSliderVisible ? (
+          <div ref={volumeControlRef} className="relative flex items-center">
+            {volumePopoverOpen ? (
               <div className="absolute bottom-8 left-1/2 z-50 flex -translate-x-1/2 flex-col items-center gap-1 rounded-lg bg-black/90 px-2 py-3 shadow-xl">
                 <span className="text-[9px] tabular-nums text-white/60">{volumePct}%</span>
                 <input
@@ -828,8 +839,12 @@ const LessonVideoPlayer = ({
             <button
               type="button"
               className="flex h-7 w-7 shrink-0 items-center justify-center rounded text-white hover:bg-white/15 focus-visible:outline-none"
-              onClick={toggleMute}
-              aria-label={muted ? "Unmute" : "Mute"}
+              onClick={(event) => {
+                event.stopPropagation();
+                setVolumePopoverOpen((open) => !open);
+              }}
+              aria-label={volumePopoverOpen ? "Hide volume control" : "Show volume control"}
+              aria-pressed={volumePopoverOpen}
             >
               <VolumeIcon className="h-4 w-4" />
             </button>

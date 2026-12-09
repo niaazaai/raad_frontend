@@ -258,7 +258,7 @@ const StudentDashboardPage = () => {
             You don&apos;t have any enrollments yet. Browse the catalog to find a course.
           </p>
           <Button type="button" className="mt-6" asChild>
-            <Link to="/explore-courses">Explore courses</Link>
+            <Link to="/courses/finance">Explore courses</Link>
           </Button>
         </div>
       ) : (

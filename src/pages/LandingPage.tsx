@@ -43,7 +43,7 @@ const ProgramsSection = () => {
             <p className={sectionSubtitleClass}>{t("programs.subtitle")}</p>
           </div>
           <Button asChild variant="outline" className="h-auto shrink-0 gap-2 rounded-full px-6 py-2.5">
-            <a href="/explore-courses" className="inline-flex items-center gap-2">
+            <a href="/courses/finance" className="inline-flex items-center gap-2">
               {t("programs.viewAll")}
               <NavArrowRight className="h-4 w-4" />
             </a>
