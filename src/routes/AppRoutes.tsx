@@ -107,7 +107,7 @@ const AppRoutes = () => {
         }
       />
 
-      {/* Raad Institute marketing site (from raad.af) */}
+      {/* Public website pages */}
       <Route
         element={
           <Suspense fallback={<PageLoader />}>

@@ -3,6 +3,7 @@ import editorial from './content/course-editorial.json';
 import categoryCopy from './content/course-categories.json';
 import {courseAvailability,courseEnquiry,courseLogistics,filterCourses,financeSummaries} from './content/course-catalogue';
 import {Link,Intro,Button,Icon,CourseSearch,SectionHeading,CTA,ArrowUpRight} from './site-components';
+import {LiveCourseCatalogue} from './LiveCourseCatalogue';
 
 type CourseEditorial={overviewHeading:string;introduction:string[];learningAreas:string[];audience:string;skills:string[];application:string;financeHeading?:string;financeText?:string;whyRaad:string;outcome:string;related:string[]};
 const details=editorial as Record<string,CourseEditorial>;
@@ -28,7 +29,7 @@ export function CataloguePage({category}:{category?:string}){
     {categoryBody&&<><h3>Who These Courses Are For</h3><p>{categoryBody.audience}</p><h3>Practical Outcomes to Explore</h3><ul>{categoryBody.outcomes.map(outcome=><li key={outcome}>{outcome}</li>)}</ul><p>{categoryBody.guidance}</p></>}
     {cat&&categoryLinks[cat.slug]?.map(link=><p key={link.href}><Link href={link.href}>{link.label}</Link></p>)}
    </div>
-   <CourseSearch initialCategory={category||'all'} items={courses}/>
+   {category==='finance' ? <LiveCourseCatalogue /> : <CourseSearch initialCategory={category||'all'} items={courses}/>}
   </div></section>
   <CTA title={cat?'Discuss your next step in '+cat.name.toLowerCase():'What would you like to learn next?'} text={courseLogistics} buttonLabel={action}/>
  </>;

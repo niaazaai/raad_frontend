@@ -3,13 +3,12 @@ import {homepageSeo} from './homepage-copy';
 import courseMetadata from './content/course-metadata.json';
 import {allRoutes,pageTitle,papers,paperPath,programmes,people,courses,coursePath,articles,articlePath,contact,socialLinks,approvedFounderMessages} from './content/site';
 import {paperFacts} from './content/paper-data';
-import {configuredSiteOrigin} from './runtime-config';
-export const SITE_ORIGIN=configuredSiteOrigin||'https://raad.khaleqdad-2552.chatgpt.site';
+import {activeSiteOrigin} from './runtime-config';
 export const ORGANIZATION_ID='https://www.raad.af/#organization';
 export const REVIEW_DATE='2026-09-14';
 export const updatedPaths=new Set([...papers.map(p=>paperPath(p.code)),'/qualifications/fia','/qualifications/acca/applied-knowledge','/qualifications/acca/applied-skills','/qualifications/acca/strategic-professional']);
 export function isIndexable(path:string){return allRoutes.includes(path)&&!/^\/courses(\/|$)/.test(path)&&(!/^\/about\/founders(\/|$)/.test(path)||Boolean(approvedFounderMessages[path.split('/')[3]]))&&!['/student-portal','/sitemap','/privacy-policy','/cookie-policy'].includes(path)}
-export function canonicalUrl(path:string){return SITE_ORIGIN+(path==='/'?'/':path.replace(/\/$/,''))}
+export function canonicalUrl(path:string){const origin=activeSiteOrigin();return origin+(path==='/'?'/':path.replace(/\/$/,''))}
 const descriptions:Record<string,string>={
  '/':homepageSeo.description,
  '/blog':'Read the Raad Blog for ACCA, FIA and CIA study guidance, qualification updates and stories from our learning community in Kabul, Afghanistan.',
@@ -57,7 +56,8 @@ export function pageSeo(path:string){
 }
 export function metadataForPath(path:string):Metadata{
  const page=pageSeo(path);
- return {metadataBase:new URL(SITE_ORIGIN),title:{absolute:page.title},description:page.description,alternates:{canonical:page.canonical},robots:{index:page.index,follow:true},openGraph:{type:page.article?'article':'website',locale:'en_US',siteName:path==='/'||path==='/courses'||path.startsWith('/courses/')?'Raad':'Raad Institute',title:page.title,description:page.description,url:page.canonical,images:[{url:SITE_ORIGIN+page.image,alt:page.imageAlt}]},twitter:{card:'summary_large_image',title:page.title,description:page.description,images:[SITE_ORIGIN+page.image]}};
+ const origin=activeSiteOrigin();
+ return {metadataBase:new URL(origin),title:{absolute:page.title},description:page.description,alternates:{canonical:page.canonical},robots:{index:page.index,follow:true},openGraph:{type:page.article?'article':'website',locale:'en_US',siteName:path==='/'||path==='/courses'||path.startsWith('/courses/')?'Raad':'Raad Institute',title:page.title,description:page.description,url:page.canonical,images:[{url:origin+page.image,alt:page.imageAlt}]},twitter:{card:'summary_large_image',title:page.title,description:page.description,images:[origin+page.image]}};
 }
-export const organization={'@context':'https://schema.org','@type':'EducationalOrganization','@id':ORGANIZATION_ID,name:'Raad Institute',url:'https://www.raad.af/',logo:SITE_ORIGIN+'/assets/v2/raad-circle.png',image:SITE_ORIGIN+'/assets/v2/raad-kabul-building.jpeg',email:contact.email,telephone:contact.tel,address:{'@type':'PostalAddress',streetAddress:contact.address,addressLocality:'Kabul',addressCountry:'AF'},sameAs:socialLinks.map(profile=>profile.href)};
+export function organizationSchema(){const origin=activeSiteOrigin();return {'@context':'https://schema.org','@type':'EducationalOrganization','@id':ORGANIZATION_ID,name:'Raad Institute',url:'https://www.raad.af/',logo:origin+'/assets/v2/raad-circle.png',image:origin+'/assets/v2/raad-kabul-building.jpeg',email:contact.email,telephone:contact.tel,address:{'@type':'PostalAddress',streetAddress:contact.address,addressLocality:'Kabul',addressCountry:'AF'},sameAs:socialLinks.map(profile=>profile.href)};}
 export function paperLearningResource(path:string){const page=pageSeo(path),paper=page.paper;if(!paper)return null;const facts=paperFacts[paper.code];return {'@type':'LearningResource','@id':page.canonical+'#guide',url:page.canonical,name:paper.code+' — '+paper.name,description:page.description,identifier:paper.code,inLanguage:'en',learningResourceType:'Study guide',educationalLevel:facts.level.replaceAll('-',' '),teaches:paper.outcomes,dateModified:REVIEW_DATE,publisher:{'@id':ORGANIZATION_ID},citation:facts.sources.map(s=>s.url)}}
