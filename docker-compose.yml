@@ -4,8 +4,8 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
-        VITE_APP_NAME: ${VITE_APP_NAME:-Raad LMS}
-        VITE_APP_URL: ${VITE_APP_URL:-http://127.0.0.1}
+        VITE_APP_NAME: ${VITE_APP_NAME:-Raad Institute}
+        VITE_APP_URL: ${VITE_APP_URL:-https://raad.af}
     image: raad-frontend:${APP_IMAGE_TAG:-local}
     container_name: raad-frontend
     ports:
