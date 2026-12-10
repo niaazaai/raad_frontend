@@ -12,8 +12,6 @@ import { useAuthStore } from "@/store";
 import { cn } from "@/lib/utils";
 import { getSafeRedirectPath } from "@/lib/authRedirect";
 import { gateForPath } from "@/routes/routeGate";
-import { useAppSurface } from "@/lib/appSurface";
-
 function pathAfterLogin(user: User | null | undefined, rawRedirect: string | null): string {
   const home = getDashboardPath(user?.type ?? "student");
   const redirect = getSafeRedirectPath(rawRedirect);
@@ -72,7 +70,6 @@ const LogoRaysPanel = () => (
 );
 
 const LoginPage = () => {
-  useAppSurface("lms");
   const navigate = useNavigate();
   const location = useLocation();
   const [searchParams] = useSearchParams();

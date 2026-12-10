@@ -1,5 +1,4 @@
 import { Suspense, useEffect } from "react";
-import { useAppSurface } from "@/lib/appSurface";
 import { Outlet, useLocation } from "react-router-dom";
 import "./marketing-styles";
 import { motionBootstrap } from "./motion/bootstrap";
@@ -14,7 +13,6 @@ import { pageSeo } from "./seo-data";
 
 const MarketingSiteLayout = () => {
   const { pathname } = useLocation();
-  useAppSurface("marketing");
 
   useEffect(() => {
     const bootstrapId = "raad-motion-bootstrap";

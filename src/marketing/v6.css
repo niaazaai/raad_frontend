@@ -24,8 +24,7 @@ html[data-appearance=motion] {
   --reveal-distance:20px; --reveal-duration:740ms; --hover-rise:-4px;
   --hero-copy-duration:820ms; --parallax-strength:1;
 }
-body {isolation:isolate}
-html body {background:var(--background)}
+html[data-app-surface="marketing"] body {isolation:isolate;background:var(--background)}
 .page-atmosphere {position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:layout paint;--scene-strength:.7;--scroll-drift:0px}
 .page-atmosphere[data-family=home] {--scene-strength:1}
 .page-atmosphere[data-family=about] {--scene-strength:.74}

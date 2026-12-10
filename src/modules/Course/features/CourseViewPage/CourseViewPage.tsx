@@ -34,7 +34,6 @@ import { AuthStatus } from "@/data/enums";
 import { sanitizeHtml } from "@/lib/sanitizeHtml";
 import { cn } from "@/lib/utils";
 import { AF_PHONE_HINT, AF_PHONE_REGEX, keepPhoneChars } from "@/lib/afPhone";
-import { useAppSurface } from "@/lib/appSurface";
 import { enrollmentProfileComplete } from "@/lib/studentEnrollmentProfile";
 import { RequestMethod } from "@/data/constants/methods";
 import { useMutationApi, useQueryApi } from "@/hooks";
@@ -113,7 +112,6 @@ interface StudentSelfProfile {
 type EnrollmentData = z.infer<typeof EnrollmentSchema>;
 
 const CourseViewPage = () => {
-  useAppSurface("lms");
   const { t } = useTranslation();
   const navigate = useNavigate();
   const { user, status, isAuthenticated, fetchUser } = useAuth();

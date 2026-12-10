@@ -29,7 +29,7 @@ export function HomeLiveCourses() {
       <div className="container">
         <div className="paper-courses-heading">
           <span className="eyebrow">LEARN PAPER BY PAPER</span>
-          <h2 id="paper-courses-title">Explore Our Paperwise Courses</h2>
+          <h2 id="paper-courses-title">Explore Our Courses</h2>
           <p>
             Browse active Raad LMS courses. Open a course for the outline, fee, and how to enrol, or explore the full
             finance catalogue.

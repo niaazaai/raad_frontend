@@ -28,7 +28,6 @@ import {
 } from "@/modules/Course/features/CourseViewPage/useLessonPlayback";
 import { cn } from "@/lib/utils";
 import { enrollmentProfileComplete } from "@/lib/studentEnrollmentProfile";
-import { useAppSurface } from "@/lib/appSurface";
 import LearnLessonTabs from "./LearnLessonTabs";
 import UnitOrderModal from "./UnitOrderModal";
 
@@ -131,7 +130,6 @@ function PlaylistLesson({
 }
 
 const CoursePlayerPage = () => {
-  useAppSurface("lms");
   const navigate = useNavigate();
   const { user } = useAuth();
   const { t } = useTranslation();
