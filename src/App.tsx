@@ -4,6 +4,7 @@ import { initializeTheme } from "./store";
 import { useEffect } from "react";
 import { ConfirmDialogProvider } from "./components/ui";
 import { SessionBootstrap } from "./features/auth";
+import MarketingSurfaceSync from "./providers/MarketingSurfaceSync";
 
 function App() {
   useEffect(() => {
@@ -13,6 +14,7 @@ function App() {
   return (
     <ConfirmDialogProvider>
       <SessionBootstrap />
+      <MarketingSurfaceSync />
       <AppRoutes />
       <Toaster
         position="top-right"
