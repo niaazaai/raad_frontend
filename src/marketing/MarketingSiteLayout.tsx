@@ -1,4 +1,4 @@
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, type ReactNode } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import "./marketing-styles";
 import { motionBootstrap } from "./motion/bootstrap";
@@ -11,7 +11,7 @@ import { SiteMotion } from "./site-motion";
 import { OrganizationSchema } from "./organization-schema";
 import { pageSeo } from "./seo-data";
 
-const MarketingSiteLayout = () => {
+const MarketingSiteLayout = ({ children }: { children?: ReactNode }) => {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -44,7 +44,7 @@ const MarketingSiteLayout = () => {
     <ExperienceProvider>
       <PageAtmosphere />
       <Header />
-      <Outlet />
+      {children ?? <Outlet />}
       <Footer />
       <Nexa />
       <Suspense fallback={null}>
