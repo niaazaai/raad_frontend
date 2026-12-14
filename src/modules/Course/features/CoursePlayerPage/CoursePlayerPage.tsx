@@ -167,7 +167,7 @@ const CoursePlayerPage = () => {
       studentProfile?.student_code ||
       (payload?.student_code ? String(payload.student_code) : "") ||
       String(user.id);
-    return `${displayName}\nStudent ID ${studentId}`;
+    return `${displayName} · ${studentId}`;
   }, [payload?.student_code, studentProfile, user]);
   const recordWatch = useRecordLessonWatch();
 
