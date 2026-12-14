@@ -12,6 +12,8 @@ export function canonicalUrl(path:string){const origin=activeSiteOrigin();return
 const descriptions:Record<string,string>={
  '/':homepageSeo.description,
  '/blog':'Read the Raad Blog for ACCA, FIA and CIA study guidance, qualification updates and stories from our learning community in Kabul, Afghanistan.',
+ '/blogs':'Read the Raad Blog for ACCA, FIA and CIA study guidance, qualification updates and stories from our learning community in Kabul, Afghanistan.',
+ '/students':'Meet Raad students and the success stories published by Raad Institute in Kabul.',
  '/qualifications':'Compare FIA, ACCA and CIA study pathways at Raad Institute in Kabul. Understand papers, progression and options for classroom or online learning in Afghanistan.',
  '/qualifications/fia':'Explore all seven FIA papers, diploma requirements, entry routes and progression to ACCA. Plan foundation accounting study with Raad Institute in Kabul.',
  '/qualifications/acca':'Explore ACCA in Afghanistan: Applied Knowledge, Applied Skills and Strategic Professional. Find paper guides and plan your study with Raad Institute in Kabul.',
