@@ -16,6 +16,7 @@ const CourseViewPage = lazy(() => import("@/modules/Course/features/CourseViewPa
 const MarketingSiteLayout = lazy(() => import("@/marketing/MarketingSiteLayout"));
 const MarketingHome = lazy(() => import("@/marketing/MarketingHome"));
 const MarketingSubpage = lazy(() => import("@/marketing/MarketingSubpage"));
+const PublicPortalGate = lazy(() => import("@/marketing/PublicPortalGate"));
 
 // Error pages
 const NotFoundPage = lazy(() => import("@/pages/errors/NotFound"));
@@ -28,6 +29,23 @@ const AppRoutes = () => {
 
   return (
     <Routes location={location}>
+      <Route
+        path="/students"
+        element={
+          <Suspense fallback={<PageLoader />}>
+            <PublicPortalGate kind="students" />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/blogs"
+        element={
+          <Suspense fallback={<PageLoader />}>
+            <PublicPortalGate kind="blogs" />
+          </Suspense>
+        }
+      />
+
       {/* Protected routes: AuthWrapper + Layout wrap only this branch */}
       <Route
         element={
@@ -36,7 +54,7 @@ const AppRoutes = () => {
           </AuthWrapper>
         }
       >
-        {ProtectedRoutes.map((route, routeIndex) => {
+        {ProtectedRoutes.filter((route) => route.path !== "/students" && route.path !== "/blogs").map((route, routeIndex) => {
           const routeKey = `protected-${routeIndex}-${route.path}`;
           const allowed = canAccessRoute(route, auth);
           const content = (
