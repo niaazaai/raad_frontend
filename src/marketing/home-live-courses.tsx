@@ -1,24 +1,7 @@
 import { useMemo } from "react";
 import Link from "./raad-link";
-import { ArrowUpRight, Icon } from "./site-components";
-import {
-  getPublicCoursesFromResponse,
-  usePublicCourses,
-  type PublicCourseListItem,
-} from "@/hooks/usePublicCourses";
-
-function plainText(value: string | null): string {
-  if (!value) return "";
-  return value.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-}
-
-function priceLabel(course: PublicCourseListItem): string {
-  if (course.is_free) return "Free";
-  if (course.price == null || String(course.price).trim() === "") return "Ask about fees";
-  const amount = Number(course.price);
-  if (Number.isNaN(amount)) return String(course.price);
-  return Number.isInteger(amount) ? String(amount) : amount.toFixed(2);
-}
+import { getPublicCoursesFromResponse, usePublicCourses } from "@/hooks/usePublicCourses";
+import { LiveCourseCard } from "./live-course-card";
 
 export function HomeLiveCourses() {
   const { data, isLoading, isError } = usePublicCourses({ page: 1, per_page: 6 });
@@ -49,21 +32,7 @@ export function HomeLiveCourses() {
         ) : (
           <div className="home-paper-course-grid course-grid">
             {courses.map((course) => (
-              <Link key={course.id} className="course-card" href={`/course/courses/${course.id}/view`}>
-                <div className="course-visual finance">
-                  <Icon name="calculator" />
-                  <span>Finance</span>
-                  <ArrowUpRight size={21} />
-                </div>
-                <div className="course-info">
-                  <h3>{course.title || "Course"}</h3>
-                  <p>
-                    {plainText(course.short_description) ||
-                      "Open this course to see the outline, fee, and how to enrol."}
-                  </p>
-                  <span className="course-status">{priceLabel(course)} · View course</span>
-                </div>
-              </Link>
+              <LiveCourseCard key={course.id} course={course} />
             ))}
           </div>
         )}
