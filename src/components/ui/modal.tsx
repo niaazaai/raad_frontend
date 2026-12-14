@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { createPortal } from "react-dom";
 import { X as Xmark } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -48,12 +49,13 @@ const ModalOverlay = ({ className }: ModalOverlayProps) => {
   const context = React.useContext(ModalContext);
   if (!context?.open) return null;
 
-  return (
+  return createPortal(
     <div
       className={cn("fixed inset-0 z-50 bg-black/40 backdrop-blur-[1px]", className)}
       onClick={context.onClose}
       aria-hidden
-    />
+    />,
+    document.body,
   );
 };
 
@@ -67,7 +69,7 @@ const ModalContent = ({ className, children, showClose = true }: ModalContentPro
   const context = React.useContext(ModalContext);
   if (!context?.open) return null;
 
-  return (
+  return createPortal(
     <div
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
       onClick={context.onClose}
@@ -93,7 +95,8 @@ const ModalContent = ({ className, children, showClose = true }: ModalContentPro
         ) : null}
         {children}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 };
 
