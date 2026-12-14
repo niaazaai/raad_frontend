@@ -21,8 +21,8 @@ export type ShowcaseCardData={
 export type ShowcaseItem={id:string;label:string;card:ShowcaseCardData;readingText?:string};
 
 /** The same content card works in a carousel or a searchable directory. */
-export function ShowcaseCard({card,active=true,tabIndex,heading:Heading='h3'}:{card:ShowcaseCardData;active?:boolean;tabIndex?:number;heading?:'h2'|'h3'}){
-  return <Link href={card.href} className="showcase-card" data-active={active} data-card-theme={card.theme} tabIndex={tabIndex} aria-label={card.label} draggable={false}>
+export function ShowcaseCard({card,active=true,tabIndex,heading:Heading='h3',id}:{card:ShowcaseCardData;active?:boolean;tabIndex?:number;heading?:'h2'|'h3';id?:string}){
+  return <Link href={card.href} id={id} className="showcase-card" data-active={active} data-card-theme={card.theme} tabIndex={tabIndex} aria-label={card.label} draggable={false}>
     <div className="showcase-photo">
       <ResponsiveImage src={card.image.src} alt={card.image.alt} width={card.image.width} height={card.image.height} style={{objectPosition:card.image.position||'50% 32%'}} loading="lazy" decoding="async" draggable={false}/>
       <span className="showcase-category">{card.category}</span>
