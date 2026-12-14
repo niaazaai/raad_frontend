@@ -310,7 +310,11 @@ const CourseViewPage = () => {
   const longDesc = String(course.long_description ?? "").trim();
   const prerequisites = String(course.prerequisites ?? "").trim();
   const bannerUrl =
-    typeof course.banner_url === "string" && course.banner_url ? course.banner_url : null;
+    typeof course.banner_url === "string" && course.banner_url
+      ? course.banner_url
+      : typeof course.thumbnail_url === "string" && course.thumbnail_url
+        ? course.thumbnail_url
+        : null;
   const language = String(course.language ?? "—");
   const level = courseLevelLabel(course.level);
 
