@@ -32,10 +32,8 @@ const PORTAL_PATH_PREFIXES = [
   "/roles",
   "/permissions",
   "/activity-log",
-  "/blogs",
   "/classes",
   "/attendance",
-  "/students",
   "/instructors",
   "/course/",
 ] as const;
@@ -46,8 +44,18 @@ function normalizePath(pathname: string): string {
   return path.replace(/\/+$/, "") || "/";
 }
 
+/** Exact staff URLs. Child paths such as /blogs/12 stay on the public website. */
+const PORTAL_EXACT_PATHS = new Set(["/blogs", "/students"]);
+
+let appSurfaceOverride: AppSurface | null = null;
+
+export function setAppSurfaceOverride(surface: AppSurface | null): void {
+  appSurfaceOverride = surface;
+}
+
 export function resolveAppSurface(pathname: string): AppSurface {
   const path = normalizePath(pathname);
+  if (PORTAL_EXACT_PATHS.has(path)) return "portal";
   for (const prefix of PORTAL_PATH_PREFIXES) {
     const bare = prefix.replace(/\/$/, "");
     if (path === bare || path.startsWith(prefix)) {
@@ -92,7 +100,8 @@ function clearMarketingDocumentState(): void {
  * `data-app-surface` attribute so IMS styles from index.css stay default.
  */
 export function syncMarketingSurface(pathname: string): void {
-  if (resolveAppSurface(pathname) === "marketing") {
+  const surface = appSurfaceOverride ?? resolveAppSurface(pathname);
+  if (surface === "marketing") {
     document.documentElement.dataset.appSurface = "marketing";
     return;
   }
