@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Outlet } from "react-router-dom";
 import { useLayoutStore } from "@/store";
 import { useLocaleStore, applyAdminLocale } from "@/store/locale/localeStore";
@@ -6,7 +6,7 @@ import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 
-const MainLayout = () => {
+const MainLayout = ({ children }: { children?: ReactNode }) => {
   const { sidebarCollapsed, setSidebarCollapsed } = useLayoutStore();
   const locale = useLocaleStore((s) => s.locale);
 
@@ -27,7 +27,7 @@ const MainLayout = () => {
         <Header />
         <div className="flex min-h-0 min-w-0 flex-1 flex-col overflow-x-hidden overflow-y-auto p-3 sm:p-4">
           <div className="flex h-full min-h-0 min-w-0 max-w-full flex-1 flex-col">
-            <Outlet />
+            {children ?? <Outlet />}
           </div>
         </div>
       </SidebarInset>
