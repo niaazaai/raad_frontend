@@ -691,16 +691,10 @@ const LessonVideoPlayer = ({
       {/* Watermark */}
       {watermarkText ? (
         <div
-          className="pointer-events-none absolute z-20 transition-all duration-1000"
+          className="pointer-events-none absolute z-20 max-w-[46%] transition-all duration-1000"
           style={{ opacity: 1, ...wmPos }}
         >
-          <span
-            className="block select-none whitespace-pre rounded-md border border-white/35 bg-black/55 px-3 py-1.5 text-base font-bold leading-snug tracking-tight text-white backdrop-blur-[2px]"
-            style={{
-              textShadow:
-                "0 0 2px #000, 0 0 6px #000, 0 0 12px rgba(0,0,0,0.85), 0 1px 0 #fff",
-            }}
-          >
+          <span className="block select-none truncate whitespace-nowrap text-[11px] font-bold leading-none tracking-wide text-[#374151]">
             {watermarkText}
           </span>
         </div>
