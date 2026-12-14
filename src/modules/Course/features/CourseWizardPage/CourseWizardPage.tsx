@@ -223,6 +223,27 @@ function mediaUrlForPreview(path: unknown): string | undefined {
   return undefined;
 }
 
+function courseSaveErrorMessage(err: unknown): string {
+  if (err && typeof err === "object" && "fieldErrors" in err) {
+    const fields = (err as { fieldErrors?: Record<string, string> }).fieldErrors;
+    const first = fields
+      ? Object.values(fields).find((message) => message.trim() !== "")
+      : undefined;
+    if (first) return first;
+  }
+  if (err instanceof Error && err.message.trim() !== "") return err.message;
+  return "Could not save the course";
+}
+
+function signedMediaUrl(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  const trimmed = value.trim();
+  if (trimmed.startsWith("http://") || trimmed.startsWith("https://") || trimmed.startsWith("/")) {
+    return trimmed;
+  }
+  return null;
+}
+
 function AttachmentFileActions({ url, label }: { url: string; label: string }) {
   if (!url) return null;
   return (
@@ -613,6 +634,9 @@ const CourseWizardPage = () => {
   const [savedLegacyLevel, setSavedLegacyLevel] = useState<string | null>(null);
   const [thumbnailFile, setThumbnailFile] = useState<File | null>(null);
   const [bannerFile, setBannerFile] = useState<File | null>(null);
+  const [thumbnailPreviewUrl, setThumbnailPreviewUrl] = useState<string | null>(null);
+  const [bannerPreviewUrl, setBannerPreviewUrl] = useState<string | null>(null);
+  const hydratedCourseIdRef = useRef<number | null>(null);
 
   const [moduleModalOpen, setModuleModalOpen] = useState(false);
   const [newModuleTitle, setNewModuleTitle] = useState("");
@@ -740,14 +764,20 @@ const CourseWizardPage = () => {
     setSavedLegacyLevel(nextLevel || !rawLevel ? null : rawLevel);
     setValue("thumbnail", String(detail.thumbnail ?? ""));
     setValue("banner", String(detail.banner ?? ""));
+    setThumbnailPreviewUrl(signedMediaUrl(detail.thumbnail_url));
+    setBannerPreviewUrl(signedMediaUrl(detail.banner_url));
+    const detailId = Number(detail.id ?? 0);
+    if (hydratedCourseIdRef.current != null && hydratedCourseIdRef.current !== detailId) {
+      setThumbnailFile(null);
+      setBannerFile(null);
+    }
+    hydratedCourseIdRef.current = detailId > 0 ? detailId : hydratedCourseIdRef.current;
     const instructorId = Number(detail.instructor_id ?? 0);
     setValue("instructor_id", instructorId > 0 ? instructorId : undefined);
     setValue("is_featured", toCourseFlag(detail.is_featured));
     setValue("is_popular", toCourseFlag(detail.is_popular));
     setValue("is_new", toCourseFlag(detail.is_new));
     setValue("is_free", toCourseFlag(detail.is_free));
-    setThumbnailFile(null);
-    setBannerFile(null);
     const planIdsRaw = detail.subscription_plan_ids;
     if (Array.isArray(planIdsRaw)) {
       setSelectedSubscriptionPlanIds(
@@ -792,7 +822,7 @@ const CourseWizardPage = () => {
     setValue("course_sub_category_id", id, { shouldDirty: true, shouldValidate: true });
   };
 
-  const onSubmit = (values: FormData) => {
+  const buildCoursePayload = (values: FormData): Record<string, unknown> => {
     const payload: Record<string, unknown> = {
       course_main_category_id: values.course_main_category_id,
       course_sub_category_id: values.course_sub_category_id,
@@ -805,7 +835,9 @@ const CourseWizardPage = () => {
       long_description: values.long_description,
       prerequisites: values.prerequisites,
       language: values.language,
-      instructor_id: values.instructor_id,
+      instructor_id: values.instructor_id && Number(values.instructor_id) > 0
+        ? Number(values.instructor_id)
+        : null,
       is_featured: toCourseFlag(values.is_featured),
       is_popular: toCourseFlag(values.is_popular),
       is_new: toCourseFlag(values.is_new),
@@ -814,28 +846,38 @@ const CourseWizardPage = () => {
       subscription_plan_ids: selectedSubscriptionPlanIds,
     };
     if (values.level) payload.level = values.level;
+    if (thumbnailFile) payload.thumbnail_file = thumbnailFile;
+    else payload.thumbnail = values.thumbnail ?? "";
+    if (bannerFile) payload.banner_file = bannerFile;
+    else payload.banner = values.banner ?? "";
+    return payload;
+  };
 
-    if (thumbnailFile) {
-      payload.thumbnail_file = thumbnailFile;
-    } else {
-      payload.thumbnail = values.thumbnail ?? "";
-    }
+  const rememberSavedMedia = (saved: Record<string, unknown> | null) => {
+    if (!saved) return;
+    setThumbnailPreviewUrl(signedMediaUrl(saved.thumbnail_url));
+    setBannerPreviewUrl(signedMediaUrl(saved.banner_url));
+    if (typeof saved.thumbnail === "string") setValue("thumbnail", saved.thumbnail);
+    if (typeof saved.banner === "string") setValue("banner", saved.banner);
+    setThumbnailFile(null);
+    setBannerFile(null);
+  };
 
-    if (bannerFile) {
-      payload.banner_file = bannerFile;
-    } else {
-      payload.banner = values.banner ?? "";
-    }
-
+  const onSubmit = async (values: FormData) => {
+    const payload = buildCoursePayload(values);
     const targetId = editId ?? draftCourseId;
-    if (targetId && !Number.isNaN(targetId)) {
-      updateMutation.mutate(
-        { id: targetId, body: payload },
-        { onSuccess: () => navigate("/course/courses") }
-      );
-      return;
+    try {
+      if (targetId && !Number.isNaN(targetId)) {
+        const res = await updateMutation.mutateAsync({ id: targetId, body: payload });
+        rememberSavedMedia(getCourseEntityDetailFromResponse(res));
+      } else {
+        const res = await createMutation.mutateAsync(payload);
+        rememberSavedMedia(getCourseEntityDetailFromResponse(res));
+      }
+      navigate("/course/courses");
+    } catch (err) {
+      toast.error(courseSaveErrorMessage(err));
     }
-    createMutation.mutate(payload, { onSuccess: () => navigate("/course/courses") });
   };
 
   /**
@@ -869,34 +911,9 @@ const CourseWizardPage = () => {
     if (!(await validateCoreCourseFields())) {
       throw new Error("Course details are incomplete");
     }
-    const values = getValues();
-    const payload: Record<string, unknown> = {
-      course_main_category_id: values.course_main_category_id,
-      course_sub_category_id: values.course_sub_category_id,
-      course_module_id:
-        values.course_module_id != null && Number(values.course_module_id) > 0
-          ? Number(values.course_module_id)
-          : null,
-      title: values.title,
-      short_description: values.short_description,
-      long_description: values.long_description,
-      prerequisites: values.prerequisites,
-      language: values.language,
-      ...(values.level ? { level: values.level } : {}),
-      instructor_id: values.instructor_id,
-      is_featured: toCourseFlag(values.is_featured),
-      is_popular: toCourseFlag(values.is_popular),
-      is_new: toCourseFlag(values.is_new),
-      is_free: toCourseFlag(values.is_free),
-      status: "active",
-      subscription_plan_ids: selectedSubscriptionPlanIds,
-    };
-    if (thumbnailFile) payload.thumbnail_file = thumbnailFile;
-    else payload.thumbnail = values.thumbnail ?? "";
-    if (bannerFile) payload.banner_file = bannerFile;
-    else payload.banner = values.banner ?? "";
-
+    const payload = buildCoursePayload(getValues());
     const res = await createMutation.mutateAsync(payload);
+    rememberSavedMedia(getCourseEntityDetailFromResponse(res));
     const fromEnvelope = getCourseEntityDetailFromResponse(res as unknown);
     const fallbackId =
       res && typeof res === "object" && res !== null && "id" in res
@@ -918,6 +935,13 @@ const CourseWizardPage = () => {
       if (currentStep === 1 && !viewMode) {
         const createdNow = editId == null && draftCourseId == null;
         const nid = await ensureCoursePersisted();
+        if (!createdNow) {
+          const res = await updateMutation.mutateAsync({
+            id: nid,
+            body: buildCoursePayload(getValues()),
+          });
+          rememberSavedMedia(getCourseEntityDetailFromResponse(res));
+        }
         if (createdNow) {
           const nextStep = Math.min(currentStep + 1, steps.length - 1);
           setCurrentStep(nextStep);
@@ -944,8 +968,9 @@ const CourseWizardPage = () => {
         }
       }
       setCurrentStep((prev) => Math.min(prev + 1, steps.length - 1));
-    } catch {
-      /* create/update draft failed — stay on step */
+    } catch (err) {
+      if (err instanceof Error && err.message === "Course details are incomplete") return;
+      toast.error(courseSaveErrorMessage(err));
     }
   };
 
@@ -1561,27 +1586,37 @@ const CourseWizardPage = () => {
                 <ImageDropzone
                   accept="image/jpeg,image/png,image/webp,image/gif"
                   label="Thumbnail"
-                  hint="JPEG, PNG, WebP or GIF — click or drag to upload"
+                  hint="JPEG, PNG, WebP or GIF — up to 10 MB"
                   value={thumbnailFile}
                   onSelect={(file) => {
                     setThumbnailFile(file);
-                    if (!file) setValue("thumbnail", "");
+                    if (!file) {
+                      setValue("thumbnail", "");
+                      setThumbnailPreviewUrl(null);
+                    }
                   }}
                   previewMode="square"
-                  initialPreviewUrl={thumbnailFile ? null : mediaUrlForPreview(watch("thumbnail"))}
+                  initialPreviewUrl={
+                    thumbnailFile ? null : thumbnailPreviewUrl ?? mediaUrlForPreview(watch("thumbnail"))
+                  }
                   initialPreviewName={(watch("thumbnail") ?? "").trim() || null}
                 />
                 <ImageDropzone
                   accept="image/jpeg,image/png,image/webp,image/gif"
                   label="Banner"
-                  hint="Wide banner — JPEG, PNG, WebP or GIF"
+                  hint="Wide banner — JPEG, PNG, WebP or GIF — up to 10 MB"
                   value={bannerFile}
                   onSelect={(file) => {
                     setBannerFile(file);
-                    if (!file) setValue("banner", "");
+                    if (!file) {
+                      setValue("banner", "");
+                      setBannerPreviewUrl(null);
+                    }
                   }}
                   previewMode="wide"
-                  initialPreviewUrl={bannerFile ? null : mediaUrlForPreview(watch("banner"))}
+                  initialPreviewUrl={
+                    bannerFile ? null : bannerPreviewUrl ?? mediaUrlForPreview(watch("banner"))
+                  }
                   initialPreviewName={(watch("banner") ?? "").trim() || null}
                 />
               </div>
