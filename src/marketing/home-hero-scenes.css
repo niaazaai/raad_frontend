@@ -19,7 +19,8 @@ html .home-scene-hero .cinema-copy-inner[data-scene-active=true] {opacity:1;visi
 html .home-scene-hero .cinema-copy-inner[inert] a {pointer-events:none}
 .home-scene-hero .hero-scene-actions {display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;margin-top:28px}
 html .home-scene-hero .hero-scene-actions :is(.button,.hero-secondary-link) {margin:0}
-.home-scene-hero .hero-scene-actions .button {min-height:48px}
+.home-scene-hero .hero-scene-actions .button {min-height:48px;color:#064f9c;background:#fff;border-color:#fff}
+.home-scene-hero .hero-scene-actions .hero-secondary-link {color:#f0f5ff}
 .home-scene-hero[data-scene=community] .hero-scene-actions .button {font-weight:800;box-shadow:0 8px 24px #001b4140}
 .home-scene-hero .hero-thumbnail-controls {max-width:610px;z-index:4}
 /* Embla continues to own dragging, swiping and selection. The photographs

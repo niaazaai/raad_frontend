@@ -43,8 +43,13 @@ const MARKETING_STYLE_MARKERS = [
   "MarketingSiteLayout",
   "marketing-styles",
   "register-account",
+  "Register-",
   "/marketing/",
+  "raad-motion-tokens",
 ] as const;
+
+/** The IMS portal stylesheet, in Vite dev and in the production build. */
+const PORTAL_STYLE_MARKERS = ["assets/css/index.css", "/assets/index-"] as const;
 
 function normalizePath(pathname: string): string {
   const path = pathname.split("?")[0].split("#")[0];
@@ -85,13 +90,19 @@ function marketingStyleIdentity(node: Element): string {
   return `${href} ${viteId} ${node.id}`;
 }
 
+function isStylesheetNode(node: Element): node is HTMLLinkElement | HTMLStyleElement {
+  if (node instanceof HTMLStyleElement) return true;
+  if (!(node instanceof HTMLLinkElement)) return false;
+  return node.rel === "stylesheet" || node.relList.contains("stylesheet");
+}
+
+function isPortalStyleNode(node: Element): boolean {
+  const identity = marketingStyleIdentity(node);
+  return PORTAL_STYLE_MARKERS.some((marker) => identity.includes(marker));
+}
+
 function isMarketingStyleNode(node: Element): boolean {
-  if (!(node instanceof HTMLLinkElement) && !(node instanceof HTMLStyleElement)) {
-    return false;
-  }
-  if (node instanceof HTMLLinkElement && node.rel !== "stylesheet") {
-    return false;
-  }
+  if (!isStylesheetNode(node)) return false;
   const identity = marketingStyleIdentity(node);
   return MARKETING_STYLE_MARKERS.some((marker) => identity.includes(marker));
 }
@@ -99,9 +110,20 @@ function isMarketingStyleNode(node: Element): boolean {
 function applyMarketingStylesheetState(enabled: boolean): void {
   const nodes = document.querySelectorAll('link[rel="stylesheet"], style');
   for (const node of nodes) {
-    if (!isMarketingStyleNode(node)) continue;
-    if (node instanceof HTMLLinkElement || node instanceof HTMLStyleElement) {
-      node.disabled = !enabled;
+    if (!isStylesheetNode(node)) continue;
+
+    if (enabled) {
+      node.disabled = false;
+      continue;
+    }
+
+    if (isPortalStyleNode(node)) {
+      node.disabled = false;
+      continue;
+    }
+
+    if (isMarketingStyleNode(node)) {
+      node.disabled = true;
     }
   }
 }
@@ -130,6 +152,8 @@ export function setMarketingStylesheetsEnabled(enabled: boolean): void {
   marketingStyleObserver.observe(document.documentElement, {
     childList: true,
     subtree: true,
+    attributes: true,
+    attributeFilter: ["href", "rel", "disabled"],
   });
 }
 

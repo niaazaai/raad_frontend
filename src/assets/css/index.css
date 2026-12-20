@@ -213,7 +213,7 @@ html.lenis body {
   --sidebar: #1a1a1a;
   --sidebar-foreground: #e7e7e7;
   --sidebar-primary: #3399D6;
-  --sidebar-primary-foreground: #001E33;
+  --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #2d2d2d;
   --sidebar-accent-foreground: #e7e7e7;
   --sidebar-border: #2d2d2d;
@@ -544,9 +544,12 @@ html:not([data-app-surface="marketing"]):not(.dark) {
   --layout-body: #f1f2f4;
   --sidebar: #f1f2f4;
   --sidebar-foreground: #071437;
+  --sidebar-primary: #0069B4;
+  --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #e6e8ec;
   --sidebar-accent-foreground: #002D4D;
   --sidebar-border: color-mix(in oklab, var(--ring) 50%, transparent);
+  --sidebar-ring: #0069B4;
   --primary: #0069b4;
   --primary-foreground: #fff;
   --radius: 0.5rem;
@@ -569,9 +572,12 @@ html.dark:not([data-app-surface="marketing"]) {
   --ring: #3399D6;
   --sidebar: #1a1a1a;
   --sidebar-foreground: #e7e7e7;
+  --sidebar-primary: #3399D6;
+  --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #2d2d2d;
   --sidebar-accent-foreground: #e7e7e7;
   --sidebar-border: #2d2d2d;
+  --sidebar-ring: #3399D6;
   --primary: #3399D6;
   --primary-foreground: #001E33;
 }
@@ -585,27 +591,8 @@ html:not([data-app-surface="marketing"]) body {
   isolation: auto;
 }
 
-html:not([data-app-surface="marketing"]) :where(h1, h2, h3, h4) {
-  font-size: unset;
-  font-weight: unset;
-  letter-spacing: unset;
-  line-height: unset;
-  margin: unset;
-}
-
-html:not([data-app-surface="marketing"]) :where(p) {
-  color: unset;
-  margin: unset;
-}
-
-html:not([data-app-surface="marketing"]) :where(em) {
-  font-style: unset;
-  color: unset;
-}
-
-html:not([data-app-surface="marketing"]) :where(a) {
-  color: inherit;
-  text-decoration: inherit;
+html[dir="rtl"]:not([data-app-surface="marketing"]) body {
+  font-family: "Vazirmatn", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 html:not([data-app-surface="marketing"]) *,
@@ -617,6 +604,13 @@ html:not([data-app-surface="marketing"]) *::after {
 html:not([data-app-surface="marketing"]) [data-sidebar="sidebar"] {
   color: var(--sidebar-foreground);
   background-color: var(--sidebar);
+}
+
+html:not([data-app-surface="marketing"]) [data-sidebar="menu-button"][data-active="true"],
+html:not([data-app-surface="marketing"]) [data-sidebar="menu-sub-button"][data-active="true"],
+html:not([data-app-surface="marketing"]) [data-sidebar="menu-button"][data-active="true"] svg,
+html:not([data-app-surface="marketing"]) [data-sidebar="menu-sub-button"][data-active="true"] svg {
+  color: #ffffff;
 }
 
 html:not([data-app-surface="marketing"]) [data-sidebar-logo="expanded"] {
