@@ -505,11 +505,13 @@ const Sidebar = () => {
           <img
             src="/logo.svg"
             alt={t("sidebar.productName")}
+            data-sidebar-logo="expanded"
             className="h-10 w-full max-w-full object-contain object-center group-data-[collapsible=icon]:hidden"
           />
           <img
             src="/favicon/R.png"
             alt={t("sidebar.productName")}
+            data-sidebar-logo="collapsed"
             className="hidden size-8 object-contain group-data-[collapsible=icon]:block"
           />
         </NavLink>

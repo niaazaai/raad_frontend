@@ -38,6 +38,14 @@ const PORTAL_PATH_PREFIXES = [
   "/course/",
 ] as const;
 
+/** Stylesheet identity fragments that belong to the public website, not the IMS portal. */
+const MARKETING_STYLE_MARKERS = [
+  "MarketingSiteLayout",
+  "marketing-styles",
+  "register-account",
+  "/marketing/",
+] as const;
+
 function normalizePath(pathname: string): string {
   const path = pathname.split("?")[0].split("#")[0];
   if (path === "/") return "/";
@@ -48,6 +56,7 @@ function normalizePath(pathname: string): string {
 const PORTAL_EXACT_PATHS = new Set(["/blogs", "/students"]);
 
 let appSurfaceOverride: AppSurface | null = null;
+let marketingStyleObserver: MutationObserver | null = null;
 
 export function setAppSurfaceOverride(surface: AppSurface | null): void {
   appSurfaceOverride = surface;
@@ -70,6 +79,60 @@ function reapplyPortalTheme(): void {
   setTheme(theme);
 }
 
+function marketingStyleIdentity(node: Element): string {
+  const href = node instanceof HTMLLinkElement ? node.getAttribute("href") ?? "" : "";
+  const viteId = node.getAttribute("data-vite-dev-id") ?? "";
+  return `${href} ${viteId} ${node.id}`;
+}
+
+function isMarketingStyleNode(node: Element): boolean {
+  if (!(node instanceof HTMLLinkElement) && !(node instanceof HTMLStyleElement)) {
+    return false;
+  }
+  if (node instanceof HTMLLinkElement && node.rel !== "stylesheet") {
+    return false;
+  }
+  const identity = marketingStyleIdentity(node);
+  return MARKETING_STYLE_MARKERS.some((marker) => identity.includes(marker));
+}
+
+function applyMarketingStylesheetState(enabled: boolean): void {
+  const nodes = document.querySelectorAll('link[rel="stylesheet"], style');
+  for (const node of nodes) {
+    if (!isMarketingStyleNode(node)) continue;
+    if (node instanceof HTMLLinkElement || node instanceof HTMLStyleElement) {
+      node.disabled = !enabled;
+    }
+  }
+}
+
+/**
+ * Marketing CSS is a lazy chunk. After SPA navigation it stays in the document
+ * and unlayered rules beat portal Tailwind utilities until a full refresh.
+ * Disable those sheets on portal routes, and catch late-loaded chunks.
+ */
+export function setMarketingStylesheetsEnabled(enabled: boolean): void {
+  applyMarketingStylesheetState(enabled);
+
+  if (enabled) {
+    marketingStyleObserver?.disconnect();
+    marketingStyleObserver = null;
+    return;
+  }
+
+  if (marketingStyleObserver || typeof MutationObserver === "undefined") {
+    return;
+  }
+
+  marketingStyleObserver = new MutationObserver(() => {
+    applyMarketingStylesheetState(false);
+  });
+  marketingStyleObserver.observe(document.documentElement, {
+    childList: true,
+    subtree: true,
+  });
+}
+
 function clearMarketingDocumentState(): void {
   const html = document.documentElement;
   const leavingMarketing = html.dataset.appSurface === "marketing";
@@ -90,9 +153,16 @@ function clearMarketingDocumentState(): void {
     main.removeAttribute("tabindex");
   }
 
+  setMarketingStylesheetsEnabled(false);
+
   if (leavingMarketing) {
     reapplyPortalTheme();
   }
+}
+
+function enableMarketingSurface(): void {
+  document.documentElement.dataset.appSurface = "marketing";
+  setMarketingStylesheetsEnabled(true);
 }
 
 /**
@@ -102,7 +172,7 @@ function clearMarketingDocumentState(): void {
 export function syncMarketingSurface(pathname: string): void {
   const surface = appSurfaceOverride ?? resolveAppSurface(pathname);
   if (surface === "marketing") {
-    document.documentElement.dataset.appSurface = "marketing";
+    enableMarketingSurface();
     return;
   }
   clearMarketingDocumentState();
@@ -111,7 +181,7 @@ export function syncMarketingSurface(pathname: string): void {
 /** @deprecated Use syncMarketingSurface via MarketingSurfaceSync */
 export function applySurface(surface: AppSurface): void {
   if (surface === "marketing") {
-    document.documentElement.dataset.appSurface = "marketing";
+    enableMarketingSurface();
   } else {
     clearMarketingDocumentState();
   }
@@ -120,7 +190,7 @@ export function applySurface(surface: AppSurface): void {
 export function useMarketingSurface(enabled: boolean): void {
   useLayoutEffect(() => {
     if (enabled) {
-      document.documentElement.dataset.appSurface = "marketing";
+      enableMarketingSurface();
     } else {
       clearMarketingDocumentState();
     }

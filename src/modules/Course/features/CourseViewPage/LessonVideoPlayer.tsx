@@ -21,6 +21,9 @@ export interface LessonVideoPlayerProps {
   onNext?: () => void;
   hasPrevious?: boolean;
   hasNext?: boolean;
+  /** Wide layout: the player fills the row and the playlist sits below it. */
+  theaterMode?: boolean;
+  onToggleTheater?: () => void;
   className?: string;
 }
 
@@ -39,6 +42,26 @@ const WM_POSITIONS: WatermarkPos[] = [
 ];
 
 const PLAYER_HEADER = "X-Raad-Player";
+const HLS_RECOVER_LIMIT = 4;
+
+const SLOW_LOAD_POLICY = {
+  default: {
+    maxTimeToFirstByteMs: 30_000,
+    maxLoadTimeMs: 180_000,
+    timeoutRetry: {
+      maxNumRetry: 6,
+      retryDelayMs: 1_000,
+      maxRetryDelayMs: 16_000,
+      backoff: "linear" as const,
+    },
+    errorRetry: {
+      maxNumRetry: 8,
+      retryDelayMs: 1_000,
+      maxRetryDelayMs: 16_000,
+      backoff: "linear" as const,
+    },
+  },
+};
 
 const SPEED_OPTIONS = [0.5, 0.75, 1, 1.25, 1.5, 2] as const;
 type SpeedOption = (typeof SPEED_OPTIONS)[number];
@@ -62,6 +85,23 @@ const SHORTCUTS = [
   { key: "0–9", action: "Jump to 0%–90%" },
 ];
 
+const THEATER_SHORTCUT = { key: "T", action: "Theater mode" };
+
+function TheaterModeIcon({ wide }: { wide: boolean }) {
+  return (
+    <svg viewBox="6 9 24 18" className="h-6 w-6" aria-hidden="true" fill="currentColor">
+      <path
+        fillRule="evenodd"
+        d={
+          wide
+            ? "M8 11h20v14H8V11zm1.75 1.75h16.5v10.5H9.75V12.75z"
+            : "M10 13h16v10H10V13zm1.75 1.75h12.5v6.5H11.75V14.75z"
+        }
+      />
+    </svg>
+  );
+}
+
 const LessonVideoPlayer = ({
   src,
   playbackType,
@@ -75,6 +115,8 @@ const LessonVideoPlayer = ({
   onNext,
   hasPrevious = false,
   hasNext = false,
+  theaterMode = false,
+  onToggleTheater,
   className,
 }: LessonVideoPlayerProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -100,6 +142,8 @@ const LessonVideoPlayer = ({
   const didSeekRef = useRef(false);
   const lastReportedRef = useRef(0);
   const lastMediaTimeRef = useRef<number | null>(null);
+  const recoverCountRef = useRef(0);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   const [error, setError] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
@@ -142,6 +186,7 @@ const LessonVideoPlayer = ({
     didSeekRef.current = false;
     lastReportedRef.current = 0;
     lastMediaTimeRef.current = null;
+    recoverCountRef.current = 0;
 
     const isHls =
       playbackType === "hls" ||
@@ -190,19 +235,24 @@ const LessonVideoPlayer = ({
     const hls = new Hls({
       enableWorker: true,
       lowLatencyMode: false,
-      maxBufferLength: 60,
-      maxMaxBufferLength: 600,
-      startLevel: -1,
-      abrEwmaDefaultEstimate: 250_000,
-      fragLoadingRetryDelay: 1000,
-      fragLoadingMaxRetry: 3,
-      manifestLoadingMaxRetry: 3,
-      manifestLoadingRetryDelay: 1000,
-      xhrSetup: playerToken
-        ? (xhr: XMLHttpRequest) => {
-            xhr.setRequestHeader(PLAYER_HEADER, playerToken);
-          }
-        : undefined,
+      startFragPrefetch: true,
+      maxBufferLength: 30,
+      maxMaxBufferLength: 180,
+      maxBufferHole: 0.5,
+      startLevel: 0,
+      abrEwmaDefaultEstimate: 150_000,
+      testBandwidth: true,
+      capLevelToPlayerSize: false,
+      preserveManualLevelOnError: true,
+      manifestLoadPolicy: SLOW_LOAD_POLICY,
+      playlistLoadPolicy: SLOW_LOAD_POLICY,
+      fragLoadPolicy: SLOW_LOAD_POLICY,
+      xhrSetup: (xhr: XMLHttpRequest) => {
+        xhr.withCredentials = true;
+        if (playerToken) {
+          xhr.setRequestHeader(PLAYER_HEADER, playerToken);
+        }
+      },
     });
     hlsRef.current = hls;
 
@@ -212,20 +262,37 @@ const LessonVideoPlayer = ({
         label: l.height ? `${l.height}p` : `Level ${i + 1}`,
       }));
       setHlsLevels(levels);
+      hls.startLevel = 0;
     });
 
     hls.on(Hls.Events.LEVEL_SWITCHED, (_evt, data) => {
-      setCurrentLevel(data.level);
+      setCurrentLevel(hls.autoLevelEnabled ? -1 : data.level);
+    });
+
+    hls.on(Hls.Events.FRAG_BUFFERED, () => {
+      recoverCountRef.current = 0;
     });
 
     hls.on(Hls.Events.ERROR, (_evt, data) => {
-      if (data.fatal) {
-        setError(
-          data.type === Hls.ErrorTypes.NETWORK_ERROR
-            ? "Network error while loading video."
-            : "Video playback error."
-        );
+      if (!data.fatal) return;
+
+      if (recoverCountRef.current < HLS_RECOVER_LIMIT) {
+        recoverCountRef.current += 1;
+        if (data.type === Hls.ErrorTypes.NETWORK_ERROR) {
+          hls.startLoad();
+          return;
+        }
+        if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
+          hls.recoverMediaError();
+          return;
+        }
       }
+
+      setError(
+        data.type === Hls.ErrorTypes.NETWORK_ERROR
+          ? "Network error while loading video."
+          : "Video playback error."
+      );
     });
 
     hls.loadSource(src);
@@ -236,7 +303,7 @@ const LessonVideoPlayer = ({
       video.removeAttribute("src");
       video.load();
     };
-  }, [src, playbackType, playerToken]);
+  }, [src, playbackType, playerToken, retryNonce]);
 
   // Video event listeners
   useEffect(() => {
@@ -579,6 +646,13 @@ const LessonVideoPlayer = ({
           e.preventDefault();
           toggleFullscreen();
           break;
+        case "t":
+        case "T":
+          if (onToggleTheater && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey) {
+            e.preventDefault();
+            onToggleTheater();
+          }
+          break;
         case "m":
         case "M":
           e.preventDefault();
@@ -605,12 +679,17 @@ const LessonVideoPlayer = ({
         }
       }
     },
-    [togglePlay, toggleFullscreen, toggleMute, applySpeed, playbackSpeed]
+    [togglePlay, toggleFullscreen, toggleMute, applySpeed, playbackSpeed, onToggleTheater]
   );
 
   const selectLevel = useCallback((level: number) => {
     const hls = hlsRef.current;
-    if (hls) hls.currentLevel = level;
+    if (hls) {
+      hls.currentLevel = level;
+      if (level >= 0) {
+        hls.nextLevel = level;
+      }
+    }
     setCurrentLevel(level);
     setQualityMenuOpen(false);
   }, []);
@@ -632,13 +711,16 @@ const LessonVideoPlayer = ({
     <div
       ref={containerRef}
       className={cn(
-        "group relative aspect-video w-full select-none overflow-hidden bg-black outline-none",
-        isFullscreen ? "rounded-none" : "rounded-xl",
+        "group relative w-full select-none overflow-hidden bg-black outline-none",
+        isFullscreen && "aspect-video rounded-none",
+        !isFullscreen && !theaterMode && "aspect-video rounded-xl",
+        !isFullscreen && theaterMode && "aspect-video rounded-xl lg:max-h-[calc(100svh-10.5rem)] lg:rounded-none",
         className
       )}
       tabIndex={0}
       role="application"
       aria-label="Video player"
+      data-lesson-player=""
       onKeyDown={onKeyDown}
       onMouseMove={showControls}
       onMouseEnter={showControls}
@@ -652,7 +734,7 @@ const LessonVideoPlayer = ({
       <video
         ref={videoRef}
         className="absolute inset-0 h-full w-full object-contain"
-        preload="auto"
+        preload="metadata"
         playsInline
         disablePictureInPicture
         controlsList="nodownload noremoteplayback"
@@ -664,10 +746,20 @@ const LessonVideoPlayer = ({
 
       {/* Error state */}
       {error ? (
-        <div className="absolute inset-0 flex items-center justify-center bg-black/80 px-6">
+        <div className="absolute inset-0 z-40 flex flex-col items-center justify-center gap-3 bg-black/80 px-6">
           <p className="rounded-lg border border-danger/30 bg-danger/10 px-4 py-3 text-center text-sm font-medium text-danger">
             {error}
           </p>
+          <button
+            type="button"
+            className="rounded-md bg-white/15 px-3 py-1.5 text-xs font-medium text-white hover:bg-white/25"
+            onClick={() => {
+              setError(null);
+              setRetryNonce((n) => n + 1);
+            }}
+          >
+            Try again
+          </button>
         </div>
       ) : null}
 
@@ -967,7 +1059,10 @@ const LessonVideoPlayer = ({
                   Shortcuts
                 </p>
                 <ul className="space-y-1">
-                  {SHORTCUTS.map((s) => (
+                  {(onToggleTheater
+                    ? [...SHORTCUTS.slice(0, 5), THEATER_SHORTCUT, ...SHORTCUTS.slice(5)]
+                    : SHORTCUTS
+                  ).map((s) => (
                     <li key={s.key} className="flex items-center justify-between gap-2">
                       <span className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[10px] text-white">
                         {s.key}
@@ -979,6 +1074,42 @@ const LessonVideoPlayer = ({
               </div>
             ) : null}
           </div>
+
+          {onToggleTheater ? (
+            <button
+              type="button"
+              className={cn(
+                "hidden h-7 w-7 shrink-0 items-center justify-center rounded text-white hover:bg-white/15 focus-visible:outline-none lg:flex",
+                theaterMode && "bg-white/15",
+              )}
+              onClick={(event) => {
+                event.stopPropagation();
+                onToggleTheater();
+              }}
+              aria-pressed={theaterMode}
+              aria-label={theaterMode ? "Default view (t)" : "Theater mode (t)"}
+              title={theaterMode ? "Default view (t)" : "Theater mode (t)"}
+            >
+              <span className="relative block h-6 w-6">
+                <span
+                  className={cn(
+                    "absolute inset-0 transition-opacity duration-300 ease-out",
+                    theaterMode ? "opacity-0" : "opacity-100",
+                  )}
+                >
+                  <TheaterModeIcon wide />
+                </span>
+                <span
+                  className={cn(
+                    "absolute inset-0 transition-opacity duration-300 ease-out",
+                    theaterMode ? "opacity-100" : "opacity-0",
+                  )}
+                >
+                  <TheaterModeIcon wide={false} />
+                </span>
+              </span>
+            </button>
+          ) : null}
 
           {/* Fullscreen */}
           <button

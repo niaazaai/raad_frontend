@@ -544,9 +544,36 @@ html:not([data-app-surface="marketing"]):not(.dark) {
   --layout-body: #f1f2f4;
   --sidebar: #f1f2f4;
   --sidebar-foreground: #071437;
+  --sidebar-accent: #e6e8ec;
+  --sidebar-accent-foreground: #002D4D;
+  --sidebar-border: color-mix(in oklab, var(--ring) 50%, transparent);
   --primary: #0069b4;
   --primary-foreground: #fff;
   --radius: 0.5rem;
+}
+
+html.dark:not([data-app-surface="marketing"]) {
+  --layout-body: #1a1a1a;
+  --background: #0f0f0f;
+  --foreground: #e7e7e7;
+  --card: #1a1a1a;
+  --card-foreground: #e7e7e7;
+  --popover: #1a1a1a;
+  --popover-foreground: #e7e7e7;
+  --muted: #2d2d2d;
+  --muted-foreground: #a1a1a1;
+  --accent: #2d2d2d;
+  --accent-foreground: #e7e7e7;
+  --border: #2d2d2d;
+  --input: #2d2d2d;
+  --ring: #3399D6;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #e7e7e7;
+  --sidebar-accent: #2d2d2d;
+  --sidebar-accent-foreground: #e7e7e7;
+  --sidebar-border: #2d2d2d;
+  --primary: #3399D6;
+  --primary-foreground: #001E33;
 }
 
 html:not([data-app-surface="marketing"]) body {
@@ -574,5 +601,37 @@ html:not([data-app-surface="marketing"]) :where(p) {
 html:not([data-app-surface="marketing"]) :where(em) {
   font-style: unset;
   color: unset;
+}
+
+html:not([data-app-surface="marketing"]) :where(a) {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+html:not([data-app-surface="marketing"]) *,
+html:not([data-app-surface="marketing"]) *::before,
+html:not([data-app-surface="marketing"]) *::after {
+  border-color: var(--border);
+}
+
+html:not([data-app-surface="marketing"]) [data-sidebar="sidebar"] {
+  color: var(--sidebar-foreground);
+  background-color: var(--sidebar);
+}
+
+html:not([data-app-surface="marketing"]) [data-sidebar-logo="expanded"] {
+  display: block;
+}
+
+html:not([data-app-surface="marketing"]) [data-sidebar-logo="collapsed"] {
+  display: none;
+}
+
+html:not([data-app-surface="marketing"]) [data-collapsible="icon"] [data-sidebar-logo="expanded"] {
+  display: none;
+}
+
+html:not([data-app-surface="marketing"]) [data-collapsible="icon"] [data-sidebar-logo="collapsed"] {
+  display: block;
 }
 

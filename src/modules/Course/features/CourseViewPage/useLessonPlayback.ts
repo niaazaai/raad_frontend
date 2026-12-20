@@ -17,9 +17,11 @@ export function useLessonPlayback(lessonId: number | null, enabled: boolean) {
     url: lessonId != null ? `/lessons/${lessonId}/playback` : `/lessons/0/playback`,
     options: {
       enabled: enabled && lessonId != null,
-      staleTime: 30_000,
+      staleTime: 0,
+      gcTime: 60_000,
+      refetchOnMount: "always",
       refetchOnWindowFocus: false,
-      refetchOnReconnect: false,
+      refetchOnReconnect: true,
     },
   });
 }

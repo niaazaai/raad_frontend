@@ -6,11 +6,11 @@ import { PageLoader } from "@/components/ui";
 import { useAuth } from "@/features/auth";
 import Layout from "@/layouts/MainLayout";
 import { setAppSurfaceOverride, syncMarketingSurface } from "@/lib/appSurface";
-import MarketingSiteLayout from "./MarketingSiteLayout";
-import MarketingSubpage from "./MarketingSubpage";
 
 const StudentsPage = lazy(() => import("@/modules/Course/features/StudentsPage/StudentsPage"));
 const BlogList = lazy(() => import("@/modules/Blog/features/BlogList/BlogList"));
+const MarketingSiteLayout = lazy(() => import("./MarketingSiteLayout"));
+const MarketingSubpage = lazy(() => import("./MarketingSubpage"));
 
 type PublicPortalKind = "students" | "blogs";
 
@@ -56,9 +56,11 @@ const PublicPortalGate = ({ kind }: { kind: PublicPortalKind }) => {
   }
 
   return (
-    <MarketingSiteLayout>
-      <MarketingSubpage />
-    </MarketingSiteLayout>
+    <Suspense fallback={<PageLoader className="fixed inset-0 z-50 min-h-0" />}>
+      <MarketingSiteLayout>
+        <MarketingSubpage />
+      </MarketingSiteLayout>
+    </Suspense>
   );
 };
 
